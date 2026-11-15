@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: rota-da-farda
+    runtime: node
+    plan: free
+    buildCommand: node unpack.mjs && cd app && npm test && node preflight.mjs
+    startCommand: cd app && npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NODE_ENV
+        value: production
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_PUBLISHABLE_KEY
+        sync: false

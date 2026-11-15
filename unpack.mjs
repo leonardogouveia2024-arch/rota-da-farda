@@ -1,0 +1,10 @@
+import {readFileSync,writeFileSync,rmSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {execFileSync} from 'node:child_process';
+const manifest=JSON.parse(readFileSync('bundle.json','utf8'));
+const bytes=Buffer.concat(manifest.parts.map(p=>readFileSync(p)));
+if(createHash('sha256').update(bytes).digest('hex')!==manifest.sha256)throw Error('Pacote incompleto ou alterado.');
+writeFileSync('source.tar.gz',bytes);
+execFileSync('tar',['-xzf','source.tar.gz']);
+rmSync('source.tar.gz');
+console.log('Pacote da plataforma extraído e verificado.');

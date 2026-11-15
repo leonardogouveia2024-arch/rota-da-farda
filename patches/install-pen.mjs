@@ -1,0 +1,11 @@
+import {readFileSync,writeFileSync} from 'node:fs';
+import vm from 'node:vm';
+const root=process.argv[2]||'app';
+const js=readFileSync('patches/pen.js','utf8'),css=readFileSync('patches/pen.css','utf8');
+new vm.Script(js);
+const file=root+'/private/app.html';let html=readFileSync(file,'utf8');
+if(html.includes('id="rota-ink-style"'))throw Error('Caderno já instalado');
+if(html.split('\napplyTheme();render();\n').length!==2)throw Error('Ponto de instalação inesperado');
+html=html.replace('</head>','<style id="rota-ink-style">'+css+'</style></head>').replace('\napplyTheme();render();\n','\n'+js+'\napplyTheme();render();');
+writeFileSync(file,html);
+console.log('Caderno piloto instalado.');

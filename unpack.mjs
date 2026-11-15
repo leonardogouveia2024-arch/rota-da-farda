@@ -1,4 +1,4 @@
-import {readFileSync,writeFileSync,rmSync} from 'node:fs';
+import {readFileSync,writeFileSync,rmSync,copyFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 const manifest=JSON.parse(readFileSync('bundle.json','utf8'));
@@ -7,4 +7,6 @@ if(createHash('sha256').update(bytes).digest('hex')!==manifest.sha256)throw Erro
 writeFileSync('source.tar.gz',bytes);
 execFileSync('tar',['-xzf','source.tar.gz']);
 rmSync('source.tar.gz');
+copyFileSync('patches/server.mjs','app/server.mjs');
+copyFileSync('patches/server.test.mjs','app/server.test.mjs');
 console.log('Pacote da plataforma extraído e verificado.');

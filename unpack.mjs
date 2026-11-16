@@ -15,4 +15,6 @@ execFileSync(process.execPath,['patches/install-lesson18.mjs'],{stdio:'inherit'}
 execFileSync(process.execPath,['--test','patches/lesson18.test.mjs'],{stdio:'inherit'});
 execFileSync(process.execPath,['patches/install-lesson19.mjs'],{stdio:'inherit'});
 execFileSync(process.execPath,['--test','patches/lesson19.test.mjs'],{stdio:'inherit'});
+execFileSync(process.execPath,['patches/install-lesson20.mjs'],{stdio:'inherit'});
+execFileSync(process.execPath,['--test','patches/lesson20.test.mjs'],{stdio:'inherit'});
 console.log('Pacote da plataforma extraído e verificado.');

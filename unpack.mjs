@@ -27,4 +27,6 @@ execFileSync(process.execPath,['patches/install-lessons26-27.mjs'],{stdio:'inher
 execFileSync(process.execPath,['--test','patches/lessons26-27.test.mjs'],{stdio:'inherit'});
 execFileSync(process.execPath,['patches/install-lesson28.mjs'],{stdio:'inherit'});
 execFileSync(process.execPath,['--test','patches/lesson28.test.mjs'],{stdio:'inherit'});
+execFileSync(process.execPath,['patches/install-remedios.mjs'],{stdio:'inherit'});
+execFileSync(process.execPath,['--test','patches/remedios.test.mjs'],{stdio:'inherit'});
 console.log('Pacote da plataforma extraído e verificado.');

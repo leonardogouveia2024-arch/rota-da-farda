@@ -45,7 +45,7 @@ test('recovery propagates throttling and delivery failures without exposing acco
 test('lesson PDFs require login, download as PDF and reject unknown or traversal IDs',async()=>{const f=await fixture();try{
  assert.equal((await f.request('/api/lesson-pdf?id=A517')).status,401);
  const login=await f.json('/api/login',{email:'a@example.com',password:'correct-long-password'}),Cookie=login.headers.get('set-cookie').split(';')[0];
- for(const id of ['C01','A517','A518','A519','A520','A521','A522','A523','E17']){const r=await f.request('/api/lesson-pdf?id='+id,{headers:{Cookie}});assert.equal(r.status,200);assert.equal(r.headers.get('content-type'),'application/pdf');assert(r.headers.get('content-disposition').includes('attachment;'));assert.equal(Buffer.from(await r.arrayBuffer()).subarray(0,5).toString(),'%PDF-')}
- for(const id of ['../../server','A524','A500','C06','E18',''])assert.equal((await f.request('/api/lesson-pdf?id='+encodeURIComponent(id),{headers:{Cookie}})).status,404);
+ for(const id of ['C01','A517','A518','A519','A520','A521','A522','A523','A524','A525','E17']){const r=await f.request('/api/lesson-pdf?id='+id,{headers:{Cookie}});assert.equal(r.status,200);assert.equal(r.headers.get('content-type'),'application/pdf');assert(r.headers.get('content-disposition').includes('attachment;'));assert.equal(Buffer.from(await r.arrayBuffer()).subarray(0,5).toString(),'%PDF-')}
+ for(const id of ['../../server','A526','A500','C06','E18',''])assert.equal((await f.request('/api/lesson-pdf?id='+encodeURIComponent(id),{headers:{Cookie}})).status,404);
  assert.equal((await f.request('/private/pdfs/A517.pdf')).status,404);
 }finally{await f.close()}});

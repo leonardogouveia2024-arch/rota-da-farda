@@ -31,4 +31,6 @@ execFileSync(process.execPath,['patches/install-remedios.mjs'],{stdio:'inherit'}
 execFileSync(process.execPath,['--test','patches/remedios.test.mjs'],{stdio:'inherit'});
 execFileSync(process.execPath,['patches/install-rc02.mjs'],{stdio:'inherit'});
 execFileSync(process.execPath,['--test','patches/rc02.test.mjs'],{stdio:'inherit'});
+execFileSync(process.execPath,['patches/install-rc03.mjs'],{stdio:'inherit'});
+execFileSync(process.execPath,['--test','patches/rc03.test.mjs'],{stdio:'inherit'});
 console.log('Pacote da plataforma extraído e verificado.');

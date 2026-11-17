@@ -41,4 +41,6 @@ execFileSync(process.execPath,['patches/install-rc06.mjs'],{stdio:'inherit'});
 execFileSync(process.execPath,['--test','patches/rc06.test.mjs'],{stdio:'inherit'});
 execFileSync(process.execPath,['patches/install-rc07.mjs'],{stdio:'inherit'});
 execFileSync(process.execPath,['--test','patches/rc07.test.mjs'],{stdio:'inherit'});
+execFileSync(process.execPath,['patches/install-ds01.mjs'],{stdio:'inherit'});
+execFileSync(process.execPath,['--test','patches/ds01.test.mjs'],{stdio:'inherit'});
 console.log('Pacote da plataforma extraído e verificado.');

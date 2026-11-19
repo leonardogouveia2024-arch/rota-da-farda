@@ -69,4 +69,6 @@ execFileSync(process.execPath,['patches/install-oe09.mjs'],{stdio:'inherit'});
 execFileSync(process.execPath,['--test','patches/oe09.test.mjs'],{stdio:'inherit'});
 execFileSync(process.execPath,['patches/install-oe10.mjs'],{stdio:'inherit'});
 execFileSync(process.execPath,['--test','patches/oe10.test.mjs'],{stdio:'inherit'});
+execFileSync(process.execPath,['patches/install-oe11.mjs'],{stdio:'inherit'});
+execFileSync(process.execPath,['--test','patches/oe11.test.mjs'],{stdio:'inherit'});
 console.log('Pacote da plataforma extraído e verificado.');

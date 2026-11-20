@@ -1,0 +1,792 @@
+{
+  "lesson": {
+    "id": "OE14",
+    "topic": "DC3",
+    "number": 14,
+    "title": "Previdência dos servidores públicos — art. 40",
+    "goal": "Compreender o art. 40: RPPS e RGPS, custeio, aposentadorias, pensão, critérios diferenciados, contagem e acumulação, previdência complementar, abono e gestão; distinguir o corte de 29/09/2026 da EC 140 posterior.",
+    "minutes": 95,
+    "units": [
+      {
+        "key": "OE14-U1",
+        "title": "RPPS e RGPS: quem participa e quem financia",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "Esta é a **Aula 14 do tópico 3**, dedicada ao **art. 40**. Vamos estudar a previdência dos servidores civis: quem está em cada regime, aposentadoria, pensão, custeio, acumulação, previdência complementar e abono de permanência. O **corte legislativo é 29/09/2026**; a alteração posterior da **EC 140/2026** ficará identificada em separado, no bloco 4.",
+          "**Previdência** é a proteção financiada por contribuições para situações previstas em lei, como aposentadoria e morte do segurado. **RPPS** significa Regime Próprio de Previdência Social; **RGPS**, Regime Geral de Previdência Social, administrado pelo INSS. Regime previdenciário e regime de trabalho não são a mesma pergunta: um trata dos benefícios previdenciários; o outro, do vínculo de trabalho.",
+          "O **caput do art. 40** dirige-se aos **servidores titulares de cargos efetivos** abrangidos por RPPS. Não basta trabalhar para o governo: o tipo de vínculo importa. Também não conclua que todo Município possui regime próprio; onde não há RPPS, a filiação previdenciária segue o regime aplicável, em regra o RGPS.",
+          "**§ 13:** o agente que ocupa **exclusivamente cargo em comissão**, outro **cargo temporário**, inclusive **mandato eletivo**, ou **emprego público** submete-se ao **RGPS**. A palavra exclusivamente impede confundir o comissionado sem cargo efetivo com quem possui vínculo efetivo e apenas exerce uma função de direção.",
+          "Conexão com a aula anterior: pelo **art. 38, V**, o servidor já segurado de RPPS que passa a exercer mandato eletivo permanece filiado ao **regime do ente de origem**. Por isso, pessoa exclusivamente eleita e servidor efetivo afastado para exercer mandato não são situações automaticamente idênticas.",
+          "O RPPS tem caráter **contributivo e solidário**. Contributivo: há financiamento por contribuições. Solidário: não é simplesmente uma poupança individual em que cada pessoa retira somente o que depositou. Participam do custeio o **ente federativo**, os **servidores ativos**, os **aposentados** e os **pensionistas**, observadas as regras de incidência.",
+          "**Equilíbrio financeiro** é a capacidade de pagar os compromissos no fluxo financeiro; **equilíbrio atuarial** considera também receitas, despesas e riscos projetados ao longo do tempo. Em linguagem simples: pagar as contas de hoje e planejar as de amanhã. O **§ 12** determina observar, no que couber, requisitos e critérios do RGPS; isso não torna os dois regimes idênticos.",
+          "**Atenção à PMPE:** policiais militares e bombeiros militares são militares dos Estados, regidos pelo **art. 42** e por regras próprias de proteção social. Não aplique automaticamente a eles todas as idades do art. 40. O art. 42, § 1º, remete expressamente ao **art. 40, § 9º**, além de outras disposições; essa remissão específica não incorpora todo o artigo."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Clara foi nomeada exclusivamente para cargo em comissão em uma prefeitura. Bruno é servidor efetivo, segurado do RPPS municipal, e foi afastado para exercer mandato eletivo. Os dois devem obrigatoriamente migrar para o mesmo regime?",
+            "answer": "Não. Clara está no RGPS, na hipótese do § 13. Bruno permanece filiado ao RPPS do ente de origem, conforme o art. 38, V. Identificar o vínculo vem antes de escolher o regime."
+          }
+        ],
+        "traps": [
+          "Trocar cargo efetivo por qualquer vínculo público.",
+          "Esquecer exclusivamente no § 13.",
+          "Tratar solidário como conta individual ou presumir isenção de todo aposentado.",
+          "Aplicar todas as idades civis à Polícia Militar."
+        ],
+        "tips": [
+          "**Primeiro o vínculo; depois o regime. RPPS: contributivo, solidário e equilibrado.**"
+        ],
+        "sources": [
+          "oe14_cf",
+          "oe14_ec103"
+        ],
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 40, caput",
+            "text": "O regime próprio de previdência social dos servidores titulares de cargos efetivos terá caráter contributivo e solidário, mediante contribuição do respectivo ente federativo, de servidores ativos, de aposentados e de pensionistas, observados critérios que preservem o equilíbrio financeiro e atuarial."
+          }
+        ],
+        "quiz": [
+          "OE14-A01"
+        ]
+      },
+      {
+        "key": "OE14-U2",
+        "title": "Três formas de aposentadoria: incapacidade, compulsória e voluntária",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**Art. 40, § 1º:** organize as hipóteses em três grupos. **Incapacidade permanente**: a condição de saúde impede o trabalho no cargo e a readaptação não é possível. **Compulsória**: o servidor deve se aposentar por alcançar a idade limite. **Voluntária**: ele pede a aposentadoria depois de preencher os requisitos aplicáveis.",
+          "**Inciso I:** a incapacidade deve ser **permanente para o trabalho no cargo em que o servidor estiver investido**, e ele deve ser **insuscetível de readaptação**. Readaptar significa permitir exercício de atribuições compatíveis com a limitação, observados os requisitos do art. 37, § 13. Limitação para uma tarefa não significa aposentadoria automática.",
+          "Na aposentadoria por incapacidade, são **obrigatórias avaliações periódicas** para verificar se continuam presentes as condições que justificaram a concessão, na forma de lei do respectivo ente. A palavra permanente não elimina essa previsão. Uma incapacidade temporária também não vira aposentadoria apenas por durar alguns dias ou meses.",
+          "**Inciso II, literalidade da Constituição:** aposentadoria compulsória, com proventos proporcionais ao tempo de contribuição, aos **70 anos ou aos 75 anos, na forma de lei complementar**. **Apoio legal:** a **LC 152/2015** fixou **75 anos** para os servidores titulares de cargos efetivos da União, dos Estados, do DF e dos Municípios, incluídas autarquias e fundações. Uma questão de transcrição da CF e uma questão sobre a idade aplicável com a LC não têm exatamente o mesmo enunciado.",
+          "**Inciso III, regra constitucional da União:** **62 anos para mulher e 65 para homem**, observados tempo de contribuição e demais requisitos. Atingir a idade, isoladamente, não preenche automaticamente todas as exigências. Aposentadoria voluntária também não se confunde com a compulsória aos 75.",
+          "**Estados, DF e Municípios:** a idade mínima é estabelecida mediante **emenda às respectivas Constituições e Leis Orgânicas**; tempo de contribuição e demais requisitos são estabelecidos em **lei complementar do respectivo ente**. Não transporte, como imposição universal, os 62/65 anos federais para qualquer caso estadual ou municipal.",
+          "**Apoio fora do art. 40:** o **art. 10, § 1º, I, da EC 103/2019**, enquanto aplicável à regra federal ali disciplinada, combina 62/65 anos com **25 anos de contribuição, 10 de serviço público e 5 no cargo efetivo**. Esses números não estão todos no inciso III do art. 40 e não são a única regra possível de aposentadoria de quem já estava no serviço público.",
+          "**Direito adquirido e transição:** uma reforma pode preservar requisitos já preenchidos e criar caminhos de transição. Assim, a data de ingresso e a regra aplicável importam em casos concretos. Para esta aula constitucional, domine as três hipóteses e identifique a fonte; não decore uma única fórmula como se resolvesse todos os servidores."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Marta, servidora federal, completou 62 anos e afirma que a idade basta para se aposentar. Paulo, servidor efetivo abrangido pela LC 152, completou 75 e quer permanecer até 78 porque não pretende pedir aposentadoria.",
+            "answer": "Marta precisa cumprir também os demais requisitos da regra aplicável. Paulo alcançou a idade da compulsória: não depende de sua vontade permanecer. São hipóteses diferentes."
+          }
+        ],
+        "traps": [
+          "Dispensar readaptação ou avaliações periódicas.",
+          "Confundir afastamento temporário com incapacidade permanente.",
+          "Responder 70 anos sem observar a LC 152 quando ela é exigida.",
+          "Universalizar 62/65 anos e 25/10/5 para todos os entes e transições."
+        ],
+        "tips": [
+          "**Incapacidade: sem readaptação. Compulsória: idade limite. Voluntária: requisitos cumulativos e regra aplicável.**"
+        ],
+        "sources": [
+          "oe14_cf",
+          "oe14_lc152",
+          "oe14_ec103"
+        ],
+        "supportLaw": [],
+        "quiz": [
+          "OE14-A02"
+        ]
+      },
+      {
+        "key": "OE14-U3",
+        "title": "Valores dos benefícios, pensão, reajuste e contribuição de aposentados",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**Proventos** são os valores recebidos na aposentadoria; **pensão por morte** é benefício dos dependentes, não uma aposentadoria concedida ao servidor falecido. **§ 3º:** as regras de cálculo dos proventos são disciplinadas em **lei do respectivo ente federativo**. O art. 40 não fornece uma fórmula única para toda aposentadoria.",
+          "**§ 2º:** os proventos não podem ficar abaixo do mínimo referido no art. 201, § 2º, nem superar o teto do RGPS, **observados os §§ 14 a 16**. Essa parte final é indispensável: a limitação ao teto se conecta à instituição da previdência complementar e à situação de quem já havia ingressado. Não conclua que todos os benefícios antigos de RPPS foram automaticamente reduzidos ao teto do INSS.",
+          "**Integralidade** e **paridade** são ideias distintas: a primeira se relaciona à referência usada para o valor inicial, especialmente a remuneração no cargo nas regras que a asseguram; a segunda, ao acompanhamento dos reajustes dos servidores ativos. Não são garantias universais de todo servidor efetivo. É preciso enquadramento em regra que as preserve.",
+          "**§ 8º:** os benefícios têm reajustamento para preservar, permanentemente, seu **valor real**, conforme critérios legais. Preservar poder de compra não significa garantir ao aposentado exatamente todo aumento da ativa. **§ 17:** os valores de remuneração considerados no cálculo do benefício devem ser atualizados na forma da lei.",
+          "**§ 7º:** a pensão por morte é concedida nos termos de **lei do respectivo ente**. O dispositivo manda observar o mínimo do art. 201, § 2º, quando for a **única fonte de renda formal** do dependente. Também exige tratamento diferenciado para morte dos servidores do **§ 4º-B** decorrente de **agressão sofrida no exercício ou em razão da função**. Isso não equivale a dizer que qualquer morte de qualquer servidor gera pensão integral automática.",
+          "**§ 18:** há contribuição sobre a parcela dos proventos e pensões que supera o **teto do RGPS**, com percentual igual ao previsto para os titulares de cargos efetivos. Exemplo meramente didático: se o teto fosse R$ 8 mil e o benefício R$ 10 mil, a parcela excedente seria R$ 2 mil; o exemplo não informa o teto vigente nem a alíquota de um caso real.",
+          "**Conexão identificada com o art. 149, § 1º-A:** em situação de déficit atuarial, a Constituição também prevê possibilidade de incidência ordinária de aposentados e pensionistas sobre valor superior ao salário mínimo, observada a disciplina jurídica aplicável. Portanto, não transforme a regra do § 18 em uma promessa de imunidade absoluta para todo benefício abaixo do teto, em qualquer situação.",
+          "**EC 103/2019, art. 9º, §§ 2º e 3º:** os benefícios pagos pelo RPPS ficam limitados a **aposentadorias e pensão por morte**. Afastamentos por incapacidade temporária e salário-maternidade são pagos diretamente pelo ente, sem correr à conta do RPPS. Servidor ter proteção não significa que todo pagamento saia do fundo previdenciário."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Uma questão afirma que todo aposentado fica livre de contribuição e que o reajuste para preservar valor real garante automaticamente todos os aumentos concedidos à ativa.",
+            "answer": "As duas afirmações são erradas. Há contribuição de aposentados e pensionistas nas hipóteses constitucionais. Preservação de valor real e paridade com a ativa são conceitos diferentes."
+          }
+        ],
+        "traps": [
+          "Chamar pensão de aposentadoria do dependente.",
+          "Omitir a ressalva dos §§ 14 a 16 ao estudar o teto.",
+          "Confundir reajuste com paridade ou aposentadoria com integralidade automática.",
+          "Afirmar isenção absoluta de aposentados."
+        ],
+        "tips": [
+          "**Valor inicial, reajuste e contribuição são perguntas diferentes. Confira cada regra e sua ressalva.**"
+        ],
+        "sources": [
+          "oe14_cf",
+          "oe14_ec103"
+        ],
+        "supportLaw": [],
+        "quiz": [
+          "OE14-A03"
+        ]
+      },
+      {
+        "key": "OE14-U4",
+        "title": "Requisitos diferenciados: exceções expressas e atualização posterior ao corte",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**§ 4º, no corte de 29/09/2026:** a regra é vedar requisitos ou critérios diferenciados para benefícios em RPPS, com as exceções dos **§§ 4º-A, 4º-B, 4º-C e 5º**. Não basta considerar uma profissão importante ou difícil para criar uma nova hipótese de aposentadoria diferenciada.",
+          "**§ 4º-A — deficiência:** lei complementar do respectivo ente pode estabelecer **idade e tempo de contribuição diferenciados** para servidor com deficiência, previamente submetido a **avaliação biopsicossocial por equipe multiprofissional e interdisciplinar**. Deficiência não é sinônimo de incapacidade permanente: uma pessoa com deficiência pode trabalhar e preencher uma regra diferenciada sem estar incapaz.",
+          "**§ 4º-B — carreiras expressamente indicadas:** lei complementar do ente pode estabelecer idade e contribuição diferenciadas para **agente penitenciário, agente socioeducativo** e policiais dos órgãos indicados nos **arts. 51, IV; 52, XIII; e 144, I a IV**. As remissões incluem polícias da Câmara e do Senado e, no art. 144, Polícia Federal, Rodoviária Federal, Ferroviária Federal e Polícias Civis. Não substitua essa lista por qualquer atividade considerada arriscada.",
+          "**Polícia Militar:** aparece no **art. 144, V**, e possui disciplina militar própria, especialmente o art. 42. Não a coloque na lista do § 4º-B por semelhança de nome. A regra dos militares estaduais será a etapa específica do percurso.",
+          "**§ 4º-C — exposição prejudicial à saúde:** lei complementar do ente pode diferenciar idade e contribuição quando houver **efetiva exposição a agentes químicos, físicos ou biológicos prejudiciais**, ou associação desses agentes. A Constituição veda caracterizar a hipótese apenas por **categoria profissional ou ocupação**. O nome do cargo, isoladamente, não substitui a exposição exigida.",
+          "**§ 5º — professor:** redução de **5 anos na idade mínima**, com comprovação do tempo de efetivo exercício de funções de magistério na **educação infantil, ensino fundamental e ensino médio**, fixado em lei complementar do ente. A previsão não inclui automaticamente professor universitário. No recorte federal geral, as idades de referência resultam em **57 anos para mulher e 60 para homem**, além dos demais requisitos aplicáveis.",
+          "**ATUALIZAÇÃO POSTERIOR AO CORTE, separada das questões de 29/09/2026:** a **EC 140, de 16/10/2026**, acrescentou o **§ 5º-A** e atualizou a lista de exceções do § 4º. O novo parágrafo prevê, para agentes comunitários de saúde e de combate às endemias, **57 anos para mulher e 60 para homem**, com mínimo de **25 anos de contribuição e de efetivo exercício na atividade**.",
+          "A EC 140 contém também **regras de transição próprias**. Não use os números do § 5º-A para resolver sem análise todo caso de agente que já estava na atividade. Nesta aula, o § 5º-A é atualização identificada; os exercícios seguem o corte indicado. Ver a emenda atual não autoriza alterar silenciosamente o gabarito de uma questão situada antes dela."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Um professor universitário exige a redução do § 5º somente por ser professor. Outro servidor quer aposentadoria diferenciada apenas porque o nome de sua profissão consta de uma lista informal de trabalhos perigosos.",
+            "answer": "Nenhum argumento basta. O § 5º refere-se ao magistério nos níveis de educação básica indicados. As demais hipóteses diferenciadas precisam se enquadrar nas previsões constitucionais, com os requisitos e a disciplina aplicáveis."
+          }
+        ],
+        "traps": [
+          "Deficiência como incapacidade obrigatória.",
+          "Risco genérico como autorização para qualquer carreira.",
+          "Professor universitário como destinatário automático do § 5º.",
+          "Substituir exposição efetiva por nome da categoria.",
+          "Misturar a EC 140 com o corte anterior."
+        ],
+        "tips": [
+          "**Exceção precisa de enquadramento: deficiência, carreiras indicadas, exposição efetiva e magistério básico; EC 140 em bloco temporal separado.**"
+        ],
+        "sources": [
+          "oe14_cf",
+          "oe14_ec103",
+          "oe14_ec140"
+        ],
+        "supportLaw": [],
+        "quiz": [
+          "OE14-A04"
+        ]
+      },
+      {
+        "key": "OE14-U5",
+        "title": "Acumulação, contagem de tempo e teto: confira as exceções",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**§ 6º:** em regra, é vedado receber **mais de uma aposentadoria à conta de RPPS**, ressalvadas as decorrentes de **cargos acumuláveis na forma da Constituição**. Aplicam-se ainda outras vedações, regras e condições de acumulação de benefícios estabelecidas no RGPS. Uma exceção não elimina todos os demais requisitos.",
+          "Exemplo: uma professora que exerceu dois cargos constitucionalmente acumuláveis pode, preenchidos os requisitos de cada vínculo, enquadrar-se na ressalva. Já possuir dois vínculos que nunca puderam ser acumulados não se torna válido apenas porque chegou a hora de aposentar. Não há autorização irrestrita a qualquer quantidade de aposentadorias.",
+          "**Conexão com art. 37, § 10:** receber proventos do art. 40 ou dos arts. 42 e 142 junto com remuneração de cargo, emprego ou função pública é, em regra, vedado. As ressalvas são **cargos acumuláveis**, **cargos eletivos** e **cargos em comissão de livre nomeação e exoneração declarados em lei**. Não confunda aposentadoria mais aposentadoria com aposentadoria mais remuneração da ativa.",
+          "**§ 9º:** o tempo de contribuição **federal, estadual, distrital ou municipal** é contado para aposentadoria, observados os §§ 9º e 9º-A do art. 201; o tempo de serviço correspondente conta para **disponibilidade**. O art. 201 assegura contagem recíproca e compensação financeira entre regimes nas condições constitucionais. Compensação é um acerto entre os regimes, não um segundo benefício pago ao segurado pelo mesmo período.",
+          "Exemplo: tempo contribuído em um vínculo anterior pode ser levado ao regime de destino mediante comprovação e procedimentos aplicáveis. **Não pode ser reutilizado para financiar duas aposentadorias como se fossem duas contribuições distintas.** E reconhecer tempo válido não significa inventar tempo que não existiu.",
+          "**§ 10:** lei não pode criar **contagem de tempo de contribuição fictício**. Não é permitido conceder, sem suporte constitucional, anos adicionais imaginários apenas para antecipar uma aposentadoria. Diferencie isso da contagem legítima e comprovada de um período efetivamente reconhecido pela ordem jurídica.",
+          "**§ 11, literalidade:** o teto do art. 37, XI, é referido para a soma de proventos de inatividade e das combinações ali descritas. **Interpretação do STF, Temas 377 e 384:** nos casos de acumulação de cargos, empregos e funções **autorizados pela Constituição**, o teto é considerado em relação a **cada vínculo**, sem aplicar o limite ao somatório como se fosse um só. Não transforme a leitura isolada do § 11 numa regra absoluta que ignore essa jurisprudência.",
+          "As regras de acumulação de aposentadoria com pensão ou de pensões entre regimes podem envolver a **EC 103/2019, art. 24**, e direitos adquiridos. O art. 40, § 6º, sozinho não resolve todas essas combinações. Nesta aula, o foco é reconhecer a vedação, a ressalva dos cargos acumuláveis e a necessidade de verificar as demais regras."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Servidor quer contar os mesmos dez anos, já utilizados em uma aposentadoria, novamente para obter outra, sem um segundo período contributivo correspondente. Sustenta que contagem recíproca permite duplicar o período.",
+            "answer": "A contagem recíproca permite aproveitar tempo reconhecido segundo as regras, não duplicar um mesmo período já utilizado como se houvesse dois tempos independentes. Também não autoriza tempo fictício."
+          }
+        ],
+        "traps": [
+          "Trocar vedação com ressalva por proibição absoluta.",
+          "Supor que dois regimes permitem duplicar o mesmo período.",
+          "Confundir contagem recíproca com tempo fictício.",
+          "Ignorar a leitura do STF sobre teto nas acumulações constitucionalmente admitidas."
+        ],
+        "tips": [
+          "**Acumulação exige autorização; contagem exige tempo válido; teto exige olhar o vínculo e a jurisprudência.**"
+        ],
+        "sources": [
+          "oe14_cf",
+          "oe14_ec103",
+          "oe14_t377",
+          "oe14_t384"
+        ],
+        "supportLaw": [],
+        "quiz": [
+          "OE14-A05"
+        ]
+      },
+      {
+        "key": "OE14-U6",
+        "title": "Previdência complementar, abono de permanência e gestão do regime",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**§ 14:** União, Estados, DF e Municípios **instituirão**, por **lei de iniciativa do respectivo Poder Executivo**, previdência complementar para servidores de cargo efetivo. Observe o teto dos benefícios do RGPS para aposentadorias e pensões do RPPS, com a ressalva do **§ 16**. O texto atual não usa a antiga fórmula poderão instituir.",
+          "**§ 15:** o plano complementar deve ser oferecido **somente na modalidade contribuição definida**, observar o art. 202 e ser efetivado por **entidade fechada ou aberta de previdência complementar**. Contribuição definida não é uma promessa constitucional de receber, em qualquer hipótese, o último salário integral.",
+          "**§ 16:** para servidor que ingressou no serviço público **até a publicação do ato que instituiu o correspondente regime complementar**, os §§ 14 e 15 somente podem ser aplicados mediante **opção prévia e expressa**. A simples criação do regime não prova que todo servidor antigo aderiu. Diferencie a instituição do regime pelo ente, o enquadramento do servidor e a adesão ao plano.",
+          "**§ 19 — abono de permanência:** servidor de cargo efetivo que completou as exigências para aposentadoria **voluntária** e prefere continuar em atividade **poderá** ter direito a abono, conforme critérios de **lei do respectivo ente**. O valor é **no máximo** o da contribuição previdenciária, até a idade da aposentadoria compulsória. A redação geral não promete pagamento automático e ilimitado a qualquer pessoa que queira continuar trabalhando.",
+          "Exemplo: contribuir R$ 900 não permite concluir, apenas com o § 19, que o abono será R$ 1.200. Também não basta completar idade sem preencher os demais requisitos da voluntária. **Apoio identificado:** existem regras específicas da EC 103 para o abono federal; não confunda essas previsões com a literalidade geral do § 19.",
+          "**§ 20:** cada ente federativo não pode ter **mais de um RPPS nem mais de um órgão ou entidade gestora** desse regime, abrangendo todos os Poderes, órgãos e entidades autárquicas e fundacionais. Executivo, Legislativo e Judiciário não ganham, por autonomia, autorização para criar três regimes próprios no mesmo ente. Regimes de entes diferentes e o regime dos militares não devem ser confundidos com esse fracionamento civil.",
+          "**§ 22:** é vedada a **instituição de novos RPPS**. Lei complementar **federal** deve fixar normas gerais para os já existentes: extinção e migração ao RGPS; arrecadação, aplicação e uso de recursos; fiscalização e controles; equilíbrio financeiro e atuarial; fundos; equacionamento de déficit; gestão e transparência; responsabilização; consórcios; base de cálculo e alíquotas. Não confunda vedação de novo RPPS com obrigação de criar previdência complementar.",
+          "**§ 21:** consta revogado no texto compilado, observadas as disposições de vigência da EC 103 aplicáveis aos entes. Não memorize sua antiga regra como se fosse uma garantia geral atual. Para fechar o artigo, compare sempre a redação, o recorte temporal e a lei exigida em cada dispositivo.",
+          "**Próxima etapa do percurso:** **Aula 15 — estabilidade dos servidores públicos, art. 41**, com perda do cargo, reintegração e disponibilidade. A previdência estudada aqui não encerra todo o tópico 3: ainda seguiremos a sequência de estabilidade e militares dos Estados."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Lei institui previdência complementar e afirma que todo servidor antigo aderiu pelo silêncio. A mesma lei cria um RPPS para cada Poder e promete abono acima da contribuição.",
+            "answer": "As três conclusões contrariam as regras estudadas: § 16 exige opção prévia e expressa no seu recorte; § 20 veda multiplicidade por ente; § 19 limita o abono, na regra geral, ao máximo da contribuição."
+          }
+        ],
+        "traps": [
+          "Poderão instituir em lugar de instituirão no § 14.",
+          "Benefício definido em lugar de contribuição definida.",
+          "Apenas entidade fechada, excluindo indevidamente a aberta.",
+          "Opção tácita para servidor do § 16.",
+          "Abono automático, acima da contribuição ou além da compulsória.",
+          "Um RPPS por Poder ou criação livre de novo RPPS."
+        ],
+        "tips": [
+          "**Complementar: lei do Executivo, contribuição definida e opção expressa no § 16. Abono: poderá, conforme lei, no máximo a contribuição.**"
+        ],
+        "sources": [
+          "oe14_cf",
+          "oe14_ec103"
+        ],
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 40, § 19",
+            "text": "Observados critérios a serem estabelecidos em lei do respectivo ente federativo, o servidor titular de cargo efetivo que tenha completado as exigências para a aposentadoria voluntária e que opte por permanecer em atividade poderá fazer jus a um abono de permanência equivalente, no máximo, ao valor da sua contribuição previdenciária, até completar a idade para aposentadoria compulsória."
+          }
+        ],
+        "quiz": [
+          "OE14-A06"
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "id": "OE14-F1",
+        "q": "Quem integra RPPS e qual o alcance do § 13?",
+        "a": "O art. 40 trata dos titulares de cargo efetivo abrangidos por RPPS. Exclusivamente comissionado, temporário, inclusive mandato eletivo, e empregado público seguem RGPS no § 13. Servidor efetivo já segurado de RPPS em mandato: art. 38, V, mantém regime do ente de origem. Militares têm disciplina própria.",
+        "lesson": "OE14"
+      },
+      {
+        "id": "OE14-F2",
+        "q": "O que significam contributivo, solidário e equilíbrio financeiro e atuarial?",
+        "a": "Há contribuição do ente, ativos, aposentados e pensionistas, com regras de incidência. O financiamento não é mera poupança individual. Financeiro: fluxo para pagar obrigações; atuarial: projeção sustentável de receitas, despesas e riscos no tempo.",
+        "lesson": "OE14"
+      },
+      {
+        "id": "OE14-F3",
+        "q": "Quais são as três aposentadorias e as idades essenciais?",
+        "a": "Incapacidade permanente sem readaptação possível, com avaliações periódicas; compulsória, CF 70 ou 75 na forma de LC, com LC 152 fixando 75 para os cargos efetivos abrangidos; voluntária federal 62 mulher/65 homem mais requisitos. Estados/DF/Municípios: idade por emenda à Constituição/Lei Orgânica; outros requisitos por LC do ente.",
+        "lesson": "OE14"
+      },
+      {
+        "id": "OE14-F4",
+        "q": "Valor real, integralidade, paridade e contribuição são iguais?",
+        "a": "Não. Cálculo depende de lei e enquadramento; reajuste preserva valor real e não garante paridade universal. § 2º: piso e teto com ressalva dos §§ 14 a 16. § 18: contribuição sobre excedente do teto, sem ignorar regras conexas como art. 149. Pensão é dos dependentes e segue lei e requisitos próprios.",
+        "lesson": "OE14"
+      },
+      {
+        "id": "OE14-F5",
+        "q": "Quais as exceções diferenciadas no corte e o que mudou depois?",
+        "a": "No corte de 29/09/2026: deficiência com avaliação biopsicossocial; carreiras indicadas no § 4º-B; exposição efetiva do § 4º-C; professor de educação infantil/fundamental/médio com redução de 5 anos. EC 140 de 16/10/2026 é posterior: § 5º-A para agentes de saúde/endemias, 57 mulher/60 homem e 25 de contribuição e atividade, com transições próprias.",
+        "lesson": "OE14"
+      },
+      {
+        "id": "OE14-F6",
+        "q": "Pode haver duas aposentadorias, tempo fictício e soma automática para o teto?",
+        "a": "§ 6º ressalva aposentadorias de cargos constitucionalmente acumuláveis; demais regras continuam exigíveis. § 9º permite contagem nos termos constitucionais, sem reutilizar tempo já usado como se fosse outro; § 10 veda tempo fictício. Temas 377/384: teto por vínculo em acumulações autorizadas, sem generalizar uma soma absoluta.",
+        "lesson": "OE14"
+      },
+      {
+        "id": "OE14-F7",
+        "q": "O que memorizar da previdência complementar?",
+        "a": "§ 14: instituirão por lei de iniciativa do Executivo, com teto do RGPS e ressalva do § 16. § 15: contribuição definida, entidade fechada ou aberta. § 16: servidor abrangido pela regra temporal exige opção prévia e expressa; silêncio não comprova opção.",
+        "lesson": "OE14"
+      },
+      {
+        "id": "OE14-F8",
+        "q": "Quais as palavras decisivas do abono e da gestão?",
+        "a": "§ 19: cargo efetivo, requisitos da voluntária, permanecer na ativa, poderá conforme lei, no máximo contribuição, até compulsória. § 20: um RPPS e uma gestora por ente. § 22: vedados novos RPPS; LC federal para normas gerais dos existentes. Próxima aula: art. 41.",
+        "lesson": "OE14"
+      }
+    ],
+    "sessions": [
+      {
+        "title": "Sessão 1 · regimes, aposentadorias e benefícios",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "title": "Sessão 2 · exceções, tempo, complementar e gestão",
+        "start": 3,
+        "end": 5
+      }
+    ],
+    "practiceMeta": {
+      "questions": 12,
+      "inline": 6,
+      "final": 6,
+      "authoral": 12,
+      "adapted": 0,
+      "cards": 8
+    },
+    "reviewRows": [
+      [
+        "Quem integra RPPS e qual o alcance do § 13?",
+        "O art. 40 trata dos titulares de cargo efetivo abrangidos por RPPS. Exclusivamente comissionado, temporário, inclusive mandato eletivo, e empregado público seguem RGPS no § 13. Servidor efetivo já segurado de RPPS em mandato: art. 38, V, mantém regime do ente de origem. Militares têm disciplina própria."
+      ],
+      [
+        "O que significam contributivo, solidário e equilíbrio financeiro e atuarial?",
+        "Há contribuição do ente, ativos, aposentados e pensionistas, com regras de incidência. O financiamento não é mera poupança individual. Financeiro: fluxo para pagar obrigações; atuarial: projeção sustentável de receitas, despesas e riscos no tempo."
+      ],
+      [
+        "Quais são as três aposentadorias e as idades essenciais?",
+        "Incapacidade permanente sem readaptação possível, com avaliações periódicas; compulsória, CF 70 ou 75 na forma de LC, com LC 152 fixando 75 para os cargos efetivos abrangidos; voluntária federal 62 mulher/65 homem mais requisitos. Estados/DF/Municípios: idade por emenda à Constituição/Lei Orgânica; outros requisitos por LC do ente."
+      ],
+      [
+        "Valor real, integralidade, paridade e contribuição são iguais?",
+        "Não. Cálculo depende de lei e enquadramento; reajuste preserva valor real e não garante paridade universal. § 2º: piso e teto com ressalva dos §§ 14 a 16. § 18: contribuição sobre excedente do teto, sem ignorar regras conexas como art. 149. Pensão é dos dependentes e segue lei e requisitos próprios."
+      ],
+      [
+        "Quais as exceções diferenciadas no corte e o que mudou depois?",
+        "No corte de 29/09/2026: deficiência com avaliação biopsicossocial; carreiras indicadas no § 4º-B; exposição efetiva do § 4º-C; professor de educação infantil/fundamental/médio com redução de 5 anos. EC 140 de 16/10/2026 é posterior: § 5º-A para agentes de saúde/endemias, 57 mulher/60 homem e 25 de contribuição e atividade, com transições próprias."
+      ],
+      [
+        "Pode haver duas aposentadorias, tempo fictício e soma automática para o teto?",
+        "§ 6º ressalva aposentadorias de cargos constitucionalmente acumuláveis; demais regras continuam exigíveis. § 9º permite contagem nos termos constitucionais, sem reutilizar tempo já usado como se fosse outro; § 10 veda tempo fictício. Temas 377/384: teto por vínculo em acumulações autorizadas, sem generalizar uma soma absoluta."
+      ],
+      [
+        "O que memorizar da previdência complementar?",
+        "§ 14: instituirão por lei de iniciativa do Executivo, com teto do RGPS e ressalva do § 16. § 15: contribuição definida, entidade fechada ou aberta. § 16: servidor abrangido pela regra temporal exige opção prévia e expressa; silêncio não comprova opção."
+      ],
+      [
+        "Quais as palavras decisivas do abono e da gestão?",
+        "§ 19: cargo efetivo, requisitos da voluntária, permanecer na ativa, poderá conforme lei, no máximo contribuição, até compulsória. § 20: um RPPS e uma gestora por ente. § 22: vedados novos RPPS; LC federal para normas gerais dos existentes. Próxima aula: art. 41."
+      ]
+    ]
+  },
+  "questions": [
+    {
+      "id": "OE14-A01",
+      "d": "DC",
+      "t": "DC3",
+      "lesson": "OE14",
+      "unit": 0,
+      "q": "Clara ocupa exclusivamente cargo em comissão, sem vínculo efetivo. Bruno, segurado de RPPS, afasta-se do cargo efetivo para exercer mandato eletivo. Conforme os arts. 40, § 13, e 38, V:",
+      "o": [
+        "ambos passam necessariamente ao RPPS do ente do mandato.",
+        "Clara vincula-se ao RGPS; Bruno permanece no RPPS do ente de origem.",
+        "Clara vincula-se ao RPPS por trabalhar no governo; Bruno perde a filiação anterior.",
+        "ambos podem escolher livremente entre RPPS e RGPS, sem regra legal."
+      ],
+      "a": 1,
+      "w": [
+        "O comissionado exclusivo está no RGPS; Bruno mantém o regime de origem.",
+        "Correta. O § 13 e o art. 38, V, distinguem os vínculos e mantêm a filiação de Bruno.",
+        "Trabalhar no governo não basta para integrar RPPS.",
+        "A filiação depende do enquadramento jurídico, não de livre escolha sem lei."
+      ],
+      "e": "O tipo de vínculo decide o enquadramento; a permanência no RPPS de origem não se estende indistintamente a todo eleito.",
+      "i": "O tipo de vínculo decide o enquadramento; a permanência no RPPS de origem não se estende indistintamente a todo eleito.",
+      "p": "Não apague a palavra exclusivamente nem a condição de já segurado do RPPS.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização do Estado · Aula 14 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OE14-A02",
+      "d": "DC",
+      "t": "DC3",
+      "lesson": "OE14",
+      "unit": 1,
+      "q": "Sobre aposentadoria por incapacidade permanente, conforme o art. 40, § 1º, I, assinale a correta:",
+      "o": [
+        "basta qualquer limitação, ainda que a readaptação seja possível.",
+        "a classificação como permanente afasta todas as avaliações futuras.",
+        "pressupõe incapacidade permanente no cargo e impossibilidade de readaptação, com avaliações periódicas obrigatórias na forma da lei.",
+        "é a mesma hipótese da aposentadoria compulsória por idade."
+      ],
+      "a": 2,
+      "w": [
+        "O dispositivo exige que o servidor seja insuscetível de readaptação.",
+        "O artigo determina avaliações periódicas obrigatórias.",
+        "Correta. A alternativa mantém os requisitos e a verificação periódica expressa.",
+        "Incapacidade e idade compulsória são hipóteses distintas."
+      ],
+      "e": "A incapacidade deve ser permanente no cargo, sem readaptação possível, e as avaliações periódicas continuam previstas.",
+      "i": "A incapacidade deve ser permanente no cargo, sem readaptação possível, e as avaliações periódicas continuam previstas.",
+      "p": "Permanente não significa dispensado de reavaliação.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização do Estado · Aula 14 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OE14-A03",
+      "d": "DC",
+      "t": "DC3",
+      "lesson": "OE14",
+      "unit": 2,
+      "q": "Quanto a cálculo e reajuste dos benefícios do RPPS, o art. 40 estabelece que:",
+      "o": [
+        "o cálculo é disciplinado em lei do ente e o reajustamento preserva valor real, sem assegurar por isso paridade universal com a ativa.",
+        "todo aposentado recebe obrigatoriamente a última remuneração integral.",
+        "preservar valor real significa receber automaticamente toda vantagem nova dos ativos.",
+        "o § 2º afasta expressamente qualquer relação com os §§ 14 a 16."
+      ],
+      "a": 0,
+      "w": [
+        "Correta. Os §§ 3º e 8º tratam de cálculo legal e preservação de valor real, conceitos distintos de integralidade e paridade gerais.",
+        "Integralidade depende da regra e do enquadramento, não é universal.",
+        "Preservação de valor real não equivale, por si, à paridade.",
+        "O § 2º manda justamente observar os §§ 14 a 16."
+      ],
+      "e": "Cálculo, reajustamento e paridade são perguntas diferentes; leia também as ressalvas do teto.",
+      "i": "Cálculo, reajustamento e paridade são perguntas diferentes; leia também as ressalvas do teto.",
+      "p": "Não transforme preservação de poder de compra em equiparação automática à ativa.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização do Estado · Aula 14 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OE14-A04",
+      "d": "DC",
+      "t": "DC3",
+      "lesson": "OE14",
+      "unit": 3,
+      "q": "Considerando o art. 40 no corte de 29/09/2026, assinale a alternativa correta:",
+      "o": [
+        "o § 4º-C admite enquadramento somente pelo nome da categoria profissional.",
+        "o § 5º estende automaticamente a redução de idade a todo professor universitário.",
+        "qualquer atividade de risco autoriza, diretamente, criar hipótese fora da lista constitucional.",
+        "a deficiência exige avaliação biopsicossocial no § 4º-A; o § 4º-C exige exposição efetiva aos agentes indicados."
+      ],
+      "a": 3,
+      "w": [
+        "A caracterização por categoria ou ocupação é vedada nessa hipótese.",
+        "O § 5º indica educação infantil, ensino fundamental e médio.",
+        "A exceção precisa corresponder à previsão constitucional e à disciplina aplicável.",
+        "Correta. A alternativa respeita a avaliação prévia e a exposição efetiva, sem ampliar as hipóteses."
+      ],
+      "e": "Deficiência, carreiras listadas, exposição efetiva e magistério básico têm requisitos próprios.",
+      "i": "Deficiência, carreiras listadas, exposição efetiva e magistério básico têm requisitos próprios.",
+      "p": "Exceção expressa não vira autorização genérica por risco ou profissão.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização do Estado · Aula 14 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OE14-A05",
+      "d": "DC",
+      "t": "DC3",
+      "lesson": "OE14",
+      "unit": 4,
+      "q": "Uma servidora exerceu dois cargos de professor constitucionalmente acumuláveis e preencheu os requisitos previdenciários de ambos. Sobre o art. 40, § 6º:",
+      "o": [
+        "a segunda aposentadoria é absolutamente proibida, sem exceção.",
+        "o caso pode enquadrar-se na ressalva dos cargos acumuláveis, observadas as demais regras.",
+        "a Constituição permite receber número ilimitado de aposentadorias de RPPS.",
+        "a exceção dispensa completar os requisitos de cada vínculo."
+      ],
+      "a": 1,
+      "w": [
+        "O § 6º contém ressalva expressa para cargos acumuláveis.",
+        "Correta. A ressalva existe, mas não elimina os demais requisitos e condições.",
+        "A autorização não é irrestrita nem ilimitada.",
+        "Os requisitos de cada aposentadoria continuam necessários."
+      ],
+      "e": "A regra veda mais de uma aposentadoria de RPPS, mas ressalva cargos constitucionalmente acumuláveis e exige os demais requisitos.",
+      "i": "A regra veda mais de uma aposentadoria de RPPS, mas ressalva cargos constitucionalmente acumuláveis e exige os demais requisitos.",
+      "p": "Evite tanto proibição absoluta quanto liberação irrestrita.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização do Estado · Aula 14 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OE14-A06",
+      "d": "DC",
+      "t": "DC3",
+      "lesson": "OE14",
+      "unit": 5,
+      "q": "Segundo a redação geral do art. 40, § 19, o abono de permanência:",
+      "o": [
+        "é sempre automático, bastando manifestar vontade de continuar trabalhando.",
+        "pode ser superior à contribuição previdenciária e continuar após a compulsória.",
+        "poderá ser devido segundo critérios legais ao efetivo que preenche a voluntária e permanece em atividade, no máximo no valor da contribuição, até a compulsória.",
+        "exige que o servidor já esteja aposentado e volte a exercer o mesmo cargo."
+      ],
+      "a": 2,
+      "w": [
+        "É preciso preencher requisitos da voluntária e observar critérios legais.",
+        "A regra geral fixa máximo e limite temporal.",
+        "Correta. A alternativa preserva poderá, lei, voluntária, máximo e idade compulsória.",
+        "A hipótese é de permanência na ativa, não de aposentadoria já concedida."
+      ],
+      "e": "Abono não é aposentadoria: exige preencher a voluntária e permanecer trabalhando nas condições legais.",
+      "i": "Abono não é aposentadoria: exige preencher a voluntária e permanecer trabalhando nas condições legais.",
+      "p": "Memorize poderá e no máximo, sem confundir regras federais específicas com o texto geral.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização do Estado · Aula 14 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OE14-A07",
+      "d": "DC",
+      "t": "DC3",
+      "lesson": "OE14",
+      "unit": 1,
+      "q": "Uma questão pergunta a idade da aposentadoria compulsória de servidor titular de cargo efetivo abrangido pela LC 152/2015. A resposta, distinguindo o apoio legal da literalidade constitucional, é:",
+      "o": [
+        "75 anos; o art. 40, § 1º, II, conserva a fórmula 70 ou 75 na forma de lei complementar.",
+        "70 anos em todos os entes; lei complementar não pode fixar 75.",
+        "65 anos para homem e 62 para mulher, porque compulsória e voluntária são iguais.",
+        "75 anos somente se o servidor pedir a aposentadoria."
+      ],
+      "a": 0,
+      "w": [
+        "Correta. A LC 152 fixa 75 para os cargos efetivos abrangidos, enquanto o inciso constitucional mantém sua redação própria.",
+        "A lei complementar mencionada fixa 75 para essa hipótese.",
+        "62/65 são referências da voluntária federal, não da compulsória.",
+        "Compulsória não depende de pedido para ultrapassar a idade limite."
+      ],
+      "e": "Quando o enunciado exige a LC 152, responda 75 para o servidor efetivo abrangido; não confunda com transcrição do inciso ou aposentadoria voluntária.",
+      "i": "Quando o enunciado exige a LC 152, responda 75 para o servidor efetivo abrangido; não confunda com transcrição do inciso ou aposentadoria voluntária.",
+      "p": "Leia qual fonte o enunciado manda aplicar.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização do Estado · Aula 14 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp152.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OE14-A08",
+      "d": "DC",
+      "t": "DC3",
+      "lesson": "OE14",
+      "unit": 1,
+      "q": "À luz do art. 40, § 1º, III, assinale a alternativa correta sobre aposentadoria voluntária:",
+      "o": [
+        "a Constituição impõe diretamente 62/65 anos a todos os servidores estaduais e municipais, sem papel da legislação local.",
+        "a idade mínima sozinha dispensa tempo de contribuição e demais requisitos.",
+        "a idade municipal é fixada exclusivamente por decreto do Prefeito.",
+        "na União, as referências são 62 anos para mulher e 65 para homem; nos demais entes, idade por emenda à Constituição ou Lei Orgânica, com os demais requisitos em LC do ente."
+      ],
+      "a": 3,
+      "w": [
+        "O inciso distingue a União dos Estados, DF e Municípios.",
+        "Os requisitos aplicáveis são cumulativos.",
+        "A fonte indicada para idade é emenda à Constituição ou Lei Orgânica, não decreto.",
+        "Correta. A alternativa reproduz a divisão de fontes e competências prevista no inciso."
+      ],
+      "e": "União e demais entes têm referências constitucionais diferentes; idade não substitui os demais requisitos.",
+      "i": "União e demais entes têm referências constitucionais diferentes; idade não substitui os demais requisitos.",
+      "p": "Não universalize a regra federal nem troque emenda por decreto.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização do Estado · Aula 14 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OE14-A09",
+      "d": "DC",
+      "t": "DC3",
+      "lesson": "OE14",
+      "unit": 2,
+      "q": "Sobre a pensão por morte e a contribuição de aposentados e pensionistas, é correto afirmar:",
+      "o": [
+        "a pensão sempre reproduz integralmente a remuneração do servidor, sem depender de lei.",
+        "a pensão segue lei do ente e os requisitos do § 7º; o § 18 prevê contribuição sobre a parcela acima do teto do RGPS, sem afastar a análise de regras conexas.",
+        "aposentadoria ou pensão eliminam definitivamente qualquer possibilidade de contribuição.",
+        "o § 7º reserva tratamento diferenciado a toda morte de qualquer servidor, independentemente da causa."
+      ],
+      "a": 1,
+      "w": [
+        "O § 7º remete à lei do ente e não cria integralidade universal.",
+        "Correta. A alternativa distingue a disciplina da pensão da regra de contribuição e evita uma imunidade absoluta.",
+        "O caput e o § 18 preveem custeio por aposentados e pensionistas nas hipóteses constitucionais.",
+        "O recorte especial é morte dos servidores do § 4º-B por agressão no exercício ou em razão da função."
+      ],
+      "e": "Pensão tem requisitos próprios; aposentados e pensionistas participam do custeio nas hipóteses constitucionais.",
+      "i": "Pensão tem requisitos próprios; aposentados e pensionistas participam do custeio nas hipóteses constitucionais.",
+      "p": "Não use sempre integral nem nunca contribui.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização do Estado · Aula 14 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OE14-A10",
+      "d": "DC",
+      "t": "DC3",
+      "lesson": "OE14",
+      "unit": 5,
+      "q": "Sobre a previdência complementar dos §§ 14 a 16 do art. 40, assinale a correta:",
+      "o": [
+        "o regime só pode ser efetivado por entidade fechada, sendo vedada a aberta.",
+        "o § 15 exige benefício definido e garante a última remuneração integral a qualquer participante.",
+        "a instituição ocorre por lei de iniciativa do Executivo; o plano é de contribuição definida e a regra do § 16 exige opção prévia e expressa do servidor ali abrangido.",
+        "para o servidor do § 16, o silêncio equivale constitucionalmente à opção expressa."
+      ],
+      "a": 2,
+      "w": [
+        "O § 15 admite entidade fechada ou aberta.",
+        "A modalidade exigida é contribuição definida; a garantia universal afirmada não existe no parágrafo.",
+        "Correta. A alternativa preserva iniciativa, modalidade e requisito expresso de opção.",
+        "Opção prévia e expressa não se presume apenas pelo silêncio."
+      ],
+      "e": "Lei de iniciativa do Executivo, contribuição definida e opção prévia e expressa no recorte temporal do § 16 são os pontos decisivos.",
+      "i": "Lei de iniciativa do Executivo, contribuição definida e opção prévia e expressa no recorte temporal do § 16 são os pontos decisivos.",
+      "p": "Não confunda instituir o regime, enquadrar o servidor e aderir ao plano.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização do Estado · Aula 14 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OE14-A11",
+      "d": "DC",
+      "t": "DC3",
+      "lesson": "OE14",
+      "unit": 5,
+      "q": "Um ente quer criar hoje um RPPS para cada Poder. Segundo os §§ 20 e 22 do art. 40:",
+      "o": [
+        "cada Poder pode criar quantos RPPS entender adequados, por autonomia.",
+        "a vedação só alcança o Executivo, excluindo autarquias e fundações.",
+        "a previdência complementar elimina a vedação de criar novos RPPS.",
+        "é vedado mais de um RPPS e mais de uma gestora por ente; também é vedada a instituição de novos RPPS, com normas gerais federais para os existentes."
+      ],
+      "a": 3,
+      "w": [
+        "A autonomia não afasta a unidade prevista no § 20.",
+        "O alcance inclui Poderes, órgãos, autarquias e fundações.",
+        "Previdência complementar e criação de RPPS são institutos diferentes.",
+        "Correta. A alternativa reúne a unidade por ente e a vedação de novos regimes, sem confundir complementar com RPPS."
+      ],
+      "e": "Unidade por ente e vedação de novos RPPS convivem com a instituição da previdência complementar.",
+      "i": "Unidade por ente e vedação de novos RPPS convivem com a instituição da previdência complementar.",
+      "p": "Um por ente não significa um por Poder.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização do Estado · Aula 14 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OE14-A12",
+      "d": "DC",
+      "t": "DC3",
+      "lesson": "OE14",
+      "unit": 4,
+      "q": "A respeito de contagem de tempo e teto remuneratório, assinale a alternativa correta:",
+      "o": [
+        "a contagem constitucional exige tempo reconhecido sem duplicação indevida, o § 10 veda tempo fictício e os Temas 377/384 consideram cada vínculo nas acumulações constitucionalmente autorizadas.",
+        "a contagem recíproca permite usar novamente o mesmo período já consumido em outra aposentadoria, como se fosse contribuição distinta.",
+        "lei pode livremente criar anos fictícios para qualquer servidor.",
+        "o STF proíbe analisar o teto por vínculo em toda hipótese de acumulação constitucionalmente permitida."
+      ],
+      "a": 0,
+      "w": [
+        "Correta. A alternativa distingue tempo válido, vedação de ficção e jurisprudência do teto por vínculo nas acumulações admitidas.",
+        "Contagem recíproca não transforma o mesmo período em dois tempos contributivos independentes.",
+        "O § 10 veda qualquer forma legal de tempo de contribuição fictício no recorte constitucional.",
+        "Os Temas 377 e 384 adotam consideração de cada vínculo nas acumulações autorizadas."
+      ],
+      "e": "Contagem recíproca não é duplicação ou ficção. A jurisprudência do teto exige atenção ao caso de acumulação autorizado.",
+      "i": "Contagem recíproca não é duplicação ou ficção. A jurisprudência do teto exige atenção ao caso de acumulação autorizado.",
+      "p": "Não use a palavra soma para apagar a jurisprudência ou a contagem para criar tempo.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização do Estado · Aula 14 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    }
+  ],
+  "sources": [
+    {
+      "id": "oe14_cf",
+      "title": "Constituição Federal — art. 40; conexões com arts. 37, 38, 42, 149 e 201; leitura com corte de 29/09/2026 e atualização posterior identificada",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+    },
+    {
+      "id": "oe14_ec103",
+      "title": "EC 103/2019 — reforma previdenciária; arts. 9º, 10, 24, 35 e 36 como apoios identificados",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm"
+    },
+    {
+      "id": "oe14_lc152",
+      "title": "LC 152/2015 — aposentadoria compulsória aos 75 anos para os agentes abrangidos",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp152.htm"
+    },
+    {
+      "id": "oe14_t377",
+      "title": "STF, Tema 377 — teto considerado por vínculo em acumulações constitucionalmente autorizadas",
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=3874667&numeroProcesso=612975&numeroTema=377"
+    },
+    {
+      "id": "oe14_t384",
+      "title": "STF, Tema 384 — mesma tese sobre teto e acumulação constitucionalmente autorizada",
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=2694206&numeroProcesso=602043&numeroTema=384"
+    },
+    {
+      "id": "oe14_ec140",
+      "title": "EC 140/2026 — atualização de 16/10/2026 posterior ao corte: § 5º-A e alteração do § 4º; transições na própria emenda",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc140.htm"
+    }
+  ]
+}

@@ -1,0 +1,811 @@
+{
+  "lesson": {
+    "id": "OE16",
+    "topic": "DC3",
+    "number": 16,
+    "title": "Militares dos Estados, DF e Territórios — art. 42",
+    "goal": "Compreender o art. 42 e as remissões dos militares estaduais: regime, carreira, patentes e pensionistas, direitos e proibições, acumulação, elegibilidade e distinções entre oficiais e praças.",
+    "minutes": 100,
+    "units": [
+      {
+        "key": "OE16-U1",
+        "title": "Quem são os militares estaduais e por que seu regime é próprio",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "Esta é a **Aula 16 do tópico 3**, dedicada aos **militares dos Estados, do Distrito Federal e dos Territórios — art. 42**. O artigo deve ser estudado junto de suas remissões expressas aos arts. **14, § 8º; 40, § 9º; 142, §§ 2º e 3º; e 37, XVI**. Mantemos o **corte legislativo de 29/09/2026**, com fontes conferidas em **20/11/2026**.",
+          "**Art. 42, caput:** os membros das **Polícias Militares e dos Corpos de Bombeiros Militares** são militares dos Estados, do DF e dos Territórios. As instituições se organizam com base em **hierarquia e disciplina**. Não substitua a lista por toda pessoa que trabalha na segurança pública.",
+          "**Hierarquia**, em termos simples, organiza os níveis de autoridade e responsabilidade; **disciplina** envolve o cumprimento dos deveres e regras próprios do serviço. Esses fundamentos não retiram os direitos fundamentais nem autorizam ordens manifestamente ilegais ou punição sem as garantias cabíveis.",
+          "**Polícia Militar não é Polícia Civil.** O art. 42 não transforma policiais civis, policiais penais ou guardas municipais em militares apenas porque atuam na segurança pública. Também não considere qualquer equipe armada uma instituição militar constitucionalmente enquadrada.",
+          "**Militares estaduais não são as Forças Armadas.** O art. 142 identifica as Forças Armadas como **Marinha, Exército e Aeronáutica**. A PM e o Corpo de Bombeiros Militar possuem natureza militar, mas não passam, por esse motivo, a integrar uma dessas três Forças.",
+          "**Conexão com art. 144, § 6º:** PMs e Corpos de Bombeiros Militares são **forças auxiliares e reserva do Exército** e subordinam-se, junto das instituições ali indicadas, aos respectivos **Governadores**, no recorte constitucional. Força auxiliar e reserva não é sinônimo de órgão integrante do Exército.",
+          "**Conexão com art. 144, § 5º:** policiamento ostensivo e preservação da ordem pública são atribuições das PMs; aos Corpos de Bombeiros Militares incumbem, além das atribuições legais, atividades de defesa civil. Essa ligação ajuda a localizar as instituições, mas não encerra o estudo completo de Segurança Pública.",
+          "**Compare com as Aulas 14 e 15:** não transporte automaticamente todas as idades de aposentadoria civil ou os três anos de estabilidade do art. 41 para a carreira militar. A Constituição fez remissões determinadas e reservou matérias à legislação própria."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Uma alternativa afirma que a PMPE é uma das três Forças Armadas e que todos os servidores da segurança pública são militares do art. 42.",
+            "answer": "As duas afirmações estão erradas. A PMPE é Polícia Militar estadual, força auxiliar e reserva do Exército no recorte constitucional, mas não integra a lista Marinha, Exército e Aeronáutica. O art. 42 abrange PMs e Corpos de Bombeiros Militares, não toda a segurança pública."
+          }
+        ],
+        "traps": [
+          "Trocar PM por Polícia Civil ou Penal.",
+          "Confundir força auxiliar e reserva com integrante do Exército.",
+          "Aplicar a todo agente da segurança o regime militar.",
+          "Ler hierarquia e disciplina como licença para violar direitos."
+        ],
+        "tips": [
+          "**Art. 42: PM e Bombeiros Militares. Art. 142: Marinha, Exército e Aeronáutica. Natureza militar não elimina a distinção.**"
+        ],
+        "sources": [
+          "oe16_cf"
+        ],
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 42, caput",
+            "text": "Os membros das Polícias Militares e Corpos de Bombeiros Militares, instituições organizadas com base na hierarquia e disciplina, são militares dos Estados, do Distrito Federal e dos Territórios."
+          }
+        ],
+        "quiz": [
+          "OE16-A01"
+        ]
+      },
+      {
+        "key": "OE16-U2",
+        "title": "Carreira, patentes, contagem de tempo e pensionistas",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**Art. 42, § 1º:** além da legislação aplicável, incidem os dispositivos expressamente remetidos. Guarde o mapa: **14, § 8º = elegibilidade; 40, § 9º = contagem de tempo; 142, §§ 2º e 3º = disciplina e regras militares**. O § 3º do próprio art. 42 acrescenta a referência à acumulação do art. 37, XVI.",
+          "O § 1º determina que **lei estadual específica** disponha sobre as matérias do **art. 142, § 3º, X**, no âmbito de sua aplicação. Esse inciso trata de ingresso, limites de idade, estabilidade, condições de transferência para a inatividade, direitos, deveres, remuneração, prerrogativas e situações especiais da atividade militar.",
+          "**Lei estadual específica não significa competência estadual ilimitada.** É preciso respeitar a Constituição e as **normas gerais de competência privativa da União**, como as do **art. 22, XXI**, sobre PMs e Corpos de Bombeiros Militares. No **DF**, observe ainda o regime constitucional próprio da União para organização e manutenção das corporações e a lei federal sobre sua utilização pelo Governo do DF, nos arts. 21, XIV, e 32, § 4º.",
+          "**Patentes dos oficiais:** para os militares abrangidos pelo art. 42, são conferidas pelos **respectivos Governadores**. O art. 142, § 3º, I, menciona o **Presidente da República** no contexto das Forças Armadas. Não troque a autoridade do artigo de origem pela regra específica do art. 42.",
+          "**Oficiais e praças:** para orientar a leitura constitucional, associe **posto e patente aos oficiais** e **graduação às praças**. Exemplo didático: capitão e tenente são referências de postos; sargento e cabo, de graduações. Essa diferença será decisiva ao estudar a perda do posto ou da graduação no bloco 6.",
+          "**Contagem de tempo:** a remissão atual é ao **art. 40, § 9º**, não a todo o art. 40. O dispositivo disciplina a contagem dos tempos indicados para aposentadoria e a contagem do tempo de serviço correspondente para disponibilidade, observadas as remissões ao art. 201. Não transforme essa ligação específica em aplicação integral do RPPS civil aos militares.",
+          "**Art. 42, § 2º:** aos **pensionistas** dos militares dos Estados, DF e Territórios aplica-se o que for fixado em **lei específica do respectivo ente estatal**. O texto atual não é uma garantia genérica de identidade com toda pensão de servidor civil nem uma promessa de valor integral em toda situação.",
+          "Exemplo: uma questão que atribua ao Presidente da República todas as patentes da PM estadual troca a autoridade. Outra que cite automaticamente todos os parágrafos do art. 40, apenas porque um deles foi remetido, amplia indevidamente a remissão."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Um resumo afirma: as patentes dos oficiais da PM estadual são conferidas pelo Presidente da República; a remissão ao art. 40 incorpora todo o regime previdenciário civil; pensionistas têm sempre valor integral diretamente assegurado pelo art. 42.",
+            "answer": "O resumo contém três ampliações incorretas. A autoridade indicada é o respectivo Governador; a remissão é ao § 9º do art. 40; e o § 2º do art. 42 remete à lei específica do ente para os pensionistas."
+          }
+        ],
+        "traps": [
+          "Presidente em vez de Governador na patente estadual.",
+          "Graduação e patente como palavras intercambiáveis.",
+          "Remissão a um parágrafo como aplicação de todo o artigo.",
+          "Ignorar normas gerais federais ou o regime próprio do DF.",
+          "Ler lei específica como garantia constitucional de valor integral universal."
+        ],
+        "tips": [
+          "**§ 1º: remissões precisas, lei estadual específica e patentes pelo Governador. § 2º: pensionistas seguem lei específica do ente.**"
+        ],
+        "sources": [
+          "oe16_cf"
+        ],
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 42, §§ 1º e 2º",
+            "text": "§ 1º Aplicam-se aos militares dos Estados, do Distrito Federal e dos Territórios, além do que vier a ser fixado em lei, as disposições do art. 14, § 8º; do art. 40, § 9º; e do art. 142, §§ 2º e 3º, cabendo a lei estadual específica dispor sobre as matérias do art. 142, § 3º, inciso X, sendo as patentes dos oficiais conferidas pelos respectivos governadores. § 2º Aos pensionistas dos militares dos Estados, do Distrito Federal e dos Territórios aplica-se o que for fixado em lei específica do respectivo ente estatal."
+          }
+        ],
+        "quiz": [
+          "OE16-A02"
+        ]
+      },
+      {
+        "key": "OE16-U3",
+        "title": "Direitos, sindicalização, greve e controle judicial da disciplina",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**Art. 142, § 3º, IV:** ao militar são proibidas a **sindicalização e a greve**. Para a PM e o Corpo de Bombeiros Militar, essa regra chega pela remissão do art. 42, § 1º. Não troque por permissão de greve condicionada à simples autorização da chefia ou à criação de uma lei ordinária.",
+          "**Inciso V:** o militar, **enquanto em serviço ativo**, não pode estar **filiado a partido político**. Isso não equivale a dizer que todo militar é inalistável ou inelegível. A Constituição e a disciplina eleitoral conciliam a restrição na ativa com a possibilidade de candidatura nas condições do art. 14, § 8º.",
+          "Sindicalização não é palavra idêntica a toda forma de associação. A proibição constitucional examinada não autoriza afirmar, sem análise, que qualquer associação lícita de representação ou apoio a militares é necessariamente proibida. Também não elimina o direito de buscar proteção judicial pelos meios cabíveis.",
+          "**Art. 142, § 3º, VIII — direitos selecionados:** aplica os incisos **VIII, XII, XVII, XVIII, XIX e XXV do art. 7º**. Traduzindo: décimo terceiro; salário-família no recorte legal; férias com pelo menos um terço a mais; licença à gestante; licença-paternidade; assistência gratuita a filhos e dependentes desde o nascimento até cinco anos em creches e pré-escolas. A remissão não é a todos os incisos do art. 7º.",
+          "O mesmo inciso VIII remete ao **art. 37, XI, XIII, XIV e XV**: teto remuneratório; vedação de vinculação ou equiparação remuneratória; proibição do chamado efeito cascata no cômputo de acréscimos; e irredutibilidade nos limites e ressalvas constitucionais. A remissão à acumulação da saúde no próprio VIII deve ser lida, para os estaduais, com o **art. 42, § 3º**, explicado no bloco seguinte.",
+          "**Art. 142, § 2º, literalidade:** não caberá **habeas corpus em relação a punições disciplinares militares**. Não transforme essa frase numa conclusão de que militares perderam o habeas corpus para qualquer situação de ameaça à liberdade de locomoção.",
+          "**Interpretação identificada do STF:** a restrição não impede examinar os **pressupostos de legalidade** da punição quando cabível a tutela da liberdade; não autoriza usar o HC para substituir a autoridade disciplinar na revisão do **mérito**. O STF diferencia legalidade e reexame da avaliação disciplinar, como no **HC 70.648 e no RE 338.840**.",
+          "Exemplo: discutir se havia autoridade competente e base jurídica para o ato é diferente de pedir ao juiz que simplesmente escolha a punição que considera mais conveniente. O cabimento do instrumento depende da situação e da liberdade envolvida; HC também não é recurso genérico contra qualquer prejuízo funcional."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Uma questão sustenta que a Constituição permite greve militar se uma lei ordinária autorizar e que a vedação do § 2º impede qualquer controle judicial de legalidade.",
+            "answer": "As duas generalizações estão erradas. Sindicalização e greve são proibidas no recorte constitucional; a restrição ao HC disciplinar não elimina o controle de legalidade nos termos reconhecidos pelo STF nem todos os instrumentos judiciais cabíveis."
+          }
+        ],
+        "traps": [
+          "Confundir proibição de greve com simples falta de lei regulamentadora.",
+          "Filiação na ativa como ausência de direito de voto ou inelegibilidade absoluta.",
+          "Aplicar todos os direitos do art. 7º indistintamente.",
+          "Transformar a restrição ao HC em imunidade contra controle de legalidade.",
+          "Confundir exame de legalidade com substituição do mérito disciplinar."
+        ],
+        "tips": [
+          "**Militar: sem sindicalização e greve; na ativa, sem filiação partidária. HC disciplinar: separar literalidade, legalidade e mérito.**"
+        ],
+        "sources": [
+          "oe16_cf",
+          "oe16_stf142"
+        ],
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 142, § 2º e § 3º, IV e V",
+            "text": "§ 2º Não caberá habeas corpus em relação a punições disciplinares militares. IV - ao militar são proibidas a sindicalização e a greve; V - o militar, enquanto em serviço ativo, não pode estar filiado a partidos políticos;"
+          }
+        ],
+        "quiz": [
+          "OE16-A03"
+        ]
+      },
+      {
+        "key": "OE16-U4",
+        "title": "Acumulação de cargos e efeitos de assumir função civil",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**Art. 42, § 3º, incluído pela EC 101/2019:** aplica aos militares dos Estados, DF e Territórios o **art. 37, XVI**, com **prevalência da atividade militar**. Assim, é errado afirmar que qualquer acumulação pública é sempre proibida ao militar estadual.",
+          "A leitura exige as condições do art. 37, XVI, especialmente **compatibilidade de horários** e observância das regras remuneratórias aplicáveis, além da **prevalência militar**. Prevalecer significa que a outra atividade não pode ser usada para esvaziar as exigências próprias do serviço militar.",
+          "**Hipóteses do inciso XVI no corte adotado:** dois cargos de professor; **um cargo de professor com outro de qualquer natureza**; ou dois cargos ou empregos privativos de profissionais de saúde com profissões regulamentadas. Isso não autoriza quaisquer dois cargos públicos nem três vínculos apenas porque há horários livres.",
+          "**Atualização já dentro do corte:** a **EC 138, de 19/12/2025**, alterou a alínea b para professor com outro de **qualquer natureza**. A antiga expressão técnico ou científico não deve ser apresentada como redação vigente no corte de 29/09/2026. A alteração não dispensa compatibilidade, requisitos de ingresso e demais condições.",
+          "Exemplo: militar estadual que também exerce cargo de professor pode se enquadrar na hipótese constitucional, desde que haja ingresso regular, horários compatíveis e prevalência da atividade militar. Não conclua que ele pode escolher faltar à escala para cumprir livremente o outro vínculo.",
+          "**Art. 142, § 3º, II:** para a situação ali descrita de posse em cargo ou emprego público civil **permanente**, a regra é transferência para a **reserva**, nos termos da lei, com a ressalva expressa da alínea c do art. 37, XVI. **Para estaduais**, faça a leitura conjunta com a autorização específica posterior do **art. 42, § 3º**; não ignore essa autorização ao resolver uma acumulação admitida.",
+          "**Inciso III — função civil temporária, não eletiva:** na hipótese legal e fora das ressalvas, o militar fica **agregado**, só pode ser promovido por **antiguidade** enquanto nessa situação, e o tempo conta apenas para essa promoção e transferência para a reserva. Depois de **dois anos de afastamento, contínuos ou não**, será transferido para a reserva, nos termos da lei.",
+          "**Agregação não é reserva imediata.** São situações distintas. O inciso III também não trata de todo mandato eletivo: o próprio enunciado diz **não eletiva**, e a candidatura/eleição possui regra do art. 14, § 8º. Não aplique o prazo de dois anos a qualquer afastamento militar sem identificar a hipótese.",
+          "Para acertar a questão, verifique: militar estadual ou Forças Armadas; existe acumulação constitucionalmente autorizada; cargo civil permanente, temporário não eletivo ou mandato; qual regra específica se aplica. As remissões são lidas em conjunto, e não como frases isoladas que anulam uma à outra."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Um militar estadual ocupa regularmente cargo de professor, com compatibilidade de horários, e afirma que o art. 42, § 3º, permite abandonar as exigências da atividade militar. Outro resumo diz que nenhuma acumulação pode existir para qualquer militar estadual.",
+            "answer": "As duas conclusões extrapolam a Constituição. A acumulação pode ser admitida nos casos do art. 37, XVI, mas a atividade militar deve prevalecer. Não existe proibição universal nem autorização irrestrita para inverter a prioridade."
+          }
+        ],
+        "traps": [
+          "Só acumulação da saúde para todo militar estadual, ignorando o § 3º do art. 42.",
+          "Usar técnico ou científico como redação atual da alínea b.",
+          "Compatibilidade como licença para descumprir dever militar.",
+          "Confundir cargo civil temporário não eletivo e mandato.",
+          "Trocar antiguidade por merecimento ou dois anos contínuos ou não por apenas contínuos."
+        ],
+        "tips": [
+          "**Estadual: art. 42, § 3º + art. 37, XVI + prevalência militar. Fora da acumulação admitida, identifique permanente, temporário e regra específica.**"
+        ],
+        "sources": [
+          "oe16_cf",
+          "oe16_ec101",
+          "oe16_ec138"
+        ],
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 42, § 3º",
+            "text": "Aplica-se aos militares dos Estados, do Distrito Federal e dos Territórios o disposto no art. 37, inciso XVI, com prevalência da atividade militar."
+          }
+        ],
+        "quiz": [
+          "OE16-A04"
+        ]
+      },
+      {
+        "key": "OE16-U5",
+        "title": "Militar candidato: menos ou mais de dez anos, agregação e diplomação",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**Art. 14, § 8º:** o **militar alistável é elegível**, atendidas as condições constitucionais. Alistável é quem pode se inscrever como eleitor. Não se esqueça do **§ 2º**: durante o serviço militar obrigatório, os **conscritos** não podem alistar-se. Não confunda conscrito com todo militar de carreira.",
+          "**Inciso I, literalidade:** se contar **menos de dez anos de serviço**, deverá **afastar-se da atividade**. Exemplo: militar com oito anos não recebe automaticamente o tratamento de agregação que o inciso II prevê para quem possui mais de dez anos.",
+          "**Inciso II, literalidade:** se contar **mais de dez anos**, será **agregado pela autoridade superior** e, **se eleito**, passará automaticamente para a **inatividade no ato da diplomação**. Exemplo: militar com doze anos que é eleito tem a consequência constitucional na diplomação, não apenas na posse no mandato.",
+          "**Três momentos diferentes:** registro da candidatura, diplomação e posse não são a mesma etapa. A diplomação é o ato eleitoral que atesta a eleição; a posse é a investidura no mandato. Não substitua o marco expressamente usado no inciso II por votação, apuração ou posse.",
+          "**Apoio eleitoral identificado — Resolução TSE 23.609/2019, com alterações de 2024:** o art. 9º-A detalha o afastamento de quem possui menos de dez anos, por demissão ou licenciamento ex officio, e a agregação de quem possui mais de dez. Para quem não exerce comando, o afastamento ou a agregação deve ocorrer até o pedido de registro; funções de comando exigem atenção aos prazos próprios de desincompatibilização.",
+          "**Filiação e candidatura não são a mesma coisa.** O art. 142, § 3º, V, proíbe filiação enquanto em serviço ativo. Na disciplina eleitoral, o militar agregado do inciso II concorre **por partido, federação ou coligação**, mas **sem filiação partidária**, no recorte do art. 9º-A, § 6º, da resolução. Isso não autoriza candidatura avulsa.",
+          "**Quem se desliga na hipótese do inciso I** deve estar filiado ao partido pelo qual concorre **na data do pedido de registro**, segundo o § 5º da resolução. Portanto, não repita sem qualificação que nenhum militar candidato precisa de filiação em qualquer situação: o desligado e o agregado têm enquadramentos diferentes.",
+          "A Constituição usa as expressões **menos de dez** e **mais de dez**. Os exemplos e exercícios desta aula usam oito e doze anos para testar as hipóteses sem criar uma solução não discutida para o marco exato de dez. Em questões de caso concreto, observe também a legislação eleitoral e as demais condições de elegibilidade.",
+          "**Resumo da lógica:** oito anos = afasta da atividade na hipótese do I; doze anos = agregação no II e, se eleito, inatividade **na diplomação**. A situação na carreira e o modo de candidatura precisam ser lidos com a vedação de filiação na ativa e a disciplina eleitoral identificada."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Paulo, militar com doze anos de serviço, foi agregado para concorrer e acabou eleito. Uma alternativa diz que ele só irá para a inatividade quando tomar posse. Outra diz que ele pode concorrer como candidato avulso.",
+            "answer": "As duas afirmações estão erradas. O marco constitucional é a diplomação, e a disciplina eleitoral exige candidatura por uma organização partidária admitida, ainda que o agregado do inciso II concorra sem filiação no recorte específico."
+          }
+        ],
+        "traps": [
+          "Militar como inalistável absoluto.",
+          "Aplicar agregação do inciso II a quem tem oito anos.",
+          "Posse em vez de diplomação.",
+          "Sem filiação no recorte próprio como candidatura avulsa.",
+          "Aplicar a mesma solução de filiação ao desligado e ao agregado."
+        ],
+        "tips": [
+          "**Menos de dez: afasta. Mais de dez: agrega; eleito, inatividade na diplomação. Filiação e registro exigem separar as hipóteses.**"
+        ],
+        "sources": [
+          "oe16_cf",
+          "oe16_tse"
+        ],
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 14, § 8º",
+            "text": "O militar alistável é elegível, atendidas as seguintes condições: I - se contar menos de dez anos de serviço, deverá afastar-se da atividade; II - se contar mais de dez anos de serviço, será agregado pela autoridade superior e, se eleito, passará automaticamente, no ato da diplomação, para a inatividade."
+          }
+        ],
+        "quiz": [
+          "OE16-A05"
+        ]
+      },
+      {
+        "key": "OE16-U6",
+        "title": "Perda de posto ou graduação e revisão das diferenças essenciais",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**Art. 142, § 3º, VI:** o **oficial** só perde o **posto e a patente** se julgado **indigno do oficialato ou com ele incompatível**, por decisão de tribunal militar de caráter permanente em tempo de paz ou de tribunal especial em tempo de guerra. A regra chega aos militares estaduais pela remissão, com as competências constitucionais próprias.",
+          "**Inciso VII:** oficial condenado na **Justiça comum ou militar**, a pena privativa de liberdade **superior a dois anos**, por sentença **transitada em julgado**, será submetido ao **julgamento do inciso VI**. A redação não diz que qualquer condenação recorrível causa automaticamente a perda.",
+          "**Duas pegadinhas:** superior a dois anos não é igual ou superior a dois; e será submetido ao julgamento não significa perda automática por simples leitura do tamanho da pena. Nos exemplos desta aula, usamos três anos e trânsito em julgado para enquadrar inequivocamente o inciso VII.",
+          "**Conexão com art. 125, § 4º:** a Justiça Militar estadual e o tribunal competente têm atribuições constitucionais sobre os militares estaduais. Identifique se a questão trata de **oficial, posto e patente**, ou de **praça e graduação**, e se está na via penal ou disciplinar administrativa. O estudo integral da organização do Judiciário será feito no bloco próprio.",
+          "**Súmula 673 e Tema 565 do STF:** o art. 125, § 4º, não impede a perda de **graduação** mediante **procedimento administrativo**; é possível a exclusão administrativa do policial militar por faltas disciplinares, no recorte da tese, independentemente do curso de ação penal pela mesma conduta. Isso não dispensa o processo adequado, a motivação e as garantias de defesa.",
+          "Não transforme a proteção do posto e da patente do oficial em imunidade disciplinar de qualquer integrante da corporação. Também não confunda independência relativa das instâncias com liberdade para ignorar qualquer efeito vinculante de uma decisão judicial: o caso e o fundamento da decisão continuam relevantes.",
+          "**Retomada do mapa constitucional:** PM e Bombeiros Militares = art. 42; patentes estaduais = Governador; carreira e pensionistas = fontes legais indicadas; proibições e direitos = remissões ao art. 142; acumulação = art. 42, § 3º, com atividade militar prevalecente; candidatura = art. 14, § 8º; contagem = art. 40, § 9º.",
+          "**Atenção a textos antigos:** o inciso **IX do art. 142, § 3º, está revogado**. A alínea b do art. 37, XVI, já possui a redação da EC 138/2025 no corte adotado. No art. 42, a remissão previdenciária é ao **§ 9º do art. 40**, e o § 2º sobre pensionistas remete à lei específica do ente.",
+          "**Próximo passo do tópico 3:** **Aula 17 — regiões administrativas, art. 43, e revisão de fechamento de Organização do Estado**. Depois do fechamento desse percurso, seguiremos para Organização dos Poderes. Esta aula não substitui o estudo integral de legislação militar estadual ou de Direito Penal Militar."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Um oficial recebeu condenação definitiva de três anos de prisão, e o resumo afirma que sua patente se perde automaticamente, sem o julgamento próprio. Em outro caso, uma praça sustenta que sua graduação jamais pode ser perdida por processo administrativo.",
+            "answer": "A primeira afirmação elimina o julgamento previsto nos incisos VI e VII; a segunda contraria a Súmula 673 e o recorte do Tema 565. Identifique oficial ou praça, a via do processo e as garantias exigidas."
+          }
+        ],
+        "traps": [
+          "Posto/patente e graduação como sinônimos.",
+          "Qualquer condenação ou pena de exatamente dois anos como hipótese literal do VII.",
+          "Condenação definitiva superior a dois anos como perda automática sem julgamento próprio.",
+          "Impedir toda via administrativa de perda de graduação.",
+          "Independência relativa de instâncias como ausência de defesa ou de controle judicial."
+        ],
+        "tips": [
+          "**Oficial: posto e patente, com julgamento próprio. Praça: graduação, sem excluir a via administrativa admitida pelo STF.**"
+        ],
+        "sources": [
+          "oe16_cf",
+          "oe16_s673"
+        ],
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 142, § 3º, VII",
+            "text": "O oficial condenado na justiça comum ou militar a pena privativa de liberdade superior a dois anos, por sentença transitada em julgado, será submetido ao julgamento previsto no inciso anterior;"
+          }
+        ],
+        "quiz": [
+          "OE16-A06"
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "id": "OE16-F1",
+        "q": "Quem está no art. 42 e como se distingue das Forças Armadas?",
+        "a": "PMs e Corpos de Bombeiros Militares dos Estados, DF e Territórios, com hierarquia e disciplina. Forças Armadas são Marinha, Exército e Aeronáutica. PM/Bombeiros são forças auxiliares e reserva do Exército no art. 144, § 6º; isso não os torna integrantes de uma Força Armada.",
+        "lesson": "OE16"
+      },
+      {
+        "id": "OE16-F2",
+        "q": "Quais são as remissões, a autoridade das patentes e a regra dos pensionistas?",
+        "a": "Art. 42, § 1º: art. 14, § 8º; art. 40, § 9º; art. 142, §§ 2º e 3º; lei estadual específica para as matérias do inciso X, respeitadas competências federais. Patentes dos oficiais estaduais pelos Governadores. § 2º: pensionistas seguem lei específica do ente. Não importar todo o regime civil.",
+        "lesson": "OE16"
+      },
+      {
+        "id": "OE16-F3",
+        "q": "Quais proibições e direitos selecionados merecem atenção?",
+        "a": "Art. 142, § 3º, IV: proibidas sindicalização e greve. V: sem filiação partidária enquanto em serviço ativo. VIII: direitos dos incisos VIII, XII, XVII, XVIII, XIX e XXV do art. 7º e remissões remuneratórias do art. 37. Não há extensão automática de todos os direitos civis.",
+        "lesson": "OE16"
+      },
+      {
+        "id": "OE16-F4",
+        "q": "Como ler a restrição ao habeas corpus disciplinar?",
+        "a": "Art. 142, § 2º, veda HC em relação a punições disciplinares militares. STF distingue controle dos pressupostos de legalidade e reexame do mérito disciplinar; a restrição não exclui todo HC em qualquer situação envolvendo militar nem toda tutela judicial de legalidade.",
+        "lesson": "OE16"
+      },
+      {
+        "id": "OE16-F5",
+        "q": "O militar estadual pode acumular cargos e o que ocorre em função civil temporária?",
+        "a": "Art. 42, § 3º: art. 37, XVI, com compatibilidade e prevalência militar; EC 138/2025 já permite professor com outro de qualquer natureza. Leia com as regras do art. 142. Temporário não eletivo fora das ressalvas: agregação, promoção só por antiguidade e reserva após dois anos de afastamento, contínuos ou não, nos termos da lei.",
+        "lesson": "OE16"
+      },
+      {
+        "id": "OE16-F6",
+        "q": "Qual a diferença eleitoral entre oito e doze anos de serviço?",
+        "a": "Art. 14, § 8º: menos de dez anos, afasta da atividade; mais de dez, agrega pela autoridade superior e, se eleito, passa à inatividade na diplomação. Oito e doze ilustram as hipóteses. Não trocar diplomação por posse, nem tratar todo militar como conscrito inalistável.",
+        "lesson": "OE16"
+      },
+      {
+        "id": "OE16-F7",
+        "q": "Militar candidato precisa sempre de filiação ou pode concorrer avulso?",
+        "a": "Separe as hipóteses: TSE, Res. 23.609, art. 9º-A, § 5º: desligado do inciso I deve estar filiado no pedido de registro. § 6º: agregado do inciso II concorre pela organização partidária admitida, sem filiação no recorte próprio. Isso não admite candidatura avulsa.",
+        "lesson": "OE16"
+      },
+      {
+        "id": "OE16-F8",
+        "q": "Como comparar perda de posto/patente e de graduação?",
+        "a": "Oficial: art. 142, § 3º, VI e VII; condenação definitiva superior a dois anos submete ao julgamento próprio, sem perda automática pelo enunciado. Praça: graduação; Súmula 673 e Tema 565 admitem a via administrativa no recorte disciplinar, com garantias. Não confundir pessoas, vias e consequências.",
+        "lesson": "OE16"
+      }
+    ],
+    "sessions": [
+      {
+        "title": "Sessão 1 · regime, carreira, direitos e proibições",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "title": "Sessão 2 · acumulação, eleições e perda de posto ou graduação",
+        "start": 3,
+        "end": 5
+      }
+    ],
+    "practiceMeta": {
+      "questions": 12,
+      "inline": 6,
+      "final": 6,
+      "authoral": 12,
+      "adapted": 0,
+      "cards": 8
+    },
+    "reviewRows": [
+      [
+        "Quem está no art. 42 e como se distingue das Forças Armadas?",
+        "PMs e Corpos de Bombeiros Militares dos Estados, DF e Territórios, com hierarquia e disciplina. Forças Armadas são Marinha, Exército e Aeronáutica. PM/Bombeiros são forças auxiliares e reserva do Exército no art. 144, § 6º; isso não os torna integrantes de uma Força Armada."
+      ],
+      [
+        "Quais são as remissões, a autoridade das patentes e a regra dos pensionistas?",
+        "Art. 42, § 1º: art. 14, § 8º; art. 40, § 9º; art. 142, §§ 2º e 3º; lei estadual específica para as matérias do inciso X, respeitadas competências federais. Patentes dos oficiais estaduais pelos Governadores. § 2º: pensionistas seguem lei específica do ente. Não importar todo o regime civil."
+      ],
+      [
+        "Quais proibições e direitos selecionados merecem atenção?",
+        "Art. 142, § 3º, IV: proibidas sindicalização e greve. V: sem filiação partidária enquanto em serviço ativo. VIII: direitos dos incisos VIII, XII, XVII, XVIII, XIX e XXV do art. 7º e remissões remuneratórias do art. 37. Não há extensão automática de todos os direitos civis."
+      ],
+      [
+        "Como ler a restrição ao habeas corpus disciplinar?",
+        "Art. 142, § 2º, veda HC em relação a punições disciplinares militares. STF distingue controle dos pressupostos de legalidade e reexame do mérito disciplinar; a restrição não exclui todo HC em qualquer situação envolvendo militar nem toda tutela judicial de legalidade."
+      ],
+      [
+        "O militar estadual pode acumular cargos e o que ocorre em função civil temporária?",
+        "Art. 42, § 3º: art. 37, XVI, com compatibilidade e prevalência militar; EC 138/2025 já permite professor com outro de qualquer natureza. Leia com as regras do art. 142. Temporário não eletivo fora das ressalvas: agregação, promoção só por antiguidade e reserva após dois anos de afastamento, contínuos ou não, nos termos da lei."
+      ],
+      [
+        "Qual a diferença eleitoral entre oito e doze anos de serviço?",
+        "Art. 14, § 8º: menos de dez anos, afasta da atividade; mais de dez, agrega pela autoridade superior e, se eleito, passa à inatividade na diplomação. Oito e doze ilustram as hipóteses. Não trocar diplomação por posse, nem tratar todo militar como conscrito inalistável."
+      ],
+      [
+        "Militar candidato precisa sempre de filiação ou pode concorrer avulso?",
+        "Separe as hipóteses: TSE, Res. 23.609, art. 9º-A, § 5º: desligado do inciso I deve estar filiado no pedido de registro. § 6º: agregado do inciso II concorre pela organização partidária admitida, sem filiação no recorte próprio. Isso não admite candidatura avulsa."
+      ],
+      [
+        "Como comparar perda de posto/patente e de graduação?",
+        "Oficial: art. 142, § 3º, VI e VII; condenação definitiva superior a dois anos submete ao julgamento próprio, sem perda automática pelo enunciado. Praça: graduação; Súmula 673 e Tema 565 admitem a via administrativa no recorte disciplinar, com garantias. Não confundir pessoas, vias e consequências."
+      ]
+    ]
+  },
+  "questions": [
+    {
+      "id": "OE16-A01",
+      "d": "DC",
+      "t": "DC3",
+      "lesson": "OE16",
+      "unit": 0,
+      "q": "Conforme os arts. 42 e 142, é correto afirmar que:",
+      "o": [
+        "toda instituição de segurança pública integra as Forças Armadas.",
+        "PMs e Corpos de Bombeiros Militares são militares dos entes indicados no art. 42, distintos da Marinha, do Exército e da Aeronáutica.",
+        "a Polícia Civil é instituição militar do art. 42 por exercer segurança pública.",
+        "ser força auxiliar e reserva do Exército significa integrar obrigatoriamente o próprio Exército."
+      ],
+      "a": 1,
+      "w": [
+        "As categorias constitucionais não são equivalentes.",
+        "Correta. A alternativa preserva os destinatários do art. 42 e a lista do art. 142.",
+        "A Polícia Civil não é incluída no caput do art. 42.",
+        "Força auxiliar e reserva não se confunde com órgão integrante da Força Armada."
+      ],
+      "e": "PM e Bombeiros Militares têm regime militar estadual próprio; as Forças Armadas são as três instituições do art. 142.",
+      "i": "PM e Bombeiros Militares têm regime militar estadual próprio; as Forças Armadas são as três instituições do art. 142.",
+      "p": "Não usar segurança pública, militar e Forças Armadas como expressões equivalentes.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização do Estado · Aula 16 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OE16-A02",
+      "d": "DC",
+      "t": "DC3",
+      "lesson": "OE16",
+      "unit": 1,
+      "q": "Sobre as patentes e os pensionistas dos militares estaduais, o art. 42 estabelece que:",
+      "o": [
+        "o Presidente da República confere todas as patentes da PM estadual e a pensão é sempre integral pelo próprio artigo.",
+        "o § 1º aplica integralmente todos os parágrafos do art. 40 a qualquer militar.",
+        "os respectivos Governadores conferem as patentes dos oficiais; o § 2º remete os pensionistas à lei específica do respectivo ente estatal.",
+        "qualquer graduação de praça corresponde à patente de oficial."
+      ],
+      "a": 2,
+      "w": [
+        "O artigo indica os Governadores e não cria a integralidade universal afirmada.",
+        "A remissão previdenciária expressa é ao art. 40, § 9º.",
+        "Correta. A alternativa mantém a autoridade e a fonte legal indicadas nos §§ 1º e 2º.",
+        "Posto/patente e graduação não são termos intercambiáveis nesse recorte."
+      ],
+      "e": "Patentes estaduais: Governadores. Pensionistas: lei específica do ente. A remissão a um parágrafo não incorpora todo o regime civil.",
+      "i": "Patentes estaduais: Governadores. Pensionistas: lei específica do ente. A remissão a um parágrafo não incorpora todo o regime civil.",
+      "p": "Leia precisamente autoridade, destinatário e parágrafo remetido.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização do Estado · Aula 16 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OE16-A03",
+      "d": "DC",
+      "t": "DC3",
+      "lesson": "OE16",
+      "unit": 2,
+      "q": "Quanto às regras militares remetidas pelo art. 42, assinale a alternativa correta:",
+      "o": [
+        "a Constituição proíbe sindicalização e greve; veda filiação partidária enquanto em serviço ativo; e a restrição ao HC disciplinar deve ser lida com a distinção jurisprudencial entre legalidade e mérito.",
+        "greve militar depende apenas de autorização por lei ordinária.",
+        "a proibição de filiação na ativa torna todo militar inalistável e inelegível em qualquer situação.",
+        "o art. 142, § 2º, elimina qualquer controle judicial de legalidade e todo HC envolvendo militar."
+      ],
+      "a": 0,
+      "w": [
+        "Correta. A alternativa reúne as vedações expressas e o alcance identificado da jurisprudência do STF.",
+        "A vedação constitucional não é simples ausência de lei ordinária regulamentadora.",
+        "O militar alistável é elegível nas condições do art. 14, § 8º.",
+        "A vedação disciplinar não possui a extensão absoluta afirmada."
+      ],
+      "e": "As proibições existem, mas não autorizam eliminar condições eleitorais próprias ou o controle judicial de legalidade.",
+      "i": "As proibições existem, mas não autorizam eliminar condições eleitorais próprias ou o controle judicial de legalidade.",
+      "p": "Não ampliar uma vedação específica para toda a vida jurídica do militar.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização do Estado · Aula 16 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OE16-A04",
+      "d": "DC",
+      "t": "DC3",
+      "lesson": "OE16",
+      "unit": 3,
+      "q": "Um militar estadual pretende acumular regularmente o cargo militar com um cargo de professor. Considerando o art. 42, § 3º, e o art. 37, XVI, no corte de 29/09/2026:",
+      "o": [
+        "qualquer acumulação é absolutamente proibida ao militar estadual.",
+        "a Constituição permite que a atividade de professor prevaleça sempre sobre o serviço militar.",
+        "a alínea b ainda exige, como redação vigente, que o outro cargo seja técnico ou científico.",
+        "a hipótese pode ser admitida com os requisitos constitucionais, compatibilidade e prevalência militar; a EC 138/2025 já alterou a alínea b para outro cargo de qualquer natureza."
+      ],
+      "a": 3,
+      "w": [
+        "O § 3º estende aos militares estaduais as hipóteses do art. 37, XVI.",
+        "O § 3º exige prevalência da atividade militar.",
+        "A EC 138/2025 alterou essa redação antes do corte adotado.",
+        "Correta. A alternativa observa a remissão, a atualização e as condições cumulativas."
+      ],
+      "e": "O art. 42, § 3º, não proíbe toda acumulação nem libera toda combinação; os requisitos e a prevalência militar continuam indispensáveis.",
+      "i": "O art. 42, § 3º, não proíbe toda acumulação nem libera toda combinação; os requisitos e a prevalência militar continuam indispensáveis.",
+      "p": "Não usar redação antiga nem apagar a prioridade constitucional da atividade militar.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização do Estado · Aula 16 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc138.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OE16-A05",
+      "d": "DC",
+      "t": "DC3",
+      "lesson": "OE16",
+      "unit": 4,
+      "q": "Paulo possui doze anos de serviço, foi agregado para concorrer a cargo eletivo e acabou eleito. Pelo art. 14, § 8º, II, passará automaticamente à inatividade:",
+      "o": [
+        "na posse no mandato, sem relação com a diplomação.",
+        "no ato da diplomação.",
+        "somente quando optar expressamente por sair da corporação.",
+        "no primeiro dia de votação, ainda sem resultado."
+      ],
+      "a": 1,
+      "w": [
+        "O inciso indica diplomação, não posse.",
+        "Correta. Esse é o marco constitucional expresso para o militar eleito nessa hipótese.",
+        "O dispositivo prevê consequência automática na diplomação, não essa opção.",
+        "Votação não se confunde com a diplomação exigida pelo inciso."
+      ],
+      "e": "Mais de dez anos: agregação; se eleito, inatividade na diplomação.",
+      "i": "Mais de dez anos: agregação; se eleito, inatividade na diplomação.",
+      "p": "Não trocar os momentos registro, eleição, diplomação e posse.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização do Estado · Aula 16 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OE16-A06",
+      "d": "DC",
+      "t": "DC3",
+      "lesson": "OE16",
+      "unit": 5,
+      "q": "Oficial foi condenado definitivamente a três anos de pena privativa de liberdade. Conforme o art. 142, § 3º, VI e VII:",
+      "o": [
+        "qualquer condenação recorrível já produziria necessariamente a mesma consequência automática.",
+        "a regra só alcança condenação pela Justiça Militar, excluindo a comum.",
+        "a condenação superior a dois anos, transitada em julgado, o submete ao julgamento próprio previsto no inciso VI, sem a perda automática afirmada apenas pelo tamanho da pena.",
+        "o inciso VII exige pena de exatamente dois anos e dispensa o julgamento do inciso VI."
+      ],
+      "a": 2,
+      "w": [
+        "O inciso VII exige trânsito em julgado e remete a julgamento próprio.",
+        "O inciso menciona Justiça comum ou militar.",
+        "Correta. A alternativa mantém o limite, a definitividade e a consequência de submissão ao julgamento.",
+        "O texto usa superior a dois anos e não dispensa o julgamento anterior."
+      ],
+      "e": "Condenação definitiva superior a dois anos é condição de submissão ao julgamento, não transcrição de perda automática do posto e patente.",
+      "i": "Condenação definitiva superior a dois anos é condição de submissão ao julgamento, não transcrição de perda automática do posto e patente.",
+      "p": "Identifique oficial, pena, trânsito em julgado e julgamento próprio.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização do Estado · Aula 16 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OE16-A07",
+      "d": "DC",
+      "t": "DC3",
+      "lesson": "OE16",
+      "unit": 0,
+      "q": "A relação entre os militares estaduais e o art. 144, § 6º, deve ser compreendida da seguinte forma:",
+      "o": [
+        "PMs e Bombeiros Militares deixam de ter caráter estadual por serem reserva do Exército.",
+        "o art. 42 inclui guardas municipais e policiais civis indistintamente.",
+        "hierarquia e disciplina dispensam a observância de qualquer garantia jurídica.",
+        "PMs e Bombeiros Militares são forças auxiliares e reserva do Exército no recorte constitucional, sem se tornarem integrantes das Forças Armadas."
+      ],
+      "a": 3,
+      "w": [
+        "A relação constitucional não elimina a distinção entre militares estaduais e as Forças Armadas.",
+        "O caput do art. 42 identifica PMs e Corpos de Bombeiros Militares.",
+        "Os fundamentos organizacionais não eliminam direitos e garantias.",
+        "Correta. A alternativa preserva a função auxiliar e a distinção institucional."
+      ],
+      "e": "A função auxiliar e de reserva não permite confundir a organização dos entes e das Forças Armadas.",
+      "i": "A função auxiliar e de reserva não permite confundir a organização dos entes e das Forças Armadas.",
+      "p": "Natureza militar não é identidade entre todas as corporações.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização do Estado · Aula 16 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OE16-A08",
+      "d": "DC",
+      "t": "DC3",
+      "lesson": "OE16",
+      "unit": 1,
+      "q": "Assinale a correspondência correta entre as remissões do art. 42, § 1º:",
+      "o": [
+        "art. 14, § 8º: elegibilidade militar; art. 40, § 9º: contagem de tempo; art. 142, §§ 2º e 3º: regras militares expressamente remetidas.",
+        "art. 14, § 8º: toda a previdência civil; art. 40, § 9º: filiação partidária irrestrita.",
+        "art. 142, § 3º: exclusão de toda legislação estadual e de toda competência federal sobre normas gerais.",
+        "art. 40, § 9º: aplicação automática de todos os parágrafos do art. 40 a qualquer militar."
+      ],
+      "a": 0,
+      "w": [
+        "Correta. O mapa identifica corretamente os temas e evita ampliar a remissão.",
+        "Os assuntos dos dispositivos foram trocados.",
+        "O sistema combina competências e legislação própria, não as elimina.",
+        "Uma remissão específica não incorpora automaticamente todos os demais parágrafos."
+      ],
+      "e": "O número do parágrafo é parte essencial da resposta; não basta reconhecer o nome do artigo.",
+      "i": "O número do parágrafo é parte essencial da resposta; não basta reconhecer o nome do artigo.",
+      "p": "Remissão específica não é aplicação integral de todo o regime de origem.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização do Estado · Aula 16 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OE16-A09",
+      "d": "DC",
+      "t": "DC3",
+      "lesson": "OE16",
+      "unit": 2,
+      "q": "Quanto ao habeas corpus e à disciplina militar, segundo a Constituição e os precedentes indicados do STF:",
+      "o": [
+        "o Judiciário sempre pode substituir livremente a autoridade disciplinar na escolha da punição por conveniência.",
+        "o militar nunca pode usar HC mesmo diante de coação ilegal à liberdade sem relação com punição disciplinar.",
+        "a restrição do art. 142, § 2º, não autoriza reexame do mérito disciplinar, mas não afasta o controle dos pressupostos de legalidade nos limites reconhecidos pelo STF.",
+        "a Constituição não contém nenhuma restrição ao HC relacionada à disciplina militar."
+      ],
+      "a": 2,
+      "w": [
+        "O controle de legalidade não equivale à livre substituição do mérito disciplinar.",
+        "A formulação amplia indevidamente a vedação específica para qualquer situação.",
+        "Correta. A alternativa distingue o texto constitucional e o controle de legalidade sem transformar HC em recurso geral de mérito.",
+        "O § 2º contém expressamente a restrição."
+      ],
+      "e": "É necessário diferenciar a punição disciplinar e seus pressupostos de legalidade do reexame do mérito pelo HC.",
+      "i": "É necessário diferenciar a punição disciplinar e seus pressupostos de legalidade do reexame do mérito pelo HC.",
+      "p": "Não cair nos absolutos sempre revê o mérito ou nunca controla legalidade.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização do Estado · Aula 16 · treino final",
+      "source": "https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirArtigo=142&abrirBase=CF",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OE16-A10",
+      "d": "DC",
+      "t": "DC3",
+      "lesson": "OE16",
+      "unit": 3,
+      "q": "Na hipótese do art. 142, § 3º, III, fora das ressalvas e sem acumulação constitucionalmente admitida, o militar da ativa assume função pública civil temporária, não eletiva. A regra descrita é:",
+      "o": [
+        "agregação com promoção livre por merecimento e contagem irrestrita do tempo.",
+        "transferência imediata para reserva sem qualquer situação de agregação.",
+        "manutenção obrigatória na ativa por dois anos apenas se forem todos contínuos, sem possibilidade de reserva.",
+        "agregação, promoção apenas por antiguidade na situação e transferência à reserva depois de dois anos de afastamento, contínuos ou não, nos termos da lei."
+      ],
+      "a": 3,
+      "w": [
+        "O inciso restringe a promoção à antiguidade e a contagem aos efeitos indicados.",
+        "Essa formulação ignora a agregação prevista no inciso III.",
+        "O texto considera afastamentos contínuos ou não e prevê transferência nos termos da lei.",
+        "Correta. A alternativa preserva os elementos da hipótese constitucional apresentada."
+      ],
+      "e": "Identifique a natureza temporária e não eletiva e observe as ressalvas, a antiguidade e os afastamentos contínuos ou não.",
+      "i": "Identifique a natureza temporária e não eletiva e observe as ressalvas, a antiguidade e os afastamentos contínuos ou não.",
+      "p": "Não transportar essa regra para toda acumulação permitida ou para todo mandato.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização do Estado · Aula 16 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OE16-A11",
+      "d": "DC",
+      "t": "DC3",
+      "lesson": "OE16",
+      "unit": 4,
+      "q": "Segundo o apoio eleitoral identificado no art. 9º-A da Resolução TSE 23.609/2019, a comparação entre o militar desligado do inciso I e o agregado do inciso II é:",
+      "o": [
+        "ambos podem concorrer avulsamente, porque a carreira militar afasta qualquer organização partidária.",
+        "o desligado do inciso I deve estar filiado no pedido de registro; o agregado do inciso II concorre por organização partidária admitida, sem filiação no recorte próprio, sem candidatura avulsa.",
+        "o agregado está obrigado a filiar-se enquanto em serviço ativo, sem qualquer exceção de disciplina eleitoral.",
+        "a vedação de filiação na ativa torna a elegibilidade militar constitucionalmente impossível."
+      ],
+      "a": 1,
+      "w": [
+        "A dispensa de filiação no recorte próprio não permite candidatura avulsa.",
+        "Correta. A alternativa distingue os §§ 5º e 6º da resolução e mantém a organização partidária.",
+        "A hipótese do agregado possui disciplina de candidatura sem filiação no recorte indicado.",
+        "O art. 14, § 8º, reconhece a elegibilidade do militar alistável com condições."
+      ],
+      "e": "Situação na carreira, filiação e candidatura devem ser diferenciadas; o desligado e o agregado não recebem fórmula única e irrestrita.",
+      "i": "Situação na carreira, filiação e candidatura devem ser diferenciadas; o desligado e o agregado não recebem fórmula única e irrestrita.",
+      "p": "Não transformar ausência de filiação no recorte próprio em candidatura avulsa.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização do Estado · Aula 16 · treino final",
+      "source": "https://www.tse.jus.br/legislacao/compilada/res/2019/resolucao-no-23-609-de-18-de-dezembro-de-2019",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OE16-A12",
+      "d": "DC",
+      "t": "DC3",
+      "lesson": "OE16",
+      "unit": 5,
+      "q": "Uma praça afirma que sua graduação jamais pode ser perdida por procedimento administrativo, mesmo após apuração regular de faltas disciplinares. Conforme a Súmula 673 e o Tema 565 do STF:",
+      "o": [
+        "a afirmação é incorreta: a via administrativa é admitida no recorte indicado, com procedimento e garantias cabíveis, sem necessidade de esperar indistintamente toda ação penal pelos mesmos fatos.",
+        "a afirmação é correta porque graduação e patente possuem exatamente a mesma disciplina em qualquer situação.",
+        "qualquer chefia pode retirar graduação sem procedimento e sem defesa.",
+        "a existência de ação penal sempre paralisa e invalida automaticamente a apuração disciplinar administrativa."
+      ],
+      "a": 0,
+      "w": [
+        "Correta. Os precedentes admitem a via administrativa e a independência relativa das instâncias no recorte disciplinar, com garantias.",
+        "Os conceitos e os regimes não se tornam indistintos.",
+        "A admissão da via administrativa não elimina procedimento, motivação e defesa.",
+        "Não há a dependência absoluta de processos afirmada."
+      ],
+      "e": "A proteção dos oficiais não deve ser transportada sem distinção para toda graduação de praça; a via disciplinar administrativa tem espaço constitucional e jurisprudencial.",
+      "i": "A proteção dos oficiais não deve ser transportada sem distinção para toda graduação de praça; a via disciplinar administrativa tem espaço constitucional e jurisprudencial.",
+      "p": "Não confundir admissão da via administrativa com punição arbitrária.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização do Estado · Aula 16 · treino final",
+      "source": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30&sumula=2436",
+      "format": "mc",
+      "stage": "final"
+    }
+  ],
+  "sources": [
+    {
+      "id": "oe16_cf",
+      "title": "Constituição Federal — art. 42; conexões expressas com arts. 14, 37, 40 e 142; apoios dos arts. 21, 22, 32, 125 e 144",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+    },
+    {
+      "id": "oe16_ec101",
+      "title": "EC 101/2019 — art. 42, § 3º, acumulação de cargos por militares estaduais com prevalência militar",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc101.htm"
+    },
+    {
+      "id": "oe16_ec138",
+      "title": "EC 138/2025 — professor com outro cargo de qualquer natureza; atualização anterior ao corte de 29/09/2026",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc138.htm"
+    },
+    {
+      "id": "oe16_tse",
+      "title": "TSE, Resolução 23.609/2019, art. 9º-A e §§ 5º e 6º, com alterações de 2024 — afastamento, agregação e filiação",
+      "url": "https://www.tse.jus.br/legislacao/compilada/res/2019/resolucao-no-23-609-de-18-de-dezembro-de-2019"
+    },
+    {
+      "id": "oe16_stf142",
+      "title": "STF, Constituição e jurisprudência, art. 142 — HC 70.648 e RE 338.840; legalidade e mérito da punição disciplinar",
+      "url": "https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirArtigo=142&abrirBase=CF"
+    },
+    {
+      "id": "oe16_s673",
+      "title": "STF, Súmula 673 e Tema 565 — perda de graduação por procedimento administrativo e independência relativa das instâncias",
+      "url": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30&sumula=2436"
+    }
+  ]
+}

@@ -1,0 +1,767 @@
+{
+  "lesson": {
+    "id": "OP08",
+    "topic": "DC4",
+    "number": 8,
+    "title": "Outras garantias parlamentares — art. 53, §§ 6º a 8º",
+    "goal": "Compreender a proteção do testemunho funcional, a licença para incorporação às Forças Armadas e os requisitos de suspensão de imunidades durante o estado de sítio, distinguindo conteúdos, autoridades e quóruns.",
+    "minutes": 90,
+    "units": [
+      {
+        "key": "OP08-U1",
+        "title": "Testemunho: a proteção das informações ligadas ao exercício do mandato",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "Esta é a **Aula 8 de Organização dos Poderes**, sobre o **art. 53, §§ 6º a 8º**. As duas aulas anteriores trataram da imunidade material, do foro e das garantias de prisão e processo. Agora estudaremos **testemunho, incorporação às Forças Armadas e imunidades no estado de sítio**. Corte legislativo: **29/09/2026**; fontes conferidas em **21/11/2026**.",
+          "**§ 6º — leia o objeto da garantia:** Deputados e Senadores não serão obrigados a testemunhar sobre **informações recebidas ou prestadas em razão do exercício do mandato**. A norma protege o trabalho parlamentar e suas relações de informação; não dispensa qualquer depoimento sobre qualquer fato da vida.",
+          "**Recebidas ou prestadas:** há dois sentidos. O parlamentar pode receber dados de uma pessoa para sua atuação fiscalizatória; também pode prestar informações em razão da função. Uma alternativa que protege apenas o que ele recebe elimina parte da redação.",
+          "**Em razão do exercício do mandato:** essa ligação é decisiva. Não basta que a informação tenha chegado ao parlamentar durante o mesmo ano de seu mandato. É preciso o vínculo funcional indicado. A coincidência de datas não transforma uma conversa particular em atividade parlamentar.",
+          "**Exemplo didático:** uma Senadora recebe informações para fiscalizar a execução de uma política pública e é chamada a testemunhar sobre esse conteúdo. O enunciado fornece o vínculo previsto no § 6º. Situação diferente é ter presenciado, como vizinha e sem relação com o mandato, um fato inteiramente particular.",
+          "**Não serão obrigados não significa estão proibidos de falar.** O dispositivo afasta a imposição de testemunho no seu âmbito. Ele não declara que qualquer divulgação voluntária será sempre permitida, pois outras regras de sigilo e deveres podem incidir; também não cria autorização para mentir.",
+          "**Alcance desta aula:** tratamos do conteúdo protegido pelo § 6º. As regras processuais sobre convocação, comparecimento, forma ou local de depoimento têm disciplina própria e não podem ser deduzidas, para toda hipótese, de uma frase sobre dispensa de testemunhar."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Um Deputado recebe dados em fiscalização parlamentar. Uma alternativa afirma que o § 6º só protege informações recebidas antes do mandato e que tudo o que for prestado pelo parlamentar está fora do texto.",
+            "answer": "O dispositivo trata de informações recebidas ou prestadas em razão do exercício do mandato. O critério é funcional, não uma exigência inventada de recebimento anterior. Os dois sentidos de circulação da informação aparecem na redação."
+          }
+        ],
+        "traps": [
+          "Recebidas ou prestadas reduzidas apenas às recebidas.",
+          "Durante o mandato confundido com em razão do mandato.",
+          "Dispensa temática de testemunho como proibição absoluta de falar.",
+          "Garantia usada como autorização para mentir ou revelar qualquer sigilo."
+        ],
+        "tips": [
+          "**§ 6º: informações recebidas ou prestadas em razão do mandato; proteção ligada à função.**"
+        ],
+        "sources": [
+          "op08_cf",
+          "op08_camara"
+        ],
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 53, § 6º",
+            "text": "Os Deputados e Senadores não serão obrigados a testemunhar sobre informações recebidas ou prestadas em razão do exercício do mandato, nem sobre as pessoas que lhes confiaram ou deles receberam informações."
+          }
+        ],
+        "quiz": [
+          "OP08-A01"
+        ]
+      },
+      {
+        "key": "OP08-U2",
+        "title": "Pessoas protegidas pela regra do testemunho: quem confiou ou recebeu informações",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**O § 6º não termina nas informações.** Deputados e Senadores também não serão obrigados a testemunhar **sobre as pessoas que lhes confiaram ou deles receberam informações**. Leia a segunda parte junto à primeira: são relações informativas ligadas ao trabalho parlamentar.",
+          "**Quem confiou:** a pessoa que transmite informações ao parlamentar para sua atuação. **Quem recebeu:** a pessoa a quem o parlamentar fornece informações nesse contexto. A norma não se limita à chamada fonte que entrega um dado; também contempla o outro sentido da relação.",
+          "**Por que isso importa?** Exigir a revelação da identidade de quem participa dessas relações pode comprometer o fluxo de informações necessário à fiscalização e à representação. A garantia tem finalidade institucional, como as demais prerrogativas que estamos estudando.",
+          "**Exemplo:** uma Deputada recebe de uma cidadã informações relacionadas à fiscalização de um serviço e, em razão da atuação parlamentar, presta informações a outro interlocutor. O § 6º contempla o testemunho tanto sobre o conteúdo funcional quanto sobre as pessoas nos dois sentidos descritos.",
+          "**Limite importante:** o parlamentar não é obrigado a testemunhar nesse âmbito; isso não torna a pessoa que lhe confiou uma informação imune a toda investigação, a todo processo ou a qualquer responsabilidade. O texto protege o testemunho parlamentar, não absolve automaticamente terceiros.",
+          "**Nem toda relação pessoal entra no dispositivo.** Parentesco, amizade ou proximidade partidária, sozinhos, não substituem a relação informativa funcional. Uma alternativa que fala em todas as pessoas conhecidas pelo parlamentar amplia a norma para além de seu objeto.",
+          "**Compare com outras garantias:** o caput do art. 53 cuida da inviolabilidade por opiniões, palavras e votos. O § 6º cuida da obrigação de testemunhar sobre conteúdos e pessoas no âmbito indicado. A conclusão sobre um desses temas não resolve automaticamente todos os demais."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Uma Senadora invoca o § 6º para não testemunhar sobre quem lhe confiou informações ligadas ao mandato. Um aluno conclui que essa pessoa está, por isso, isenta de qualquer investigação criminal.",
+            "answer": "A conclusão amplia a garantia. O dispositivo protege o testemunho parlamentar no âmbito descrito; não concede imunidade criminal geral à pessoa que transmitiu a informação. A apuração de terceiros respeita suas próprias regras e garantias."
+          }
+        ],
+        "traps": [
+          "Proteção restrita à identidade de quem fornece, esquecendo quem recebe.",
+          "Dispensa de testemunho como imunidade geral da fonte.",
+          "Toda amizade ou relação partidária tratada como relação funcional protegida.",
+          "Caput e § 6º apresentados como regras de objeto idêntico."
+        ],
+        "tips": [
+          "**Conteúdo e pessoas; quem confiou e quem recebeu. O § 6º não dá imunidade geral a terceiros.**"
+        ],
+        "sources": [
+          "op08_cf",
+          "op08_camara"
+        ],
+        "supportLaw": [],
+        "quiz": [
+          "OP08-A02"
+        ]
+      },
+      {
+        "key": "OP08-U3",
+        "title": "Incorporação às Forças Armadas: licença prévia, mesmo em guerra",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**§ 7º:** a incorporação às **Forças Armadas** de Deputados e Senadores depende de **prévia licença da Casa respectiva**. O objeto é a incorporação, e a condição deve ser satisfeita antes dela. Não troque licença prévia por simples comunicação posterior.",
+          "**Casa respectiva:** para Deputado federal, **Câmara dos Deputados**; para Senador, **Senado Federal**. Não é licença pessoal do Presidente da República, de um comandante militar ou decisão obrigatoriamente conjunta das duas Casas.",
+          "**Embora militares:** o próprio texto impede a conclusão de que a condição militar do parlamentar dispensa a licença. A expressão existe justamente para conservar a exigência nessa situação. Leia a hipótese constitucional sem presumir que o posto militar afasta a proteção do mandato.",
+          "**Ainda que em tempo de guerra:** a guerra também não elimina a necessidade de licença prévia. Portanto, não faça a regra funcionar apenas em tempo de paz. As duas ressalvas são úteis para memorizar: nem a condição militar nem o tempo de guerra dispensam a licença.",
+          "**Conexão delimitada — art. 142:** as Forças Armadas são constituídas pela **Marinha, pelo Exército e pela Aeronáutica**. O § 7º fala dessas instituições. Não substitua seu objeto por ingresso em qualquer carreira de segurança ou por nomeação para qualquer cargo público.",
+          "**Licença não é incorporação automática.** O § 7º estabelece uma condição parlamentar necessária; não afirma que a Casa realiza, sozinha, todos os atos militares ou que toda licença concedida dispensa os demais requisitos pertinentes.",
+          "**Não invente um quórum específico no texto:** o § 7º não fixa, em sua redação, a fração de dois terços que aparece no § 8º. A deliberação observa as normas aplicáveis, mas uma questão de literalidade não pode transportar uma fração de outro parágrafo apenas por proximidade."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Um Senador militar será incorporado às Forças Armadas em tempo de guerra. O enunciado diz que a condição militar e a guerra autorizam dispensar a licença e comunicar o Senado depois.",
+            "answer": "O § 7º mantém a exigência de prévia licença da Casa respectiva, embora o parlamentar seja militar e ainda que em tempo de guerra. Para o Senador, a Casa é o Senado; comunicação posterior não equivale à licença prévia."
+          }
+        ],
+        "traps": [
+          "Guerra como dispensa da licença.",
+          "Condição militar como dispensa da licença.",
+          "Prévia licença trocada por comunicação posterior.",
+          "Casa respectiva trocada por comandante ou Presidente da República.",
+          "Dois terços do § 8º inseridos como redação do § 7º."
+        ],
+        "tips": [
+          "**Incorporação às Forças Armadas: licença prévia da Casa, embora militar e ainda que em guerra.**"
+        ],
+        "sources": [
+          "op08_cf",
+          "op08_camara"
+        ],
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 53, § 7º",
+            "text": "A incorporação às Forças Armadas de Deputados e Senadores, embora militares e ainda que em tempo de guerra, dependerá de prévia licença da Casa respectiva."
+          }
+        ],
+        "quiz": [
+          "OP08-A03"
+        ]
+      },
+      {
+        "key": "OP08-U4",
+        "title": "Estado de sítio: a regra é a subsistência das imunidades",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**§ 8º — comece pela regra:** as imunidades de Deputados ou Senadores **subsistirão durante o estado de sítio**. Subsistir significa continuar existindo. A decretação da medida não apaga automaticamente as garantias parlamentares.",
+          "**Por que a Constituição afirma isso?** O momento excepcional não deve, por si só, retirar a independência do Parlamento. Isso não significa ausência de limites ou inexistência de hipótese de suspensão; significa que a suspensão precisa respeitar a exceção constitucional expressa.",
+          "**Exceção qualificada:** o § 8º permite suspensão mediante voto de **dois terços dos membros da Casa respectiva**, nos casos de **atos praticados fora do recinto do Congresso Nacional** e **incompatíveis com a execução da medida**. Quórum e condições devem ser lidos juntos.",
+          "**Não é ato unilateral do Executivo.** No mecanismo do § 8º, a decisão exige a Casa respectiva. Um decreto de estado de sítio não substitui a votação parlamentar nem transforma a mera discordância do Executivo com um discurso em preenchimento automático de todos os requisitos.",
+          "**Conexão identificada — art. 137:** o procedimento de autorização para decretar o estado de sítio envolve o **Congresso Nacional**, por **maioria absoluta**, no recorte do parágrafo único desse artigo. Essa autorização é diferente da suspensão de imunidades do art. 53, § 8º, que exige dois terços da Casa respectiva.",
+          "**Não misture institutos:** estado de sítio, estado de defesa e guerra não são palavras intercambiáveis. O § 8º nomeia especificamente o estado de sítio; o § 7º, ao tratar da incorporação, menciona inclusive o tempo de guerra. Cada expressão cumpre uma função no dispositivo.",
+          "**Recorte da aula:** as conexões ajudam a identificar a regra parlamentar. Não substituem o estudo completo de Defesa do Estado e das Instituições Democráticas, que terá espaço próprio. Aqui interessa impedir que o estado de sítio seja usado como resposta automática para retirar imunidades."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Decretado o estado de sítio, um resumo afirma que o Presidente da República pode suspender sozinho todas as imunidades de qualquer parlamentar, sem votação na Casa.",
+            "answer": "A regra do § 8º é a subsistência das imunidades. A possibilidade de suspensão depende da votação qualificada e dos requisitos do próprio dispositivo. O decreto não substitui a deliberação da Casa respectiva."
+          }
+        ],
+        "traps": [
+          "Subsistirão lido como cessarão automaticamente.",
+          "Presidente da República substituindo a Casa respectiva.",
+          "Maioria absoluta da autorização do sítio confundida com dois terços para suspensão.",
+          "Estado de sítio e estado de defesa tratados como expressões idênticas."
+        ],
+        "tips": [
+          "**Estado de sítio não suspende automaticamente imunidades. A exceção exige dois terços da Casa e os requisitos do § 8º.**"
+        ],
+        "sources": [
+          "op08_cf",
+          "op08_camara"
+        ],
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 53, § 8º",
+            "text": "As imunidades de Deputados ou Senadores subsistirão durante o estado de sítio, só podendo ser suspensas mediante o voto de dois terços dos membros da Casa respectiva, nos casos de atos praticados fora do recinto do Congresso Nacional, que sejam incompatíveis com a execução da medida."
+          }
+        ],
+        "quiz": [
+          "OP08-A04"
+        ]
+      },
+      {
+        "key": "OP08-U5",
+        "title": "Suspensão no estado de sítio: condições cumulativas e quórum da composição",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**Primeira condição do ato:** ter sido praticado **fora do recinto do Congresso Nacional**. Não substitua a expressão constitucional por fora do país ou por fora do Município. A referência é ao recinto do Congresso, não ao território nacional.",
+          "**Segunda condição do ato:** ser **incompatível com a execução da medida**. Estar fora do recinto não basta sozinho. A incompatibilidade exigida também precisa integrar o caso; não a presuma apenas por divergência política ou por desagrado com a manifestação.",
+          "**Condições cumulativas:** o ato deve reunir os dois dados. Se o enunciado descreve um ato externo, mas afirma não haver incompatibilidade com a execução da medida, não complete você o requisito ausente. Se o ato ocorreu dentro do recinto, não o transforme em externo para ajustar o caso à exceção.",
+          "**Quórum de dois terços dos membros:** a base é a composição da Casa respectiva, não apenas os presentes na sessão. Num Senado de **81 integrantes**, dois terços correspondem a **54 votos**. Compare com os **41** da maioria dos membros estudada nos §§ 2º e 3º: frações diferentes, decisões diferentes.",
+          "**Votação não substitui os requisitos materiais.** Alcançar dois terços não autoriza suspender imunidades em qualquer hipótese imaginável. O texto exige o quórum e os pressupostos do caso. Da mesma forma, um ato que reúna as condições não produz suspensão automática sem a votação pertinente.",
+          "**Dentro do recinto:** o mecanismo de suspensão descrito no § 8º não contempla atos internos pela simples alegação de incompatibilidade. Essa conclusão sobre o § 8º não deve ser ampliada para dizer que qualquer comportamento dentro do prédio é lícito ou que todas as demais regras constitucionais deixam de existir.",
+          "**Exercício de leitura:** sublinhe cinco pontos: estado de sítio; regra de subsistência; votação de dois terços; Casa respectiva; ato externo incompatível. O erro pode manter quatro deles e trocar somente o quinto."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Durante estado de sítio, um ato ocorre fora do recinto, mas o enunciado afirma que ele não é incompatível com a execução da medida. Uma alternativa aceita a suspensão apenas porque houve 54 votos no Senado.",
+            "answer": "O quórum não supre a falta da condição material. No mecanismo do § 8º, o ato externo também precisa ser incompatível com a execução da medida. Atingir dois terços não elimina requisitos constitucionais."
+          }
+        ],
+        "traps": [
+          "Ato externo como condição única.",
+          "Incompatibilidade como substituto da localização exigida.",
+          "Dois terços dos presentes em vez dos membros.",
+          "Quórum suficiente como licença para ignorar pressupostos.",
+          "Ausência de suspensão pelo § 8º como declaração de licitude de toda conduta."
+        ],
+        "tips": [
+          "**§ 8º: sítio + ato fora do recinto + incompatibilidade + dois terços da Casa. Nenhum requisito substitui o outro.**"
+        ],
+        "sources": [
+          "op08_cf",
+          "op08_camara"
+        ],
+        "supportLaw": [],
+        "quiz": [
+          "OP08-A05"
+        ]
+      },
+      {
+        "key": "OP08-U6",
+        "title": "Revisão integrada: três garantias, três perguntas diferentes",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**Pergunta 1 — sobre o que se quer o testemunho?** No § 6º, procure informação recebida ou prestada em razão do mandato e pessoas que a confiaram ou receberam nesse âmbito. A proteção não equivale a imunidade criminal geral de terceiros nem a dispensa universal de testemunhar sobre fatos particulares.",
+          "**Pergunta 2 — quem deve licenciar e quando?** No § 7º, a incorporação às Forças Armadas depende de **prévia licença da Casa respectiva**. Militar ou não, em paz ou em guerra, a exigência do dispositivo não é eliminada pelos dois argumentos expressamente ressalvados.",
+          "**Pergunta 3 — houve suspensão válida no mecanismo estudado?** No § 8º, comece pela subsistência das imunidades no estado de sítio. Depois confira votação de dois terços dos membros da Casa e ato externo incompatível com a execução da medida.",
+          "**Compare as palavras decisivas:** no § 6º, **recebidas ou prestadas**; no § 7º, **prévia**, **embora militares** e **ainda que em guerra**; no § 8º, **subsistirão**, **dois terços**, **fora do recinto** e **incompatíveis**. Trocar um termo pode inverter a solução.",
+          "**Retome sem misturar:** a Aula 6 tratou da proteção material das manifestações; a Aula 7, de foro, prisão, sustação e prescrição. A Aula 8 completa a leitura dos parágrafos do art. 53. Concluir esse artigo não significa concluir todo o regime dos parlamentares nem Organização dos Poderes.",
+          "**Estudo ativo:** resolva as seis questões durante a leitura, depois as seis finais sem consultar o gabarito; releia o comentário de cada alternativa e revise os oito cartões. Os itens desta aula são **autorais**, sem apresentação como questões efetivamente aplicadas pela AOCP ou frequência de cobrança inventada.",
+          "**Próxima aula:** **impedimentos e incompatibilidades de Deputados e Senadores — art. 54**, distinguindo o que é vedado desde a expedição do diploma e desde a posse. O tópico continuará em novas aulas."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Um resumo reúne três frases: parlamentar nunca testemunha sobre nada; guerra dispensa licença de incorporação; estado de sítio elimina automaticamente todas as imunidades.",
+            "answer": "As três generalizações erram. O § 6º delimita conteúdos e relações funcionais; o § 7º mantém a licença prévia inclusive em guerra; o § 8º preserva as imunidades como regra e impõe requisitos para a suspensão."
+          }
+        ],
+        "traps": [
+          "Transformar proteção funcional em benefício irrestrito.",
+          "Apagar a palavra prévia.",
+          "Inverter subsistência e suspensão automática.",
+          "Encerrar todo o tópico ao concluir o art. 53."
+        ],
+        "tips": [
+          "**Testemunho funcional; incorporação com licença prévia; imunidades subsistentes no sítio, com exceção qualificada.**"
+        ],
+        "sources": [
+          "op08_cf",
+          "op08_camara"
+        ],
+        "supportLaw": [],
+        "quiz": [
+          "OP08-A06"
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "id": "OP08-F1",
+        "q": "O que o § 6º protege quanto às informações?",
+        "a": "O parlamentar não é obrigado a testemunhar sobre informações recebidas ou prestadas em razão do exercício do mandato. Relação funcional não é mera coincidência com o período do mandato.",
+        "lesson": "OP08"
+      },
+      {
+        "id": "OP08-F2",
+        "q": "Quais pessoas aparecem na proteção do testemunho?",
+        "a": "As que confiaram informações ao parlamentar ou dele receberam informações no âmbito funcional indicado. A regra não concede imunidade geral a essas pessoas nem protege automaticamente todo conhecido.",
+        "lesson": "OP08"
+      },
+      {
+        "id": "OP08-F3",
+        "q": "Não ser obrigado a testemunhar significa nunca depor ou poder mentir?",
+        "a": "Não. A dispensa do § 6º tem objeto delimitado e não autoriza mentira. Tampouco garante divulgação voluntária irrestrita contra outros deveres de sigilo; regras de comparecimento e forma de depoimento têm disciplina própria.",
+        "lesson": "OP08"
+      },
+      {
+        "id": "OP08-F4",
+        "q": "Do que depende a incorporação às Forças Armadas?",
+        "a": "De prévia licença da Casa respectiva: Câmara para Deputado federal, Senado para Senador. A exigência permanece embora militares e ainda que em tempo de guerra. Não basta comunicação posterior.",
+        "lesson": "OP08"
+      },
+      {
+        "id": "OP08-F5",
+        "q": "Qual o objeto do § 7º e o cuidado com seu quórum?",
+        "a": "Incorporação às Forças Armadas, não qualquer carreira de segurança ou cargo público. Marinha, Exército e Aeronáutica são as Forças Armadas. O § 7º não fixa em sua redação os dois terços do § 8º.",
+        "lesson": "OP08"
+      },
+      {
+        "id": "OP08-F6",
+        "q": "As imunidades cessam automaticamente no estado de sítio?",
+        "a": "Não. Subsistem. No mecanismo do art. 53, § 8º, a suspensão depende de dois terços dos membros da Casa respectiva e dos requisitos do ato. O decreto do Executivo não substitui essa votação.",
+        "lesson": "OP08"
+      },
+      {
+        "id": "OP08-F7",
+        "q": "Quais condições do ato e qual base de quórum exige o § 8º?",
+        "a": "Ato fora do recinto do Congresso e incompatível com a execução da medida, cumulativamente. Dois terços da composição da Casa, não só dos presentes; no Senado de 81, são 54 votos. Quórum não elimina as demais condições.",
+        "lesson": "OP08"
+      },
+      {
+        "id": "OP08-F8",
+        "q": "Como diferenciar a autorização do sítio e a suspensão de imunidades?",
+        "a": "Art. 137: Congresso autoriza o sítio por maioria absoluta no procedimento próprio. Art. 53, § 8º: Casa respectiva, dois terços e requisitos para suspensão. Próxima aula: impedimentos e incompatibilidades, art. 54.",
+        "lesson": "OP08"
+      }
+    ],
+    "sessions": [
+      {
+        "title": "Sessão 1 · testemunho e incorporação às Forças Armadas",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "title": "Sessão 2 · estado de sítio, requisitos e revisão",
+        "start": 3,
+        "end": 5
+      }
+    ],
+    "practiceMeta": {
+      "questions": 12,
+      "inline": 6,
+      "final": 6,
+      "authoral": 12,
+      "adapted": 0,
+      "cards": 8
+    },
+    "reviewRows": [
+      [
+        "O que o § 6º protege quanto às informações?",
+        "O parlamentar não é obrigado a testemunhar sobre informações recebidas ou prestadas em razão do exercício do mandato. Relação funcional não é mera coincidência com o período do mandato."
+      ],
+      [
+        "Quais pessoas aparecem na proteção do testemunho?",
+        "As que confiaram informações ao parlamentar ou dele receberam informações no âmbito funcional indicado. A regra não concede imunidade geral a essas pessoas nem protege automaticamente todo conhecido."
+      ],
+      [
+        "Não ser obrigado a testemunhar significa nunca depor ou poder mentir?",
+        "Não. A dispensa do § 6º tem objeto delimitado e não autoriza mentira. Tampouco garante divulgação voluntária irrestrita contra outros deveres de sigilo; regras de comparecimento e forma de depoimento têm disciplina própria."
+      ],
+      [
+        "Do que depende a incorporação às Forças Armadas?",
+        "De prévia licença da Casa respectiva: Câmara para Deputado federal, Senado para Senador. A exigência permanece embora militares e ainda que em tempo de guerra. Não basta comunicação posterior."
+      ],
+      [
+        "Qual o objeto do § 7º e o cuidado com seu quórum?",
+        "Incorporação às Forças Armadas, não qualquer carreira de segurança ou cargo público. Marinha, Exército e Aeronáutica são as Forças Armadas. O § 7º não fixa em sua redação os dois terços do § 8º."
+      ],
+      [
+        "As imunidades cessam automaticamente no estado de sítio?",
+        "Não. Subsistem. No mecanismo do art. 53, § 8º, a suspensão depende de dois terços dos membros da Casa respectiva e dos requisitos do ato. O decreto do Executivo não substitui essa votação."
+      ],
+      [
+        "Quais condições do ato e qual base de quórum exige o § 8º?",
+        "Ato fora do recinto do Congresso e incompatível com a execução da medida, cumulativamente. Dois terços da composição da Casa, não só dos presentes; no Senado de 81, são 54 votos. Quórum não elimina as demais condições."
+      ],
+      [
+        "Como diferenciar a autorização do sítio e a suspensão de imunidades?",
+        "Art. 137: Congresso autoriza o sítio por maioria absoluta no procedimento próprio. Art. 53, § 8º: Casa respectiva, dois terços e requisitos para suspensão. Próxima aula: impedimentos e incompatibilidades, art. 54."
+      ]
+    ]
+  },
+  "questions": [
+    {
+      "id": "OP08-A01",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP08",
+      "unit": 0,
+      "q": "Pelo art. 53, § 6º, Deputados e Senadores não serão obrigados a testemunhar sobre:",
+      "o": [
+        "qualquer fato de sua vida privada, sem relação com o mandato.",
+        "informações recebidas ou prestadas em razão do exercício do mandato, no âmbito da garantia.",
+        "somente informações recebidas, porque o texto exclui as prestadas.",
+        "toda informação que tenha chegado no mesmo ano do mandato, ainda que inteiramente privada."
+      ],
+      "a": 1,
+      "w": [
+        "A dispensa não é universal para qualquer fato pessoal.",
+        "Correta. A alternativa preserva os dois sentidos e o vínculo funcional.",
+        "O texto também menciona informações prestadas.",
+        "Coincidência temporal não substitui a relação com o exercício do mandato."
+      ],
+      "e": "O § 6º delimita a proteção pelo objeto e pela relação funcional.",
+      "i": "O § 6º delimita a proteção pelo objeto e pela relação funcional.",
+      "p": "Não troque em razão de por apenas durante.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 8 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP08-A02",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP08",
+      "unit": 1,
+      "q": "Quanto às pessoas mencionadas no art. 53, § 6º, a garantia abrange o testemunho sobre:",
+      "o": [
+        "todo familiar do parlamentar, mesmo sem relação informativa funcional.",
+        "somente pessoas que lhe forneceram informações, jamais as que as receberam.",
+        "as pessoas que lhe confiaram ou dele receberam informações no âmbito funcional indicado.",
+        "apenas pessoas que sejam filiadas ao mesmo partido."
+      ],
+      "a": 2,
+      "w": [
+        "Parentesco não é o critério do dispositivo.",
+        "Há proteção nos dois sentidos da relação informativa.",
+        "Correta. A alternativa conserva as duas categorias previstas.",
+        "A norma não exige a identidade partidária afirmada."
+      ],
+      "e": "O texto inclui quem confiou e quem recebeu informações.",
+      "i": "O texto inclui quem confiou e quem recebeu informações.",
+      "p": "Não confunda proteção do testemunho com privilégio de pessoas próximas.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 8 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP08-A03",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP08",
+      "unit": 2,
+      "q": "A incorporação de Deputados e Senadores às Forças Armadas:",
+      "o": [
+        "dispensa licença se o parlamentar já for militar.",
+        "depende apenas de comunicação posterior à Casa em tempo de guerra.",
+        "exige licença do comandante, em substituição à Casa respectiva.",
+        "depende de prévia licença da Casa respectiva, embora militares e ainda que em tempo de guerra."
+      ],
+      "a": 3,
+      "w": [
+        "A condição militar não dispensa a licença.",
+        "O tempo de guerra não elimina a anterioridade da licença.",
+        "O texto indica a Casa respectiva.",
+        "Correta. A alternativa conserva a exigência e as duas ressalvas."
+      ],
+      "e": "A licença prévia permanece nas situações expressamente ressalvadas.",
+      "i": "A licença prévia permanece nas situações expressamente ressalvadas.",
+      "p": "Leia embora e ainda que sem inverter o sentido.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 8 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP08-A04",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP08",
+      "unit": 3,
+      "q": "Durante o estado de sítio, a regra do art. 53, § 8º, é:",
+      "o": [
+        "a subsistência das imunidades, com possibilidade de suspensão nas condições e pelo quórum do dispositivo.",
+        "a extinção automática de todas as imunidades pelo decreto.",
+        "a suspensão por decisão unilateral do Presidente da República.",
+        "a suspensão obrigatória por maioria dos presentes, independentemente do ato."
+      ],
+      "a": 0,
+      "w": [
+        "Correta. A alternativa preserva a regra e a exceção qualificada.",
+        "O texto diz que as imunidades subsistirão.",
+        "A suspensão do mecanismo estudado exige a Casa respectiva.",
+        "Quórum e condições foram trocados."
+      ],
+      "e": "Subsistência é a regra; suspensão é exceção condicionada.",
+      "i": "Subsistência é a regra; suspensão é exceção condicionada.",
+      "p": "Não inverta subsistirão para cessarão.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 8 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP08-A05",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP08",
+      "unit": 4,
+      "q": "No mecanismo de suspensão do § 8º, o ato e a votação devem atender a:",
+      "o": [
+        "ato dentro do recinto, bastando desagrado político e maioria simples.",
+        "ato fora do país, por qualquer decisão da Mesa.",
+        "ato fora do recinto do Congresso, incompatível com a execução da medida, e dois terços dos membros da Casa respectiva.",
+        "qualquer ato externo, sem necessidade de incompatibilidade, desde que haja maioria dos presentes."
+      ],
+      "a": 2,
+      "w": [
+        "Localização, fundamento e quórum não correspondem ao dispositivo.",
+        "A referência não é fora do país nem decisão da Mesa.",
+        "Correta. A alternativa conserva os requisitos cumulativos e o quórum.",
+        "A condição material e a base de votação foram alteradas."
+      ],
+      "e": "Quórum, localização e incompatibilidade precisam ser respeitados conjuntamente.",
+      "i": "Quórum, localização e incompatibilidade precisam ser respeitados conjuntamente.",
+      "p": "Nenhum requisito substitui o outro.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 8 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP08-A06",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP08",
+      "unit": 5,
+      "q": "A comparação correta entre os §§ 6º a 8º é:",
+      "o": [
+        "testemunho sempre obrigatório; licença dispensada na guerra; imunidades automaticamente suspensas no sítio.",
+        "testemunho com proteção funcional; incorporação com licença prévia da Casa; imunidades subsistentes no sítio, com suspensão condicionada.",
+        "todas as três garantias dependem textualmente de dois terços dos presentes.",
+        "os três parágrafos tratam apenas de competência do STF para julgamento."
+      ],
+      "a": 1,
+      "w": [
+        "As três regras foram invertidas.",
+        "Correta. A alternativa separa objetos e preserva suas condições.",
+        "O quórum foi generalizado e sua base alterada.",
+        "Foro é assunto distinto desses três dispositivos."
+      ],
+      "e": "Cada parágrafo tem objeto e condições próprios.",
+      "i": "Cada parágrafo tem objeto e condições próprios.",
+      "p": "Não use uma mesma fórmula para garantias diferentes.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 8 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP08-A07",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP08",
+      "unit": 0,
+      "q": "Um Deputado foi testemunha de fato inteiramente privado, que o enunciado afirma não ter relação com o exercício do mandato. Invocar só o § 6º para dispensar todo testemunho:",
+      "o": [
+        "é correto porque qualquer fato presenciado por parlamentar se torna funcional.",
+        "é correto se o fato ocorreu no mesmo ano do mandato, sem outra condição.",
+        "converte automaticamente os demais envolvidos em pessoas imunes.",
+        "amplia indevidamente a proteção funcional prevista, sem prejuízo de outras regras e garantias aplicáveis."
+      ],
+      "a": 3,
+      "w": [
+        "A condição parlamentar não torna todo fato funcional.",
+        "Coincidência de período não basta.",
+        "O § 6º não dá imunidade geral a terceiros.",
+        "Correta. A alternativa respeita o âmbito do § 6º sem negar outras garantias cabíveis."
+      ],
+      "e": "A proteção estudada exige o vínculo funcional, não apenas a titularidade do mandato.",
+      "i": "A proteção estudada exige o vínculo funcional, não apenas a titularidade do mandato.",
+      "p": "Não deduza dispensa universal do objeto delimitado.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 8 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP08-A08",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP08",
+      "unit": 1,
+      "q": "A pessoa que confiou informações funcionais a uma Senadora:",
+      "o": [
+        "não recebe, só por isso, imunidade geral contra investigação ou responsabilidade, embora o testemunho parlamentar esteja protegido no âmbito do § 6º.",
+        "torna-se automaticamente imune a todo processo criminal.",
+        "só é contemplada pelo texto se exercer mandato próprio.",
+        "perde todos os seus direitos porque prestou informações a parlamentar."
+      ],
+      "a": 0,
+      "w": [
+        "Correta. A alternativa distingue o testemunho da situação jurídica do terceiro.",
+        "O texto não concede essa imunidade pessoal geral.",
+        "A regra não exige que a pessoa tenha mandato.",
+        "Não há essa perda automática de direitos."
+      ],
+      "e": "Proteção de uma relação informativa não equivale a absolvição de terceiros.",
+      "i": "Proteção de uma relação informativa não equivale a absolvição de terceiros.",
+      "p": "Não transporte a prerrogativa do testemunho para toda a vida da fonte.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 8 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP08-A09",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP08",
+      "unit": 2,
+      "q": "Um Senador militar será incorporado às Forças Armadas em tempo de guerra. Quanto ao § 7º:",
+      "o": [
+        "a guerra dispensa a licença de qualquer órgão.",
+        "permanece necessária a prévia licença do Senado, sem que a condição militar afaste a exigência.",
+        "basta pedir aprovação depois da incorporação.",
+        "a Câmara dos Deputados substitui o Senado por tratar-se de guerra."
+      ],
+      "a": 1,
+      "w": [
+        "O dispositivo ressalva expressamente o tempo de guerra.",
+        "Correta. A alternativa preserva anterioridade, Casa e condição militar.",
+        "Licença prévia não é aprovação posterior.",
+        "A Casa respectiva do Senador é o Senado."
+      ],
+      "e": "Militar e guerra não dispensam a licença prévia da Casa.",
+      "i": "Militar e guerra não dispensam a licença prévia da Casa.",
+      "p": "Não inverta as ressalvas do texto.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 8 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP08-A10",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP08",
+      "unit": 4,
+      "q": "Durante estado de sítio, um ato externo ao recinto é expressamente descrito como compatível com a execução da medida. Mesmo com dois terços da Casa:",
+      "o": [
+        "o quórum dispensa todo exame das condições do ato.",
+        "a localização externa basta para suspensão automática.",
+        "falta a incompatibilidade exigida pelo § 8º, que não é suprida pelo quórum.",
+        "a Mesa pode declarar incompatibilidade fictícia para substituir o dado do caso."
+      ],
+      "a": 2,
+      "w": [
+        "Votação não elimina pressupostos constitucionais.",
+        "A localização é apenas uma das condições.",
+        "Correta. A alternativa preserva a exigência cumulativa.",
+        "Não se deve alterar o fato descrito para completar requisito ausente."
+      ],
+      "e": "Ato externo e incompatível são condições cumulativas do mecanismo estudado.",
+      "i": "Ato externo e incompatível são condições cumulativas do mecanismo estudado.",
+      "p": "Dois terços não autorizam ignorar requisitos materiais.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 8 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP08-A11",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP08",
+      "unit": 4,
+      "q": "No Senado de 81 integrantes, dois terços dos membros para o § 8º correspondem a:",
+      "o": [
+        "54 votos, calculados sobre a composição, e não apenas os presentes.",
+        "41 votos, porque maioria absoluta e dois terços são a mesma fração.",
+        "qualquer maioria dos presentes, mesmo se apenas 30 comparecerem.",
+        "decisão isolada da Presidência do Senado."
+      ],
+      "a": 0,
+      "w": [
+        "Correta. Dois terços de 81 são 54.",
+        "41 é a maioria da composição de 81, não seus dois terços.",
+        "O texto toma os membros como base, não só os presentes.",
+        "A deliberação não é pessoal da Presidência."
+      ],
+      "e": "Leia fração e base de cálculo conjuntamente.",
+      "i": "Leia fração e base de cálculo conjuntamente.",
+      "p": "Não troque dois terços por maioria absoluta.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 8 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP08-A12",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP08",
+      "unit": 3,
+      "q": "Sobre autorização do estado de sítio e suspensão de imunidades, a comparação adequada é:",
+      "o": [
+        "o mesmo decreto do Executivo produz necessariamente as duas decisões, sem Parlamento.",
+        "ambas dependem de dois terços apenas dos presentes na Mesa.",
+        "a licença de incorporação do § 7º é a autorização do estado de sítio.",
+        "a autorização do sítio tem procedimento próprio no art. 137, com maioria absoluta do Congresso; a suspensão do § 8º exige dois terços da Casa respectiva e seus requisitos."
+      ],
+      "a": 3,
+      "w": [
+        "O Executivo não substitui os controles constitucionais.",
+        "Os órgãos, quóruns e bases foram alterados.",
+        "São objetos e atos diferentes.",
+        "Correta. A alternativa distingue procedimento, órgão, quórum e condições."
+      ],
+      "e": "A referência excepcional do art. 137 não apaga a regra especial parlamentar do art. 53.",
+      "i": "A referência excepcional do art. 137 não apaga a regra especial parlamentar do art. 53.",
+      "p": "Identifique o ato antes de aplicar a fração.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 8 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    }
+  ],
+  "sources": [
+    {
+      "id": "op08_cf",
+      "title": "Constituição Federal — art. 53, §§ 6º a 8º; conexões delimitadas com arts. 137 e 142",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "note": "Corte de 29/09/2026; conferência em 21/11/2026. Literalidade e aplicação didática identificadas, sem atribuição de julgados ou questões de banca inexistentes."
+    },
+    {
+      "id": "op08_camara",
+      "title": "Câmara dos Deputados — Constituição atualizada, cotejo das três garantias parlamentares",
+      "url": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "note": "Fonte oficial para testemunho, licença de incorporação e subsistência das imunidades no estado de sítio. As conexões não substituem o estudo completo de defesa do Estado."
+    }
+  ]
+}

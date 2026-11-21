@@ -1,0 +1,790 @@
+{
+  "lesson": {
+    "id": "OP06",
+    "topic": "DC4",
+    "number": 6,
+    "title": "Imunidade material dos parlamentares — art. 53, caput",
+    "goal": "Compreender a inviolabilidade civil e penal por opiniões, palavras e votos, a vinculação ao mandato, os limites em entrevistas e redes sociais e as conexões constitucionais e jurisprudenciais identificadas.",
+    "minutes": 100,
+    "units": [
+      {
+        "key": "OP06-U1",
+        "title": "Art. 53, caput: quem é protegido, por quais manifestações e em quais esferas",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "Esta é a **Aula 6 de Organização dos Poderes**. Depois das competências das Casas, passamos às garantias de seus membros. O foco é a **imunidade material de Deputados e Senadores**, no **art. 53, caput**. Corte legislativo e jurisprudencial adotado: **29/09/2026**; fontes conferidas em **21/11/2026**. As conexões com outros artigos e julgados estão identificadas.",
+          "**Leia o núcleo:** Deputados e Senadores são invioláveis, **civil e penalmente**, por suas **opiniões, palavras e votos**. São três objetos da proteção e duas esferas expressas. A alternativa que mantém apenas a responsabilidade penal deixa de fora parte da redação.",
+          "**Imunidade material**, também chamada de **inviolabilidade**, protege a manifestação parlamentar no âmbito constitucionalmente garantido. Não é apenas uma mudança de juiz ou uma autorização para adiar o processo: diz respeito à própria responsabilização pela manifestação protegida.",
+          "**Por que existe?** Quem legisla, fiscaliza e representa precisa poder discutir temas controversos sem ficar sujeito a intimidação judicial pelo exercício regular dessas funções. A garantia serve à independência do Parlamento; não é um benefício para resolver qualquer conflito pessoal do titular.",
+          "**Opiniões:** posições, avaliações e críticas; **palavras:** sua expressão nas manifestações; **votos:** tomadas de posição nas deliberações. O texto não transforma qualquer ato material do parlamentar em opinião protegida. Uma agressão física ou uma vantagem indevida não se torna imune apenas porque o autor exerce mandato.",
+          "**Atenção à palavra quaisquer:** ela não permite apagar a finalidade funcional. A leitura do caput se combina com a jurisprudência sobre a relação entre manifestação e mandato. A questão precisa distinguir uma crítica no exercício parlamentar de uma conduta inteiramente estranha a ele.",
+          "Nesta aula, não anteciparemos como se fossem regras do caput os prazos, condições de prisão, foro e procedimentos dos parágrafos seguintes. **Primeiro pergunte: a manifestação está abrangida pela imunidade material?** Depois se examinam as demais regras pertinentes."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Um resumo diz: Deputados e Senadores não podem responder criminalmente por votos parlamentares, mas sempre devem indenizar civilmente pelas mesmas manifestações, mesmo quando cobertas pela garantia.",
+            "answer": "O resumo elimina a esfera civil expressa no caput. A inviolabilidade abrange as duas esferas para opiniões, palavras e votos constitucionalmente protegidos. Isso não equivale a imunidade para qualquer comportamento do titular."
+          }
+        ],
+        "traps": [
+          "Civil e penalmente trocados por apenas penalmente.",
+          "Opiniões, palavras e votos substituídos por todos os atos da vida.",
+          "Inviolabilidade confundida com simples escolha do juiz.",
+          "Qualquer manifestação tratada como proteção pessoal irrestrita."
+        ],
+        "tips": [
+          "**Art. 53, caput: Deputados e Senadores; opiniões, palavras e votos; civil e penalmente; proteção funcional.**"
+        ],
+        "sources": [
+          "op06_cf",
+          "op06_camara"
+        ],
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 53, caput",
+            "text": "Os Deputados e Senadores são invioláveis, civil e penalmente, por quaisquer de suas opiniões, palavras e votos."
+          }
+        ],
+        "quiz": [
+          "OP06-A01"
+        ]
+      },
+      {
+        "key": "OP06-U2",
+        "title": "Nexo funcional: relação com o mandato e cuidado com fórmulas absolutas",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**Nexo funcional** é a relação entre a manifestação e o exercício das funções parlamentares. Explicando de modo direto: o parlamentar estava atuando como representante, legislador ou fiscalizador, no contexto examinado? O cargo, isoladamente, não responde a essa pergunta.",
+          "**Exemplo didático:** durante uma fiscalização parlamentar, um Deputado critica a execução de uma política pública e sustenta a posição que orientará seu voto. Há elementos concretos de exercício do mandato. Outra situação é uma disputa exclusivamente particular, sem qualquer relação com a atividade parlamentar.",
+          "**Dentro da Casa:** debates, discursos e votos próprios do trabalho legislativo recebem proteção especialmente intensa. Contudo, evite transformar a referência ao prédio em salvo-conduto para qualquer conduta pessoal. A proteção se compreende a partir da função, do contexto e dos limites constitucionais.",
+          "**Fora da Casa:** a localização externa não exclui, por si só, a inviolabilidade. Uma entrevista sobre fiscalização ou sobre projeto discutido pelo parlamentar pode guardar relação com o mandato. Aqui, é fundamental demonstrar essa vinculação; não basta exibir o título de Deputado ou Senador.",
+          "**Jurisprudência identificada:** no conjunto de agravos que inclui a **Pet 8.242 AgR**, julgado em **03/05/2022** e divulgado no **Informativo STF 1.053**, a Segunda Turma destacou a exigência de ligação entre discurso e funções parlamentares. A garantia foi examinada sob sua finalidade funcional, inclusive em relação a manifestações fora da sede legislativa.",
+          "**Duas generalizações que erram:** dizer que toda fala fora do Parlamento fica desprotegida; ou que qualquer fala de um parlamentar é automaticamente imune. Ambas dispensam a análise que justamente importa: atividade desempenhada, contexto e vínculo com o mandato.",
+          "**Crítica dura não é sinônimo automático de abuso.** O debate político pode ser incisivo. Também não basta chamar uma agressão verbal puramente pessoal de opinião política para torná-la protegida. Não resolva o caso só pela intensidade do adjetivo: examine os fatos e os limites jurídicos aplicáveis."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Dois enunciados descrevem uma entrevista fora do Congresso. No primeiro, o Senador explica uma fiscalização de sua comissão. No segundo, o próprio caso afirma existir apenas uma desavença privada, inteiramente alheia ao mandato.",
+            "answer": "O endereço da entrevista não produz a mesma solução automática para ambos. No primeiro há elementos de vinculação funcional a examinar; no segundo falta o vínculo indicado. A conclusão deve respeitar os fatos e os limites da garantia, sem presumir proteção por simples titularidade do cargo."
+          }
+        ],
+        "traps": [
+          "Só existe imunidade dentro do prédio legislativo.",
+          "O cargo dispensa demonstração de relação com o mandato.",
+          "Toda crítica incisiva é necessariamente ilícita e desprotegida.",
+          "A palavra política transforma qualquer disputa privada em atividade parlamentar."
+        ],
+        "tips": [
+          "**Nexo funcional: conteúdo, contexto e atividade parlamentar; não apenas cargo ou endereço.**"
+        ],
+        "sources": [
+          "op06_cf",
+          "op06_stf1053"
+        ],
+        "supportLaw": [],
+        "quiz": [
+          "OP06-A02"
+        ]
+      },
+      {
+        "key": "OP06-U3",
+        "title": "Entrevistas e redes sociais: o meio de divulgação não decide sozinho",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**O caput não contém uma lista fechada de meios de comunicação.** Não limita a expressão protegida à fala presencial em plenário. É possível discutir a incidência da garantia sobre entrevistas e publicações relacionadas ao exercício do mandato, observados seus requisitos.",
+          "**Rede social não gera imunidade automática.** Um perfil com o título Deputado não torna tudo o que nele aparece atividade parlamentar. Da mesma forma, o fato de uma declaração ser divulgada pela internet não basta, sozinho, para afastar a proteção de uma manifestação funcional.",
+          "**Roteiro para casos:** identifique o autor e a manifestação; veja qual atividade do mandato está envolvida; examine o contexto e a ligação efetiva com essa atividade; só então avalie a incidência da garantia. Se o enunciado não fornece a ligação, não a invente apenas porque o tema ganhou repercussão.",
+          "**Caso de estudo:** uma Deputada divulga seu posicionamento sobre projeto e explica as razões do voto na comissão. A hipótese fornece relação com o mandato. Já uma publicação descrita como ataque exclusivamente pessoal, sem conexão com função parlamentar, não recebe proteção só por ter sido postada por ela.",
+          "**Compartilhar também exige contexto.** Não transforme a reprodução de uma fala, um vídeo ou uma postagem em categoria sempre protegida ou sempre excluída. O que está em análise continua sendo a manifestação imputada ao parlamentar e sua inserção no exercício funcional.",
+          "**Limites:** o STF não trata a liberdade de expressão parlamentar como autorização irrestrita para manifestações abusivas desconectadas da função. Ao mesmo tempo, a mera alegação de ofensa pelo atingido não decide sozinha a falta de imunidade: a proteção existe precisamente para viabilizar o debate parlamentar dentro de seu âmbito.",
+          "**Como a questão pode confundir:** trocar o critério funcional por expressões como sempre na internet, nunca na entrevista ou automaticamente no perfil oficial. Essas palavras eliminam condições relevantes. Não atribuímos à AOCP frequência de cobrança sem levantamento; os exercícios desta aula são autorais."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Uma questão afirma que explicar em vídeo as razões de um voto parlamentar perde necessariamente a proteção porque o vídeo foi publicado em rede social. Outra afirma que qualquer postagem no mesmo perfil é inviolável.",
+            "answer": "As duas usam apenas o meio para decidir. A análise envolve a manifestação e sua relação com a função. A explicação do voto fornece um dado funcional; isso não converte todas as publicações do perfil em atos protegidos."
+          }
+        ],
+        "traps": [
+          "Internet como causa automática de exclusão.",
+          "Perfil oficial como causa automática de proteção.",
+          "Repercussão pública confundida com vínculo funcional comprovado.",
+          "Ofensa alegada como prova suficiente de ausência de garantia."
+        ],
+        "tips": [
+          "**Na entrevista ou na rede: examine o vínculo com o mandato; o meio não substitui a análise.**"
+        ],
+        "sources": [
+          "op06_cf",
+          "op06_stf1053"
+        ],
+        "supportLaw": [],
+        "quiz": [
+          "OP06-A03"
+        ]
+      },
+      {
+        "key": "OP06-U4",
+        "title": "Efeitos e limites: civil, penal, decoro e a conexão com o Tema 950",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**Quando a manifestação está coberta:** a proteção material alcança a responsabilização **civil e penal** nos limites da garantia. Não é correto preservar a inviolabilidade penal e impor automaticamente indenização pessoal pela mesma manifestação protegida, como se a esfera civil não constasse do caput.",
+          "**Quando falta proteção:** a ausência de imunidade não equivale a uma condenação pronta. A responsabilidade depende das regras aplicáveis, dos elementos do ilícito, da prova e do devido processo. Não se pode pular de não há imunidade para qualquer acusação está provada.",
+          "**Conexão jurisprudencial — Tema 950, RE 632.115:** em julgamento divulgado pelo STF em **16/10/2025**, afastou-se a responsabilização civil objetiva do ente público por opiniões, palavras e votos abrangidos pela inviolabilidade. A garantia não deve ser contornada simplesmente trocando o parlamentar pelo Estado no pedido de indenização.",
+          "**Se a conduta exceder a imunidade:** no recorte do Tema 950, eventual responsabilidade civil é **pessoal, direta e exclusiva do parlamentar**, sob regime **subjetivo**. Isso exige apuração dos requisitos dessa responsabilidade; não é indenização automática por qualquer crítica. O tema trata desse contexto de manifestações parlamentares, não de todo dano causado por qualquer agente público.",
+          "**Conexão constitucional — decoro:** o art. **55, § 1º**, considera incompatível com o decoro parlamentar, além dos casos regimentais, o abuso das prerrogativas asseguradas a membro do Congresso ou a percepção de vantagens indevidas. Portanto, prerrogativa funcional não é licença para abuso. O processo político pertinente possui fundamentos e regras próprios.",
+          "**Três planos diferentes:** inviolabilidade material é a proteção da manifestação; responsabilidade civil trata, entre outros efeitos, de reparação quando cabível; decoro envolve deveres e consequências político-parlamentares. Não confunda o exame constitucional de abuso com autorização genérica para punir qualquer posição impopular.",
+          "**O que fica para a próxima aula:** foro e regras formais de prisão e processo, nos §§ 1º a 5º do art. 53. Essas normas não fazem uma manifestação alheia ao mandato tornar-se materialmente imune. E a proteção material não se resume a saber qual tribunal julgará o caso."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Admitindo que uma manifestação esteja coberta pela inviolabilidade, uma alternativa propõe cobrar automaticamente a indenização do Estado para contornar a proteção. Outra diz que, se houver excesso fora da garantia, o parlamentar já estará necessariamente condenado.",
+            "answer": "O Tema 950 afasta a responsabilidade objetiva do ente nesse recorte de manifestações parlamentares. Se houver excesso, a eventual responsabilidade civil é pessoal, direta e exclusiva, sob regime subjetivo; ainda é preciso apurar seus requisitos. Ausência de imunidade não prova, sozinha, o ilícito."
+          }
+        ],
+        "traps": [
+          "Contornar manifestação protegida com indenização objetiva automática do ente.",
+          "Falta de imunidade como condenação já demonstrada.",
+          "Responsabilidade subjetiva trocada por responsabilidade automática.",
+          "Tema 950 generalizado a todo ato de qualquer agente público."
+        ],
+        "tips": [
+          "**Proteção material não é só foro. Tema 950: garantia afasta indenização objetiva do ente nesse recorte; excesso pode gerar responsabilidade pessoal subjetiva.**"
+        ],
+        "sources": [
+          "op06_cf",
+          "op06_t950"
+        ],
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 55, § 1º",
+            "text": "É incompatível com o decoro parlamentar, além dos casos definidos no regimento interno, o abuso das prerrogativas asseguradas a membro do Congresso Nacional ou a percepção de vantagens indevidas."
+          }
+        ],
+        "quiz": [
+          "OP06-A04"
+        ]
+      },
+      {
+        "key": "OP06-U5",
+        "title": "Conexões: Deputados estaduais, distritais e a regra própria dos Vereadores",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**Deputados estaduais — art. 27, § 1º:** a Constituição manda aplicar-lhes as regras constitucionais sobre, entre outros aspectos, **inviolabilidade e imunidades**. Aqui o foco é a proteção material das manifestações no exercício do mandato. A referência estadual não autoriza dispensar os limites da garantia.",
+          "**Deputados distritais — art. 32, § 3º:** aplica-se a eles e à Câmara Legislativa o disposto no art. 27. Essa é a ponte constitucional para o regime pertinente, sem transformar a Câmara Legislativa em Câmara dos Deputados federal.",
+          "**Vereadores — art. 29, VIII:** há regra própria: inviolabilidade por opiniões, palavras e votos **no exercício do mandato e na circunscrição do Município**. São duas condições que precisam aparecer juntas na leitura constitucional. Não reduza o limite territorial ao prédio da Câmara Municipal.",
+          "**STF, Tema 469 — RE 600.063:** a tese assegura a imunidade do Vereador quando houver pertinência com o mandato e respeito à circunscrição municipal. A proteção material municipal também se projeta sobre a responsabilidade civil no seu âmbito; não é uma garantia apenas contra prisão.",
+          "**Compare sem transportar tudo:** a regra territorial expressa do art. 29, VIII, não deve ser aplicada como se todo Deputado federal só pudesse falar dentro do Município em que vota. E reconhecer inviolabilidade ao Vereador não significa importar automaticamente todas as regras de foro, prisão e processo dos congressistas.",
+          "**Exemplo:** Vereador, em atividade de fiscalização dentro do Município, manifesta posição relacionada a essa atuação. O caso aponta os elementos pertinentes. Outro Vereador profere manifestação inteiramente privada: estar no Município, sozinho, não supre a falta de relação com o mandato.",
+          "**Cuidados com casos digitais municipais:** esta aula não presume que qualquer postagem acessível na cidade satisfaça automaticamente o requisito territorial. Os exercícios usam situações presenciais ou limites expressamente definidos para não substituir uma análise concreta por uma regra inventada sobre alcance da internet."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Um Vereador, dentro de seu Município, faz manifestação que o enunciado afirma ser exclusivamente privada e sem relação com o mandato. Um aluno conclui pela proteção porque respeitou o território.",
+            "answer": "O art. 29, VIII, não contém apenas uma condição geográfica. Exige também exercício do mandato; o Tema 469 reforça a pertinência funcional. Cumprir uma condição não elimina a outra."
+          }
+        ],
+        "traps": [
+          "Circunscrição do Município confundida com apenas o plenário municipal.",
+          "Território respeitado como dispensa da pertinência funcional.",
+          "Todas as garantias formais federais automaticamente atribuídas a Vereadores.",
+          "Regra municipal transportada indistintamente a Deputados e Senadores."
+        ],
+        "tips": [
+          "**Vereador: mandato e Município. Estadual: art. 27, § 1º. Distrital: conexão do art. 32, § 3º.**"
+        ],
+        "sources": [
+          "op06_cf",
+          "op06_t469"
+        ],
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 29, VIII",
+            "text": "inviolabilidade dos Vereadores por suas opiniões, palavras e votos no exercício do mandato e na circunscrição do Município;"
+          },
+          {
+            "title": "Lei seca | art. 32, § 3º",
+            "text": "Aos Deputados Distritais e à Câmara Legislativa aplica-se o disposto no art. 27."
+          }
+        ],
+        "quiz": [
+          "OP06-A05"
+        ]
+      },
+      {
+        "key": "OP06-U6",
+        "title": "Revisão aplicada: identifique o alcance da garantia antes de concluir",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**Passo 1 — pessoa e norma:** Deputado federal ou Senador, art. 53, caput; Deputado estadual, conexão com art. 27, § 1º; distrital, art. 32, § 3º; Vereador, art. 29, VIII. Não faça todos os regimes terem exatamente a mesma redação.",
+          "**Passo 2 — objeto:** a questão envolve opinião, palavra ou voto? A inviolabilidade não transforma uma agressão física, vantagem indevida ou todo contrato privado em manifestação funcional. Identifique a conduta efetivamente descrita.",
+          "**Passo 3 — função e contexto:** procure a relação com o mandato. Considere atividade legislativa, representativa ou fiscalizatória, sem tomar o título do cargo ou o local da fala como solução universal. Para Vereadores, confira também a circunscrição municipal.",
+          "**Passo 4 — efeito pedido:** a pergunta versa sobre responsabilização civil ou penal pela manifestação protegida, sobre eventual responsabilidade por excesso, sobre decoro ou apenas sobre foro e procedimento? Uma resposta correta para um desses planos pode estar deslocada em outro.",
+          "**Passo 5 — evite automatismos:** não há imunidade não significa já houve crime; crítica incisiva não significa sempre abuso; manifestação em rede social não significa sempre proteção ou sempre exclusão. O enunciado deve fornecer os fatos necessários para a conclusão.",
+          "**Memorização útil:** pessoas protegidas, manifestações abrangidas, duas esferas expressas e finalidade funcional. Depois acrescente as conexões identificadas dos Temas 469 e 950. Não tente decorar uma frase tão curta que apague justamente as condições.",
+          "**Seu treino:** seis questões ao longo dos blocos, seis questões finais e oito cartões de revisão, com comentários de todas as alternativas. Todo o material de questões desta aula é **autoral**, sem apresentação como questão efetivamente aplicada pela AOCP.",
+          "**Próxima aula:** **foro e imunidades formais de Deputados e Senadores — art. 53, §§ 1º a 5º**, distinguindo competência, prisão e processo. Organização dos Poderes continua em novas aulas; este conteúdo não encerra o tópico."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "No exercício final, uma alternativa diz que imunidade material significa apenas julgamento pelo STF; outra preserva civil e penalmente, opiniões, palavras e votos e a vinculação funcional exigida.",
+            "answer": "A segunda corresponde ao objeto da aula. Competência de julgamento é tema distinto. A proteção material deve ser lida com seus limites, sem eliminar os efeitos civis nem abranger qualquer ato pessoal."
+          }
+        ],
+        "traps": [
+          "Foro usado como sinônimo de inviolabilidade material.",
+          "Literalidade preservada pela metade.",
+          "Condições funcionais eliminadas por uma fórmula absoluta.",
+          "Fim da aula apresentado como conclusão de todo o tópico 4."
+        ],
+        "tips": [
+          "**Pessoa, manifestação, função, contexto e efeito jurídico: leia esses cinco pontos antes de marcar.**"
+        ],
+        "sources": [
+          "op06_cf",
+          "op06_stf1053",
+          "op06_t469",
+          "op06_t950"
+        ],
+        "supportLaw": [],
+        "quiz": [
+          "OP06-A06"
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "id": "OP06-F1",
+        "q": "O que diz o núcleo do art. 53, caput?",
+        "a": "Deputados e Senadores são invioláveis, civil e penalmente, por opiniões, palavras e votos, no âmbito da garantia funcional. Não é apenas proteção penal nem imunidade para todos os atos da vida.",
+        "lesson": "OP06"
+      },
+      {
+        "id": "OP06-F2",
+        "q": "Qual a finalidade da imunidade material?",
+        "a": "Proteger a independência das funções parlamentares e o debate legislativo, representativo e fiscalizatório. A garantia serve à instituição e não torna qualquer conflito pessoal atividade imune.",
+        "lesson": "OP06"
+      },
+      {
+        "id": "OP06-F3",
+        "q": "O que é nexo funcional?",
+        "a": "Relação efetiva da manifestação com o exercício do mandato, examinada pelo conteúdo e contexto. O título do cargo ou o endereço da fala, isoladamente, não resolvem toda hipótese.",
+        "lesson": "OP06"
+      },
+      {
+        "id": "OP06-F4",
+        "q": "Entrevistas e redes sociais excluem ou geram imunidade automaticamente?",
+        "a": "Não. O meio de divulgação não substitui o exame da manifestação, da vinculação funcional e dos limites da proteção. Perfil oficial não protege qualquer postagem; estar fora do Congresso não exclui toda fala funcional.",
+        "lesson": "OP06"
+      },
+      {
+        "id": "OP06-F5",
+        "q": "Qual o cuidado com críticas, excessos e ausência de imunidade?",
+        "a": "Crítica incisiva não é automaticamente abuso. Uma disputa inteiramente alheia à função não é protegida apenas pelo cargo. Falta de imunidade não significa ilícito provado ou condenação automática. Art. 55, § 1º, identifica o abuso de prerrogativas como incompatível com o decoro.",
+        "lesson": "OP06"
+      },
+      {
+        "id": "OP06-F6",
+        "q": "O que acrescenta o Tema 950 do STF neste recorte?",
+        "a": "Manifestações cobertas pela inviolabilidade não geram responsabilidade civil objetiva do ente público. Extrapolada a garantia, eventual responsabilidade civil recai pessoal, direta e exclusivamente sobre o parlamentar, sob regime subjetivo. Não generalizar para todo ato de agente público.",
+        "lesson": "OP06"
+      },
+      {
+        "id": "OP06-F7",
+        "q": "Como distinguir estaduais, distritais e Vereadores?",
+        "a": "Estaduais: art. 27, § 1º. Distritais: art. 32, § 3º, remete ao art. 27. Vereadores: art. 29, VIII, exige exercício do mandato e circunscrição do Município, conforme Tema 469. Não importar automaticamente todas as imunidades formais dos congressistas.",
+        "lesson": "OP06"
+      },
+      {
+        "id": "OP06-F8",
+        "q": "Imunidade material é foro? O que vem na próxima aula?",
+        "a": "Não. Material diz respeito à inviolabilidade pela manifestação protegida; foro define competência. Próxima aula: foro e imunidades formais, art. 53, §§ 1º a 5º, com regras de prisão e processo. O tópico continua.",
+        "lesson": "OP06"
+      }
+    ],
+    "sessions": [
+      {
+        "title": "Sessão 1 · caput, nexo funcional e meios de manifestação",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "title": "Sessão 2 · efeitos, outros parlamentares e revisão aplicada",
+        "start": 3,
+        "end": 5
+      }
+    ],
+    "practiceMeta": {
+      "questions": 12,
+      "inline": 6,
+      "final": 6,
+      "authoral": 12,
+      "adapted": 0,
+      "cards": 8
+    },
+    "reviewRows": [
+      [
+        "O que diz o núcleo do art. 53, caput?",
+        "Deputados e Senadores são invioláveis, civil e penalmente, por opiniões, palavras e votos, no âmbito da garantia funcional. Não é apenas proteção penal nem imunidade para todos os atos da vida."
+      ],
+      [
+        "Qual a finalidade da imunidade material?",
+        "Proteger a independência das funções parlamentares e o debate legislativo, representativo e fiscalizatório. A garantia serve à instituição e não torna qualquer conflito pessoal atividade imune."
+      ],
+      [
+        "O que é nexo funcional?",
+        "Relação efetiva da manifestação com o exercício do mandato, examinada pelo conteúdo e contexto. O título do cargo ou o endereço da fala, isoladamente, não resolvem toda hipótese."
+      ],
+      [
+        "Entrevistas e redes sociais excluem ou geram imunidade automaticamente?",
+        "Não. O meio de divulgação não substitui o exame da manifestação, da vinculação funcional e dos limites da proteção. Perfil oficial não protege qualquer postagem; estar fora do Congresso não exclui toda fala funcional."
+      ],
+      [
+        "Qual o cuidado com críticas, excessos e ausência de imunidade?",
+        "Crítica incisiva não é automaticamente abuso. Uma disputa inteiramente alheia à função não é protegida apenas pelo cargo. Falta de imunidade não significa ilícito provado ou condenação automática. Art. 55, § 1º, identifica o abuso de prerrogativas como incompatível com o decoro."
+      ],
+      [
+        "O que acrescenta o Tema 950 do STF neste recorte?",
+        "Manifestações cobertas pela inviolabilidade não geram responsabilidade civil objetiva do ente público. Extrapolada a garantia, eventual responsabilidade civil recai pessoal, direta e exclusivamente sobre o parlamentar, sob regime subjetivo. Não generalizar para todo ato de agente público."
+      ],
+      [
+        "Como distinguir estaduais, distritais e Vereadores?",
+        "Estaduais: art. 27, § 1º. Distritais: art. 32, § 3º, remete ao art. 27. Vereadores: art. 29, VIII, exige exercício do mandato e circunscrição do Município, conforme Tema 469. Não importar automaticamente todas as imunidades formais dos congressistas."
+      ],
+      [
+        "Imunidade material é foro? O que vem na próxima aula?",
+        "Não. Material diz respeito à inviolabilidade pela manifestação protegida; foro define competência. Próxima aula: foro e imunidades formais, art. 53, §§ 1º a 5º, com regras de prisão e processo. O tópico continua."
+      ]
+    ]
+  },
+  "questions": [
+    {
+      "id": "OP06-A01",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP06",
+      "unit": 0,
+      "q": "Segundo o art. 53, caput, a inviolabilidade de Deputados e Senadores abrange:",
+      "o": [
+        "somente a responsabilidade penal, mantendo sempre a civil pelas manifestações protegidas.",
+        "as esferas civil e penal, por opiniões, palavras e votos, no âmbito constitucional da garantia.",
+        "todo comportamento pessoal, inclusive agressão física, apenas em razão do cargo.",
+        "somente a definição do tribunal competente, sem proteção material."
+      ],
+      "a": 1,
+      "w": [
+        "O caput menciona também a esfera civil.",
+        "Correta. A alternativa conserva as duas esferas e os objetos do caput.",
+        "A garantia não abrange indistintamente todo comportamento.",
+        "Foro e imunidade material são temas diferentes."
+      ],
+      "e": "A inviolabilidade material alcança civil e penalmente opiniões, palavras e votos protegidos.",
+      "i": "A inviolabilidade material alcança civil e penalmente opiniões, palavras e votos protegidos.",
+      "p": "Não suprima civil nem amplie manifestação para toda conduta.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 6 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP06-A02",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP06",
+      "unit": 1,
+      "q": "Para examinar uma manifestação realizada fora do Congresso, o critério correto é:",
+      "o": [
+        "negar proteção sempre, por ausência física no prédio legislativo.",
+        "reconhecer proteção sempre, porque o titular tem mandato.",
+        "examinar a vinculação entre manifestação e funções parlamentares, além do contexto e dos limites da garantia.",
+        "substituir a análise do conteúdo pela quantidade de pessoas que ouviram a fala."
+      ],
+      "a": 2,
+      "w": [
+        "A localização externa não exclui toda manifestação funcional.",
+        "O cargo não torna qualquer manifestação protegida.",
+        "Correta. A alternativa aplica o critério funcional sem automatismo geográfico.",
+        "Popularidade ou audiência não substituem vinculação funcional."
+      ],
+      "e": "A relação com o exercício do mandato é essencial ao exame, especialmente fora da Casa.",
+      "i": "A relação com o exercício do mandato é essencial ao exame, especialmente fora da Casa.",
+      "p": "Nem cargo nem endereço resolvem isoladamente. ",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 6 · fixação",
+      "source": "https://www.stf.jus.br/arquivo/informativo/documento/informativo1053.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP06-A03",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP06",
+      "unit": 2,
+      "q": "Sobre manifestações parlamentares em redes sociais, assinale a alternativa correta:",
+      "o": [
+        "todas são imunes se o perfil mencionar o cargo.",
+        "nenhuma pode ser alcançada pela inviolabilidade, por estar na internet.",
+        "a mera alegação de ofensa elimina necessariamente a garantia.",
+        "o meio não decide sozinho; é necessário examinar a manifestação e sua relação com o mandato."
+      ],
+      "a": 3,
+      "w": [
+        "A identificação do cargo não protege todo conteúdo.",
+        "Não existe exclusão automática apenas pelo meio digital.",
+        "É preciso avaliar fatos e limites da proteção.",
+        "Correta. A alternativa preserva a necessidade de análise funcional e contextual."
+      ],
+      "e": "Rede social não é condição suficiente nem causa automática de exclusão da garantia.",
+      "i": "Rede social não é condição suficiente nem causa automática de exclusão da garantia.",
+      "p": "Evite sempre ou nunca baseados apenas no meio.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 6 · fixação",
+      "source": "https://www.stf.jus.br/arquivo/informativo/documento/informativo1053.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP06-A04",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP06",
+      "unit": 3,
+      "q": "No recorte do Tema 950 do STF, é correto afirmar que:",
+      "o": [
+        "a inviolabilidade afasta a responsabilidade objetiva do ente por manifestações cobertas; extrapolada a garantia, eventual responsabilidade civil do parlamentar é pessoal, direta e exclusiva, sob regime subjetivo.",
+        "toda manifestação protegida exige indenização objetiva do Estado para compensar a imunidade pessoal.",
+        "a falta de imunidade equivale a condenação automática, sem apuração de requisitos.",
+        "a tese elimina a responsabilidade do Estado por todos os atos de qualquer agente público."
+      ],
+      "a": 0,
+      "w": [
+        "Correta. A alternativa conserva os dois pontos e o âmbito da tese.",
+        "A tese afasta a responsabilidade objetiva do ente nesse contexto.",
+        "A eventual responsabilidade depende dos requisitos pertinentes.",
+        "Essa generalização vai além do objeto julgado."
+      ],
+      "e": "O Tema 950 trata das manifestações parlamentares e distingue garantia e eventual excesso.",
+      "i": "O Tema 950 trata das manifestações parlamentares e distingue garantia e eventual excesso.",
+      "p": "Não transforme a tese em regra sobre toda atuação estatal.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 6 · fixação",
+      "source": "https://noticias.stf.jus.br/postsnoticias/estado-nao-deve-indenizar-pessoas-ofendidas-por-discursos-de-parlamentares-decide-stf/",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP06-A05",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP06",
+      "unit": 4,
+      "q": "Quanto aos Vereadores, o art. 29, VIII, e o Tema 469 indicam:",
+      "o": [
+        "proteção apenas dentro do recinto do plenário municipal.",
+        "imunidade para qualquer assunto privado desde que a fala ocorra na cidade.",
+        "pertinência com o exercício do mandato e respeito à circunscrição do Município.",
+        "importação automática de todas as regras de prisão e foro dos Senadores."
+      ],
+      "a": 2,
+      "w": [
+        "Circunscrição municipal não se resume ao plenário.",
+        "A localização não dispensa o vínculo funcional.",
+        "Correta. A alternativa preserva as condições funcional e territorial.",
+        "A inviolabilidade municipal não importa automaticamente todas as garantias formais."
+      ],
+      "e": "Vereador: mandato e Município são condições cumulativas.",
+      "i": "Vereador: mandato e Município são condições cumulativas.",
+      "p": "Não mantenha apenas o território.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 6 · fixação",
+      "source": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=2678561&numeroProcesso=600063&numeroTema=469",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP06-A06",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP06",
+      "unit": 5,
+      "q": "A distinção correta entre imunidade material e foro é:",
+      "o": [
+        "material apenas escolhe o tribunal, e foro impede qualquer responsabilidade civil.",
+        "material protege a manifestação abrangida; foro se refere à competência de julgamento, em regime próprio.",
+        "ambos são nomes idênticos para a regra que torna lícito todo ato do parlamentar.",
+        "foro elimina a necessidade de analisar se a manifestação tem vínculo com o mandato."
+      ],
+      "a": 1,
+      "w": [
+        "Os objetos foram trocados.",
+        "Correta. A alternativa separa proteção material e competência.",
+        "Não há identidade nem licença geral para qualquer ato.",
+        "Competência não converte a manifestação em funcional."
+      ],
+      "e": "Inviolabilidade material e definição do juiz são questões diferentes.",
+      "i": "Inviolabilidade material e definição do juiz são questões diferentes.",
+      "p": "Não use foro como sinônimo de proteção do caput.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 6 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP06-A07",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP06",
+      "unit": 1,
+      "q": "Um Deputado fala fora do Congresso sobre fiscalização que realiza no mandato. A hipótese permite concluir que:",
+      "o": [
+        "toda fala externa está excluída da inviolabilidade, independentemente do conteúdo.",
+        "a imunidade passa a abranger também todos os seus negócios particulares.",
+        "a relação funcional dispensa qualquer exame dos limites da garantia em todo caso.",
+        "o local externo não afasta, sozinho, a proteção; a relação funcional e os limites precisam ser examinados."
+      ],
+      "a": 3,
+      "w": [
+        "Não existe essa exclusão geográfica geral.",
+        "A fiscalização não torna outros atos privados imunes.",
+        "A vinculação não autoriza ignorar os demais limites.",
+        "Correta. A alternativa evita tanto a exclusão por endereço quanto a proteção sem limites."
+      ],
+      "e": "Manifestação funcional pode ocorrer fora da Casa, com análise dos requisitos e limites.",
+      "i": "Manifestação funcional pode ocorrer fora da Casa, com análise dos requisitos e limites.",
+      "p": "Não transforme a localização em regra absoluta.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 6 · treino final",
+      "source": "https://www.stf.jus.br/arquivo/informativo/documento/informativo1053.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP06-A08",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP06",
+      "unit": 0,
+      "q": "Um Senador pratica agressão física em disputa descrita como inteiramente privada. Invocar apenas o art. 53, caput, para impedir toda responsabilidade é:",
+      "o": [
+        "incorreto, pois a inviolabilidade por opiniões, palavras e votos não torna qualquer conduta privada protegida.",
+        "correto, pois qualquer ato de quem exerce mandato é opinião parlamentar.",
+        "correto apenas porque a vítima sabe que ele é Senador.",
+        "obrigatório, pois o caput protege todos os atos materiais de qualquer cidadão."
+      ],
+      "a": 0,
+      "w": [
+        "Correta. A alternativa conserva o objeto e a finalidade da garantia.",
+        "Agressão física não se transforma em opinião protegida pelo cargo.",
+        "O conhecimento da vítima não cria nexo funcional.",
+        "O caput não tem esse alcance pessoal ou material."
+      ],
+      "e": "A imunidade do caput não é licença geral para condutas particulares.",
+      "i": "A imunidade do caput não é licença geral para condutas particulares.",
+      "p": "Identifique a conduta antes de aplicar a garantia.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 6 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP06-A09",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP06",
+      "unit": 3,
+      "q": "Reconhecida a ausência de imunidade material em determinada manifestação, segue-se que:",
+      "o": [
+        "qualquer acusação já está provada, dispensada a defesa.",
+        "a eventual responsabilidade ainda depende dos requisitos jurídicos, da prova e do devido processo.",
+        "a Constituição obriga condenação criminal e civil simultânea em todos os casos.",
+        "a manifestação se torna automaticamente protegida pelo simples uso de rede social."
+      ],
+      "a": 1,
+      "w": [
+        "Ausência de garantia não é prova do ilícito.",
+        "Correta. A alternativa distingue falta de proteção e efetiva responsabilização.",
+        "Não existe essa consequência automática universal.",
+        "O meio digital não supre os requisitos da proteção."
+      ],
+      "e": "Não há imunidade e há responsabilidade comprovada são conclusões distintas.",
+      "i": "Não há imunidade e há responsabilidade comprovada são conclusões distintas.",
+      "p": "Não pule a apuração do ilícito.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 6 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP06-A10",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP06",
+      "unit": 4,
+      "q": "Um Vereador, presencialmente dentro do Município, faz declaração que o enunciado define como sem qualquer relação com o mandato. Quanto à inviolabilidade municipal:",
+      "o": [
+        "basta estar na cidade para toda fala privada ser protegida.",
+        "a regra territorial dispensa a regra funcional.",
+        "a localização respeitada não supre a ausência de pertinência com o exercício do mandato.",
+        "o único requisito constitucional é que a fala ocorra no plenário."
+      ],
+      "a": 2,
+      "w": [
+        "O art. 29, VIII, exige também exercício do mandato.",
+        "As condições devem ser examinadas conjuntamente.",
+        "Correta. A alternativa mantém os dois requisitos, sem reduzir um ao outro.",
+        "O texto não se limita ao plenário e não elimina a função."
+      ],
+      "e": "O critério territorial não substitui a vinculação funcional.",
+      "i": "O critério territorial não substitui a vinculação funcional.",
+      "p": "Mandato e Município, não apenas Município.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 6 · treino final",
+      "source": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=2678561&numeroProcesso=600063&numeroTema=469",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP06-A11",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP06",
+      "unit": 4,
+      "q": "As conexões constitucionais sobre Deputados estaduais e distritais estão corretamente indicadas em:",
+      "o": [
+        "o art. 27, § 1º, trata da aplicação das regras sobre inviolabilidade e imunidades aos estaduais; o art. 32, § 3º, remete ao art. 27 para distritais e Câmara Legislativa.",
+        "o art. 29, VIII, converte toda Assembleia Legislativa em Câmara Municipal.",
+        "Deputados distritais não possuem conexão constitucional com o art. 27.",
+        "inviolabilidade estadual significa que qualquer manifestação pessoal se torna funcional."
+      ],
+      "a": 0,
+      "w": [
+        "Correta. A alternativa conserva as remissões constitucionais pertinentes.",
+        "São instituições e regras distintas.",
+        "A remissão existe no art. 32, § 3º.",
+        "A garantia preserva seus limites funcionais."
+      ],
+      "e": "Art. 27, § 1º, e art. 32, § 3º, são conexões relevantes, distintas da regra municipal.",
+      "i": "Art. 27, § 1º, e art. 32, § 3º, são conexões relevantes, distintas da regra municipal.",
+      "p": "Não uniformize todas as redações constitucionais.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 6 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP06-A12",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP06",
+      "unit": 3,
+      "q": "Sobre prerrogativas e decoro parlamentar, a leitura adequada do art. 55, § 1º, é:",
+      "o": [
+        "a imunidade autoriza todo abuso porque prerrogativas não possuem finalidade institucional.",
+        "qualquer crítica impopular gera automaticamente perda do mandato, sem procedimento próprio.",
+        "a Constituição proíbe examinar qualquer hipótese de abuso de prerrogativas.",
+        "o abuso de prerrogativas é indicado como incompatível com o decoro; isso não se confunde com punir automaticamente qualquer manifestação parlamentar protegida."
+      ],
+      "a": 3,
+      "w": [
+        "A finalidade funcional não autoriza abuso geral.",
+        "Não se dispensa fundamento, requisitos e procedimento.",
+        "O § 1º menciona expressamente o abuso.",
+        "Correta. A alternativa conserva a norma e distingue os planos de análise."
+      ],
+      "e": "Decoro tem regime próprio; a proteção material não transforma abuso em prerrogativa legítima.",
+      "i": "Decoro tem regime próprio; a proteção material não transforma abuso em prerrogativa legítima.",
+      "p": "Nem impunidade absoluta nem punição automática pela posição política.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 6 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    }
+  ],
+  "sources": [
+    {
+      "id": "op06_cf",
+      "title": "Constituição Federal — art. 53, caput; conexões com arts. 27, § 1º, 29, VIII, 32, § 3º, e 55, § 1º",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "note": "Corte de 29/09/2026; conferência em 21/11/2026. Material e formal são temas distintos. Outros parágrafos do art. 53 serão tratados na sequência."
+    },
+    {
+      "id": "op06_camara",
+      "title": "Câmara dos Deputados — Constituição atualizada, cotejo do art. 53 e das conexões constitucionais",
+      "url": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "note": "Fonte oficial para a redação constitucional."
+    },
+    {
+      "id": "op06_stf1053",
+      "title": "STF — Informativo 1.053; Pet 8.242 AgR e agravos conexos, julgamento de 03/05/2022",
+      "url": "https://www.stf.jus.br/arquivo/informativo/documento/informativo1053.htm",
+      "note": "Conexão jurisprudencial: finalidade funcional da garantia e nexo entre discurso e funções parlamentares. A aula não transforma toda crítica dura em manifestação desprotegida."
+    },
+    {
+      "id": "op06_t469",
+      "title": "STF — Tema 469, RE 600.063: imunidade material dos Vereadores",
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=2678561&numeroProcesso=600063&numeroTema=469",
+      "note": "Pertinência com o mandato e circunscrição municipal; conexão identificada com art. 29, VIII."
+    },
+    {
+      "id": "op06_t950",
+      "title": "STF — Tema 950, RE 632.115: manifestações parlamentares e responsabilidade civil; divulgação de 16/10/2025",
+      "url": "https://noticias.stf.jus.br/postsnoticias/estado-nao-deve-indenizar-pessoas-ofendidas-por-discursos-de-parlamentares-decide-stf/",
+      "note": "Conexão identificada: exclusão da responsabilidade objetiva do ente nesse contexto e eventual responsabilidade pessoal subjetiva por excesso. Não é tese sobre todo ato de qualquer agente público."
+    }
+  ]
+}

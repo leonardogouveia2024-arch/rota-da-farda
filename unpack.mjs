@@ -99,5 +99,7 @@ execFileSync(process.execPath,['patches/install-op07.mjs'],{stdio:'inherit'});
 execFileSync(process.execPath,['--test','patches/op07.test.mjs'],{stdio:'inherit'});
 execFileSync(process.execPath,['patches/install-op08.mjs'],{stdio:'inherit'});
 execFileSync(process.execPath,['--test','patches/op08.test.mjs'],{stdio:'inherit'});
+execFileSync(process.execPath,['patches/install-op09.mjs'],{stdio:'inherit'});
+execFileSync(process.execPath,['--test','patches/op09.test.mjs'],{stdio:'inherit'});
 console.log('Pacote da plataforma extraído e verificado.');
 

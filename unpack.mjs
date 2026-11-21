@@ -83,5 +83,7 @@ execFileSync(process.execPath,['patches/install-oe16.mjs'],{stdio:'inherit'});
 execFileSync(process.execPath,['--test','patches/oe16.test.mjs'],{stdio:'inherit'});
 execFileSync(process.execPath,['patches/install-oe17.mjs'],{stdio:'inherit'});
 execFileSync(process.execPath,['--test','patches/oe17.test.mjs'],{stdio:'inherit'});
+execFileSync(process.execPath,['patches/install-op01.mjs'],{stdio:'inherit'});
+execFileSync(process.execPath,['--test','patches/op01.test.mjs'],{stdio:'inherit'});
 console.log('Pacote da plataforma extraído e verificado.');
 

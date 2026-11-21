@@ -1,0 +1,791 @@
+{
+  "lesson": {
+    "id": "OP05",
+    "topic": "DC4",
+    "number": 5,
+    "title": "Competências privativas do Senado Federal — art. 52",
+    "goal": "Compreender os quinze incisos e o parágrafo único do art. 52, distinguindo julgamento, aprovações, finanças públicas, controle e autonomia institucional, sem trocar órgãos, etapas ou quóruns.",
+    "minutes": 110,
+    "units": [
+      {
+        "key": "OP05-U1",
+        "title": "Processar e julgar: crimes de responsabilidade e autoridades dos incisos I e II",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "Esta é a **Aula 5 de Organização dos Poderes**, dedicada ao **art. 52**, com seus quinze incisos, alíneas do inciso III e parágrafo único. Corte legislativo: **29/09/2026**; fontes conferidas em **21/11/2026**. A Aula 4 apresentou a Câmara; agora estudaremos as competências **privativas do Senado Federal**.",
+          "**Inciso I:** processar e julgar **Presidente e Vice-Presidente nos crimes de responsabilidade**. Para **Ministros de Estado e Comandantes da Marinha, do Exército e da Aeronáutica**, o inciso exige crimes da mesma natureza **conexos com aqueles**. Não apague a conexão nem transforme a regra em julgamento de todo crime comum dessas autoridades pelo Senado.",
+          "**Inciso II:** processar e julgar, nos **crimes de responsabilidade**, **Ministros do STF**, **membros do CNJ e do CNMP**, **Procurador-Geral da República** e **Advogado-Geral da União**. Guarde os cargos e os órgãos; a lista não é qualquer magistrado, todo membro do Ministério Público ou qualquer Ministro de tribunal.",
+          "**Conexão com arts. 51, I, e 86:** a Câmara autoriza no recorte constitucional estudado; o Senado processa e julga crimes de responsabilidade presidenciais. Nas **infrações penais comuns do Presidente**, o art. 86 aponta o **STF**. Tipo de infração e cargo são necessários para definir a competência.",
+          "**Ministro do STF não é Ministro de Estado nem Ministro do TCU.** Um está expressamente no inciso II; outro aparece no inciso I com a condição de conexão ali indicada; e o TCU surge no inciso III, b, no contexto de aprovação da escolha. Aprovar uma indicação não significa julgar qualquer delito do indicado.",
+          "**Exemplo:** atribuir ao Senado o julgamento de um Ministro de Estado por qualquer infração, sem analisar natureza e conexão, amplia indevidamente o inciso I. A Constituição exige leitura conjunta com as regras judiciais pertinentes, inclusive o art. 102, I, c.",
+          "No enunciado, procure **quem é a autoridade**, **qual a natureza da infração** e **se há a conexão exigida**. Só depois identifique o órgão. A palavra ministro, sozinha, não resolve a questão."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Uma alternativa afirma que o Senado julga todo crime comum do Presidente e todo delito de qualquer Ministro, porque ambos aparecem em suas competências.",
+            "answer": "O art. 52, I e II, trata dos crimes de responsabilidade nas hipóteses indicadas. O art. 86 separa a infração comum presidencial, julgada pelo STF. Para Ministros de Estado e Comandantes no inciso I, a conexão expressa é decisiva."
+          }
+        ],
+        "traps": [
+          "Crime de responsabilidade trocado por qualquer infração comum.",
+          "Omitir a conexão para Ministros de Estado e Comandantes no inciso I.",
+          "Ministros do STF confundidos com todos os Ministros de tribunais.",
+          "CNJ e CNMP trocados por todo o Judiciário e todo o Ministério Público.",
+          "Aprovação de indicação confundida com competência para todo julgamento."
+        ],
+        "tips": [
+          "**Art. 52, I e II: identifique autoridade, crime de responsabilidade e conexão quando exigida.**"
+        ],
+        "sources": [
+          "op05_cf",
+          "op05_camara"
+        ],
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 52, caput e I e II",
+            "text": "Compete privativamente ao Senado Federal:\nI - processar e julgar o Presidente e o Vice-Presidente da República nos crimes de responsabilidade, bem como os Ministros de Estado e os Comandantes da Marinha, do Exército e da Aeronáutica nos crimes da mesma natureza conexos com aqueles;\nII - processar e julgar os Ministros do Supremo Tribunal Federal, os membros do Conselho Nacional de Justiça e do Conselho Nacional do Ministério Público, o Procurador-Geral da República e o Advogado-Geral da União nos crimes de responsabilidade;"
+          }
+        ],
+        "quiz": [
+          "OP05-A01"
+        ]
+      },
+      {
+        "key": "OP05-U2",
+        "title": "Parágrafo único: presidência do STF, dois terços e consequências da condenação",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**Âmbito do parágrafo único:** vale para os casos dos **incisos I e II**. Neles funcionará como **Presidente o do Supremo Tribunal Federal**. Isso não transforma todo o julgamento do Senado em processo conduzido pelo Presidente da Câmara nem dá ao Presidente do STF a presidência de qualquer sessão senatorial sobre qualquer assunto.",
+          "**Condenação:** somente será proferida por **dois terços dos votos do Senado Federal**. Não confunda esse quórum de condenação com a maioria absoluta do inciso XI nem com todos os atos intermediários do procedimento.",
+          "**Base do quórum:** a referência é o Senado, e não uma fração escolhida apenas dos presentes. A ausência de parlamentares não transforma automaticamente dois terços da composição em dois terços de uma bancada reduzida. O caso precisa respeitar o quórum constitucional especial.",
+          "**Consequência no texto constitucional:** **perda do cargo, com inabilitação por oito anos para o exercício de função pública**, sem prejuízo das **demais sanções judiciais cabíveis**. Inabilitação não é prisão por oito anos nem proibição perpétua de toda atividade privada.",
+          "**Sem prejuízo das demais sanções judiciais:** o julgamento político não constitui, por essa frase, perdão geral de toda responsabilidade em outras instâncias. Ao mesmo tempo, o Senado não recebe autorização para aplicar ali qualquer pena criminal que desejar.",
+          "**Compare os dois terços:** no art. 51, I, a Câmara **autoriza** a instauração no recorte indicado; no art. 52, parágrafo único, o Senado **condena** no procedimento correspondente. Mesma fração não significa mesma Casa, mesma fase ou mesmo efeito.",
+          "A aula identifica a **redação constitucional** e as funções de cada etapa. Não transforma autorização, instauração e condenação em atos idênticos nem apresenta o parágrafo como descrição completa de toda controvérsia processual."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Um resumo atribui ao Presidente da Câmara a direção dos casos dos incisos I e II e troca a inabilitação por oito anos por prisão de oito anos aplicada livremente pelo Senado.",
+            "answer": "O parágrafo único indica o Presidente do STF para presidir esses casos e exige dois terços para a condenação. Seu texto prevê perda do cargo com inabilitação por oito anos para função pública, sem prejuízo das demais sanções judiciais cabíveis, não a pena de prisão descrita."
+          }
+        ],
+        "traps": [
+          "Presidente da Câmara ou do Senado no lugar do Presidente do STF nos casos do parágrafo.",
+          "Dois terços de condenação como quórum universal de toda decisão do Senado.",
+          "Oito anos de inabilitação como oito anos de prisão.",
+          "Condenação política como exclusão de todas as demais responsabilidades.",
+          "Confundir os dois terços da Câmara e do Senado."
+        ],
+        "tips": [
+          "**Nos casos I e II: Presidente do STF preside; condenação por 2/3 do Senado; texto prevê perda do cargo com inabilitação de 8 anos para função pública.**"
+        ],
+        "sources": [
+          "op05_cf",
+          "op05_camara"
+        ],
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 52, parágrafo único",
+            "text": "Nos casos previstos nos incisos I e II, funcionará como Presidente o do Supremo Tribunal Federal, limitando-se a condenação, que somente será proferida por dois terços dos votos do Senado Federal, à perda do cargo, com inabilitação, por oito anos, para o exercício de função pública, sem prejuízo das demais sanções judiciais cabíveis."
+          }
+        ],
+        "quiz": [
+          "OP05-A02"
+        ]
+      },
+      {
+        "key": "OP05-U3",
+        "title": "Escolha de autoridades: voto secreto, arguição e exoneração antecipada do PGR",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**Inciso III:** o Senado **aprova previamente**, por **voto secreto**, após **arguição pública**, a escolha das autoridades listadas. Arguição é a etapa de perguntas e exame do indicado, também chamada de sabatina. Aprovação prévia não é nomeação automática pelo próprio Senado.",
+          "**Lista do III:** magistrados nos casos constitucionais; Ministros do **TCU indicados pelo Presidente da República**; **Governador de Território**; presidente e diretores do **Banco Central**; **PGR**; e titulares de outros cargos **que a lei determinar**. Não substitua Governador de Território por qualquer Governador de Estado nem transforme a abertura à lei em escolha livre de toda autoridade.",
+          "**Conexão com art. 73, § 2º:** no TCU, um terço é escolhido pelo Presidente com aprovação do Senado, e dois terços pelo Congresso. O inciso III, b, refere-se aos indicados pelo Presidente; não transfere ao Senado a escolha de todos os membros do TCU.",
+          "**Inciso IV — diplomacia:** também há aprovação **prévia** e **voto secreto**, mas a arguição se dá em **sessão secreta** para os **chefes de missão diplomática de caráter permanente**. Preserve a diferença literal: **III = arguição pública; IV = arguição em sessão secreta; ambos = voto secreto**.",
+          "**Publicidade da arguição e sigilo do voto são objetos diferentes.** Não há contradição em o inciso III exigir exame público e votação secreta. Tampouco a expressão missão diplomática de caráter permanente significa qualquer viajante ou representante temporário.",
+          "**Inciso XI — PGR antes do término do mandato:** aprovar, por **maioria absoluta** e **voto secreto**, sua **exoneração de ofício**. Não troque por condenação por dois terços. O mesmo PGR pode aparecer em funções distintas: escolha no III, julgamento de crime de responsabilidade no II e exoneração antecipada no XI.",
+          "**Conexão com art. 128, § 2º:** a destituição do PGR, por **iniciativa do Presidente da República**, deve ser precedida de autorização da maioria absoluta do Senado. Logo, a aprovação senatorial não se confunde com uma exoneração unilateral decretada pelo Senado.",
+          "Ao resolver, separe **indicação/escolha**, **aprovação**, **nomeação**, **exoneração antecipada** e **julgamento**. O nome da autoridade pode repetir-se, mas cada verbo aponta uma regra e uma etapa."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Uma alternativa afirma que, no inciso III, a arguição e o voto são necessariamente públicos; outra diz que o inciso IV também exige arguição pública, pois a votação é secreta.",
+            "answer": "As duas confundem os objetos. Pelo texto: inciso III, arguição pública e voto secreto; inciso IV, arguição em sessão secreta e voto secreto. As duas aprovações são prévias e dizem respeito às autoridades de cada hipótese."
+          }
+        ],
+        "traps": [
+          "Arguição pública confundida com voto público.",
+          "Sessão secreta do inciso IV aplicada indistintamente ao III.",
+          "Governador de Território trocado por Governador de Estado.",
+          "Senado aprovando indicação como escolha de todo o TCU.",
+          "Exoneração antecipada do PGR confundida com julgamento de crime de responsabilidade."
+        ],
+        "tips": [
+          "**III: pública na arguição, secreto no voto. IV: sessão secreta e voto secreto. XI: PGR, maioria absoluta, voto secreto e exoneração antes do fim do mandato.**"
+        ],
+        "sources": [
+          "op05_cf",
+          "op05_camara"
+        ],
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 52, III, IV e XI",
+            "text": "III - aprovar previamente, por voto secreto, após argüição pública, a escolha de:\na) magistrados, nos casos estabelecidos nesta Constituição;\nb) Ministros do Tribunal de Contas da União indicados pelo Presidente da República;\nc) Governador de Território;\nd) presidente e diretores do Banco Central;\ne) Procurador-Geral da República;\nf) titulares de outros cargos que a lei determinar;\nIV - aprovar previamente, por voto secreto, após argüição em sessão secreta, a escolha dos chefes de missão diplomática de caráter permanente;\nXI - aprovar, por maioria absoluta e por voto secreto, a exoneração, de ofício, do Procurador-Geral da República antes do término de seu mandato;"
+          }
+        ],
+        "quiz": [
+          "OP05-A03"
+        ]
+      },
+      {
+        "key": "OP05-U4",
+        "title": "Finanças públicas: operações externas, dívida, crédito e garantia da União",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**Inciso V:** **autorizar operações externas de natureza financeira**, de interesse da **União, Estados, DF, Territórios e Municípios**. Não restrinja a competência à União nem transforme externas em toda operação interna de qualquer ente. A validade de uma operação concreta também depende das demais exigências aplicáveis.",
+          "**Inciso VI:** fixar, **por proposta do Presidente da República**, limites globais para o montante da **dívida consolidada** da União, Estados, DF e Municípios. O Presidente propõe; o Senado fixa os limites. Não atribua a proposta constitucional ao Governador ou ao Presidente da Câmara.",
+          "**Inciso VII:** limites globais e condições para **operações de crédito externo e interno** dos entes e entidades indicados no texto, inclusive as autarquias no alcance ali previsto. Compare: autorizar operações externas no V não é a mesma atribuição que dispor sobre limites e condições de crédito externo e interno no VII.",
+          "**Inciso VIII:** limites e condições para a concessão de **garantia da União** em operações de crédito **externo e interno**. Garantia envolve a obrigação de assegurar o cumprimento nas condições pertinentes; não é transferência automática da dívida de qualquer ente para a União.",
+          "**Inciso IX:** limites globais e condições para o montante da **dívida mobiliária de Estados, DF e Municípios**. O inciso não inclui a dívida mobiliária da União nessa enumeração. Para o montante da dívida mobiliária **federal**, retome o **art. 48, XIV**, estudado na Aula 2.",
+          "**Apoio conceitual — LRF, art. 29:** dívida mobiliária é representada por títulos; a dívida consolidada possui definição própria mais ampla na lei. O objetivo aqui é diferenciar os objetos constitucionais, sem substituir o estudo completo de Direito Financeiro e suas regras.",
+          "**Mapa de leitura:** V, autorizar operação externa; VI, limites da dívida consolidada por proposta presidencial; VII, limites e condições de crédito externo e interno; VIII, garantia da União; IX, dívida mobiliária estadual, distrital e municipal.",
+          "Uma alternativa pode manter o verbo e errar o objeto: falar em garantia de qualquer ente no VIII, acrescentar União ao IX ou excluir Municípios do V. Leia **quem**, **o que**, **externo ou interno** e **se existe proposta exigida**."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Um Município pretende uma operação externa de natureza financeira. Um resumo exclui a competência do Senado porque o interessado não é a União e afirma que o inciso IX disciplina expressamente a dívida mobiliária federal.",
+            "answer": "O inciso V inclui Municípios, além dos demais entes indicados. O IX enumera Estados, DF e Municípios; a dívida mobiliária federal aparece no art. 48, XIV. A análise da operação concreta ainda respeita os demais requisitos legais."
+          }
+        ],
+        "traps": [
+          "Operações externas do V reduzidas à União.",
+          "Proposta presidencial do VI atribuída a outro agente.",
+          "Crédito externo e interno do VII reduzido só ao externo.",
+          "Garantia da União trocada por garantia de qualquer ente.",
+          "União inserida na enumeração do inciso IX."
+        ],
+        "tips": [
+          "**V a IX: separe operação, dívida consolidada, crédito, garantia da União e dívida mobiliária dos entes indicados.**"
+        ],
+        "sources": [
+          "op05_cf",
+          "op05_camara",
+          "op05_lrf"
+        ],
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 52, V a IX",
+            "text": "V - autorizar operações externas de natureza financeira, de interesse da União, dos Estados, do Distrito Federal, dos Territórios e dos Municípios;\nVI - fixar, por proposta do Presidente da República, limites globais para o montante da dívida consolidada da União, dos Estados, do Distrito Federal e dos Municípios;\nVII - dispor sobre limites globais e condições para as operações de crédito externo e interno da União, dos Estados, do Distrito Federal e dos Municípios, de suas autarquias e demais entidades controladas pelo poder público federal;\nVIII - dispor sobre limites e condições para a concessão de garantia da União em operações de crédito externo e interno;\nIX - estabelecer limites globais e condições para o montante da dívida mobiliária dos Estados, do Distrito Federal e dos Municípios;"
+          }
+        ],
+        "quiz": [
+          "OP05-A04"
+        ]
+      },
+      {
+        "key": "OP05-U5",
+        "title": "Lei inconstitucional, autonomia interna, Conselho da República e avaliação tributária",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**Inciso X, literalidade:** suspender a **execução**, no todo ou em parte, de lei declarada inconstitucional por **decisão definitiva do STF**. O Senado não substitui o STF para declarar, por mera preferência política, qualquer lei inconstitucional.",
+          "**Não confunda com art. 49, V:** o Congresso susta atos normativos do Executivo que exorbitem do poder regulamentar ou da delegação. No art. 52, X, o Senado suspende execução de lei no recorte de decisão definitiva do STF. Sujeito, objeto e fundamento são diferentes.",
+          "**Conexão delimitadora — art. 102, § 2º:** decisões definitivas de mérito do STF em **ADI e ADC** produzem eficácia contra todos e efeito vinculante nos termos constitucionais. Portanto, não conclua que toda decisão de inconstitucionalidade do STF, em qualquer modalidade de controle, depende sempre de resolução do Senado para produzir efeitos gerais. O inciso X não resume sozinho todos os regimes de controle de constitucionalidade.",
+          "**Incisos XII e XIII:** o Senado elabora **seu regimento** e dispõe sobre **sua organização, funcionamento, polícia e serviços**. Quanto à remuneração dos cargos, empregos e funções de seus serviços, possui **iniciativa de lei**, observados os parâmetros da **LDO**. Repita a distinção da Aula 4: autonomia organizatória não dispensa a lei remuneratória e o processo cabível.",
+          "**Polícia e serviços são da própria Casa**, não comando geral de toda a segurança pública. Regimento interno se subordina à Constituição; não pode alterar livremente quóruns ou competências constitucionais.",
+          "**Inciso XIV:** eleger membros do **Conselho da República**, conforme art. 89, VII. O Senado elege **dois** do grupo de seis cidadãos natos, com mais de 35 anos, mandato de três anos e sem recondução. Câmara elege outros dois e Presidente nomeia dois. O grupo não é a composição inteira do Conselho.",
+          "**Inciso XV:** avaliar periodicamente a **funcionalidade do Sistema Tributário Nacional**, sua estrutura e componentes, e o desempenho das administrações tributárias da **União, Estados, DF e Municípios**. Não se limita à administração federal nem equivale a criar todos os tributos unilateralmente.",
+          "Aqui há funções muito distintas: suspensão de execução de lei, autonomia institucional, eleição para órgão consultivo e avaliação tributária. Reconhecer uma competência não dá ao Senado o poder de substituir todos os demais órgãos nas outras etapas."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Uma ficha atribui ao Senado a declaração livre de inconstitucionalidade de qualquer lei, dispensa lei para aumentar a remuneração de seus serviços e limita a avaliação tributária do inciso XV apenas à União.",
+            "answer": "A ficha amplia a primeira atribuição e restringe indevidamente a última. O inciso X remete à decisão definitiva do STF; o XIII exige iniciativa de lei remuneratória; o XV inclui as administrações dos entes enumerados, inclusive Estados, DF e Municípios."
+          }
+        ],
+        "traps": [
+          "Senado como substituto do STF na declaração de inconstitucionalidade.",
+          "Inciso X como regra única de efeitos de todo controle de constitucionalidade.",
+          "Remuneração dos serviços fixada unilateralmente sem lei.",
+          "Conselho da República confundido com TCU ou Conselho de Defesa Nacional.",
+          "Avaliação tributária limitada à União ou confundida com criação irrestrita de tributos."
+        ],
+        "tips": [
+          "**X: execução de lei após decisão definitiva do STF. XII/XIII: autonomia própria e iniciativa de lei remuneratória. XIV: Conselho. XV: avaliação tributária.**"
+        ],
+        "sources": [
+          "op05_cf",
+          "op05_camara"
+        ],
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 52, X e XII a XV",
+            "text": "X - suspender a execução, no todo ou em parte, de lei declarada inconstitucional por decisão definitiva do Supremo Tribunal Federal;\nXII - elaborar seu regimento interno;\nXIII - dispor sobre sua organização, funcionamento, polícia, criação, transformação ou extinção dos cargos, empregos e funções de seus serviços, e a iniciativa de lei para fixação da respectiva remuneração, observados os parâmetros estabelecidos na lei de diretrizes orçamentárias;\nXIV - eleger membros do Conselho da República, nos termos do art. 89, VII.\nXV - avaliar periodicamente a funcionalidade do Sistema Tributário Nacional, em sua estrutura e seus componentes, e o desempenho das administrações tributárias da União, dos Estados e do Distrito Federal e dos Municípios."
+          }
+        ],
+        "quiz": [
+          "OP05-A05"
+        ]
+      },
+      {
+        "key": "OP05-U6",
+        "title": "Comparação final: Câmara, Congresso e Senado sem trocar órgão ou etapa",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**Primeiro identifique o órgão:** Câmara no art. 51, Congresso no art. 49, Senado no art. 52. A palavra privativamente, atribuída a uma Casa, não deve ser substituída pela atuação do Congresso inteiro nem pela decisão isolada de seu Presidente.",
+          "**Processo presidencial:** Câmara autoriza no recorte do art. 51, I; Senado processa e julga crimes de responsabilidade do Presidente e Vice. No parágrafo único do art. 52, o Presidente do STF preside os casos I e II e a condenação exige dois terços. Não trate todo crime comum como objeto desse julgamento político.",
+          "**Controle das escolhas:** Senado aprova previamente os nomes nas hipóteses constitucionais. III e IV têm voto secreto, mas a arguição difere. Não confunda aprovação da escolha com nomeação, exoneração antecipada ou julgamento do escolhido.",
+          "**PGR em três posições:** aprovação de escolha no III; processo e julgamento por crime de responsabilidade no II; aprovação da exoneração de ofício antes do fim do mandato no XI, por maioria absoluta e voto secreto. Um mesmo cargo pode aparecer em instrumentos diferentes.",
+          "**Finanças com precisão:** identifique operação externa, limites de crédito, dívida consolidada, dívida mobiliária e garantia. Confira a proposta presidencial quando exigida e os entes enumerados. Não resolva a questão apenas pela expressão genérica dívida pública.",
+          "**Autonomia das Casas:** Câmara e Senado possuem competências semelhantes sobre seus próprios regimentos e serviços, mas cada uma cuida da própria estrutura. Iniciativa de lei remuneratória não é aumento por resolução. Cada Casa elege sua parcela do Conselho da República.",
+          "**Como estudar:** resolva as seis questões durante a leitura e as seis do treino final; confira a razão do erro de cada alternativa e use os oito cartões. Os itens são **autorais**, sem atribuição à AOCP ou frequência de cobrança inventada.",
+          "**Próxima aula:** **Deputados e Senadores — imunidade material, art. 53, caput**. Vamos estudar a proteção por opiniões, palavras e votos e suas condições, deixando os demais aspectos do regime parlamentar para a sequência. Esta aula não encerra Organização dos Poderes."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Um resumo afirma que todo ato do Senado exige dois terços, que a sabatina pública torna o voto público e que a aprovação de uma autoridade já é sua nomeação pelo Senado.",
+            "answer": "As três generalizações apagam regras específicas. Dois terços são exigidos para a condenação do parágrafo único; a publicidade da arguição não muda o voto secreto indicado no III; aprovação prévia é etapa distinta de nomeação."
+          }
+        ],
+        "traps": [
+          "Aplicar um único quórum a todos os incisos.",
+          "Confundir publicidade da arguição e sigilo do voto.",
+          "Aprovação de escolha como nomeação pelo próprio Senado.",
+          "Misturar competências das duas Casas e do Congresso."
+        ],
+        "tips": [
+          "**Para cada inciso: órgão, verbo, objeto, condição, etapa e quórum quando indicado.**"
+        ],
+        "sources": [
+          "op05_cf",
+          "op05_camara"
+        ],
+        "supportLaw": [],
+        "quiz": [
+          "OP05-A06"
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "id": "OP05-F1",
+        "q": "Quem é julgado pelo Senado nos incisos I e II?",
+        "a": "Crimes de responsabilidade: Presidente e Vice; Ministros de Estado e Comandantes das três Forças nos crimes da mesma natureza conexos com aqueles. Inciso II: Ministros do STF, membros do CNJ/CNMP, PGR e AGU. Não generalizar para todo crime comum ou todo Ministro de tribunal.",
+        "lesson": "OP05"
+      },
+      {
+        "id": "OP05-F2",
+        "q": "O que exige o parágrafo único?",
+        "a": "Nos casos I e II, preside o Presidente do STF. Condenação por dois terços dos votos do Senado; texto prevê perda do cargo com inabilitação por oito anos para função pública, sem prejuízo das demais sanções judiciais cabíveis. Não é prisão por oito anos nem quórum de todo ato senatorial.",
+        "lesson": "OP05"
+      },
+      {
+        "id": "OP05-F3",
+        "q": "Como diferem os incisos III e IV nas aprovações?",
+        "a": "Ambos: aprovação prévia e voto secreto. III: arguição pública e autoridades listadas, inclusive TCU indicado pelo Presidente, Governador de Território, BC e PGR. IV: arguição em sessão secreta para chefes de missão diplomática de caráter permanente.",
+        "lesson": "OP05"
+      },
+      {
+        "id": "OP05-F4",
+        "q": "Como distinguir escolha, julgamento e exoneração do PGR?",
+        "a": "III: aprovação da escolha. II: processar/julgar crime de responsabilidade. XI: maioria absoluta e voto secreto para aprovar exoneração de ofício antes do fim do mandato. Art. 128, § 2º: iniciativa do Presidente para a destituição, precedida da autorização senatorial.",
+        "lesson": "OP05"
+      },
+      {
+        "id": "OP05-F5",
+        "q": "Qual o mapa financeiro dos incisos V a IX?",
+        "a": "V: autorizar operações externas dos entes indicados, inclusive Municípios e Territórios. VI: limites da dívida consolidada por proposta presidencial. VII: limites e condições de crédito externo/interno. VIII: garantia da União. IX: dívida mobiliária de Estados, DF e Municípios; comparar com art. 48, XIV, para a federal.",
+        "lesson": "OP05"
+      },
+      {
+        "id": "OP05-F6",
+        "q": "O que o inciso X permite e qual cuidado é necessário?",
+        "a": "Suspender a execução de lei, no todo ou em parte, declarada inconstitucional por decisão definitiva do STF. Não é declaração livre pelo Senado nem a sustação do art. 49, V. Não generalizar a atuação senatorial a toda modalidade de controle; art. 102, § 2º, disciplina efeitos de ADI/ADC.",
+        "lesson": "OP05"
+      },
+      {
+        "id": "OP05-F7",
+        "q": "Quais são as competências XII a XV?",
+        "a": "Regimento e serviços próprios; iniciativa de lei remuneratória com parâmetros da LDO; eleição de dois do grupo do art. 89, VII, para o Conselho da República; avaliação periódica do Sistema Tributário e das administrações dos entes enumerados, inclusive Municípios.",
+        "lesson": "OP05"
+      },
+      {
+        "id": "OP05-F8",
+        "q": "Como comparar o Senado às outras instituições e qual é a próxima aula?",
+        "a": "Separe Câmara autoriza, Senado processa/julga no recorte próprio; Congresso escolhe 2/3 do TCU, Senado aprova os indicados pelo Presidente; arguição não é voto e aprovação não é nomeação. Próxima aula: imunidade material de Deputados e Senadores, art. 53, caput.",
+        "lesson": "OP05"
+      }
+    ],
+    "sessions": [
+      {
+        "title": "Sessão 1 · julgamentos, condenação e escolhas",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "title": "Sessão 2 · finanças, controle e comparação final",
+        "start": 3,
+        "end": 5
+      }
+    ],
+    "practiceMeta": {
+      "questions": 12,
+      "inline": 6,
+      "final": 6,
+      "authoral": 12,
+      "adapted": 0,
+      "cards": 8
+    },
+    "reviewRows": [
+      [
+        "Quem é julgado pelo Senado nos incisos I e II?",
+        "Crimes de responsabilidade: Presidente e Vice; Ministros de Estado e Comandantes das três Forças nos crimes da mesma natureza conexos com aqueles. Inciso II: Ministros do STF, membros do CNJ/CNMP, PGR e AGU. Não generalizar para todo crime comum ou todo Ministro de tribunal."
+      ],
+      [
+        "O que exige o parágrafo único?",
+        "Nos casos I e II, preside o Presidente do STF. Condenação por dois terços dos votos do Senado; texto prevê perda do cargo com inabilitação por oito anos para função pública, sem prejuízo das demais sanções judiciais cabíveis. Não é prisão por oito anos nem quórum de todo ato senatorial."
+      ],
+      [
+        "Como diferem os incisos III e IV nas aprovações?",
+        "Ambos: aprovação prévia e voto secreto. III: arguição pública e autoridades listadas, inclusive TCU indicado pelo Presidente, Governador de Território, BC e PGR. IV: arguição em sessão secreta para chefes de missão diplomática de caráter permanente."
+      ],
+      [
+        "Como distinguir escolha, julgamento e exoneração do PGR?",
+        "III: aprovação da escolha. II: processar/julgar crime de responsabilidade. XI: maioria absoluta e voto secreto para aprovar exoneração de ofício antes do fim do mandato. Art. 128, § 2º: iniciativa do Presidente para a destituição, precedida da autorização senatorial."
+      ],
+      [
+        "Qual o mapa financeiro dos incisos V a IX?",
+        "V: autorizar operações externas dos entes indicados, inclusive Municípios e Territórios. VI: limites da dívida consolidada por proposta presidencial. VII: limites e condições de crédito externo/interno. VIII: garantia da União. IX: dívida mobiliária de Estados, DF e Municípios; comparar com art. 48, XIV, para a federal."
+      ],
+      [
+        "O que o inciso X permite e qual cuidado é necessário?",
+        "Suspender a execução de lei, no todo ou em parte, declarada inconstitucional por decisão definitiva do STF. Não é declaração livre pelo Senado nem a sustação do art. 49, V. Não generalizar a atuação senatorial a toda modalidade de controle; art. 102, § 2º, disciplina efeitos de ADI/ADC."
+      ],
+      [
+        "Quais são as competências XII a XV?",
+        "Regimento e serviços próprios; iniciativa de lei remuneratória com parâmetros da LDO; eleição de dois do grupo do art. 89, VII, para o Conselho da República; avaliação periódica do Sistema Tributário e das administrações dos entes enumerados, inclusive Municípios."
+      ],
+      [
+        "Como comparar o Senado às outras instituições e qual é a próxima aula?",
+        "Separe Câmara autoriza, Senado processa/julga no recorte próprio; Congresso escolhe 2/3 do TCU, Senado aprova os indicados pelo Presidente; arguição não é voto e aprovação não é nomeação. Próxima aula: imunidade material de Deputados e Senadores, art. 53, caput."
+      ]
+    ]
+  },
+  "questions": [
+    {
+      "id": "OP05-A01",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP05",
+      "unit": 0,
+      "q": "Quanto ao art. 52, I, é correto afirmar que o Senado:",
+      "o": [
+        "julga qualquer crime comum do Presidente e qualquer delito de Ministro de Estado.",
+        "processa e julga Presidente e Vice nos crimes de responsabilidade, e Ministros de Estado e Comandantes das Forças nos crimes da mesma natureza conexos com aqueles.",
+        "somente autoriza o processo presidencial, cabendo à Câmara todo o julgamento final.",
+        "julga indistintamente qualquer pessoa que receba o título de Ministro."
+      ],
+      "a": 1,
+      "w": [
+        "A natureza da infração e a conexão foram indevidamente ampliadas.",
+        "Correta. A alternativa conserva as autoridades, a natureza e a conexão expressas.",
+        "As funções das Casas foram invertidas.",
+        "Os cargos e as hipóteses constitucionais não são indistintos."
+      ],
+      "e": "A natureza de responsabilidade e a conexão do inciso I delimitam o julgamento senatorial.",
+      "i": "A natureza de responsabilidade e a conexão do inciso I delimitam o julgamento senatorial.",
+      "p": "Não amplie o inciso para todo crime ou toda autoridade.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 5 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP05-A02",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP05",
+      "unit": 1,
+      "q": "Nos casos dos incisos I e II do art. 52, o parágrafo único prevê:",
+      "o": [
+        "presidência pelo Presidente da Câmara e prisão de oito anos como pena senatorial.",
+        "condenação por maioria simples, sem qualquer consequência funcional.",
+        "presidência pelo Presidente do STF e condenação por dois terços dos votos do Senado, com as consequências funcionais previstas e sem prejuízo das demais sanções judiciais cabíveis.",
+        "presidência pelo PGR e vedação de toda responsabilização judicial posterior."
+      ],
+      "a": 2,
+      "w": [
+        "Há troca do Presidente e da natureza da consequência.",
+        "O texto exige dois terços e prevê consequências funcionais.",
+        "Correta. A alternativa preserva o titular da presidência, o quórum e a ressalva constitucional.",
+        "O parágrafo não atribui essa presidência ao PGR nem exclui demais sanções cabíveis."
+      ],
+      "e": "Presidente do STF, dois terços para condenar e consequências funcionais delimitadas são pontos do parágrafo único.",
+      "i": "Presidente do STF, dois terços para condenar e consequências funcionais delimitadas são pontos do parágrafo único.",
+      "p": "Não confunda inabilitação com prisão.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 5 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP05-A03",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP05",
+      "unit": 2,
+      "q": "A comparação entre os incisos III e IV está correta em:",
+      "o": [
+        "ambos exigem voto público, porque toda arguição é pública.",
+        "o III exige arguição secreta e o IV exige arguição pública, sem voto secreto.",
+        "ambos dispensam aprovação prévia, pois a análise ocorre depois da nomeação.",
+        "ambos exigem voto secreto e aprovação prévia; o III prevê arguição pública e o IV, arguição em sessão secreta para os chefes de missão diplomática permanente."
+      ],
+      "a": 3,
+      "w": [
+        "Sigilo do voto e publicidade da arguição são objetos distintos.",
+        "As modalidades foram invertidas.",
+        "A aprovação é prévia em ambos os incisos.",
+        "Correta. A alternativa conserva o ponto comum e a diferença textual."
+      ],
+      "e": "III: arguição pública. IV: arguição em sessão secreta. Ambos: aprovação prévia por voto secreto.",
+      "i": "III: arguição pública. IV: arguição em sessão secreta. Ambos: aprovação prévia por voto secreto.",
+      "p": "Leia a regra de cada etapa, não apenas a palavra pública.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 5 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP05-A04",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP05",
+      "unit": 3,
+      "q": "Sobre as competências financeiras do Senado, assinale a alternativa correta:",
+      "o": [
+        "o inciso V inclui operações externas de interesse municipal; o IX enumera a dívida mobiliária de Estados, DF e Municípios.",
+        "o inciso V se limita a operações exclusivamente da União.",
+        "o inciso VIII se refere apenas a garantias privadas, sem mencionar a União.",
+        "o inciso IX inclui expressamente o montante da dívida mobiliária federal na mesma enumeração."
+      ],
+      "a": 0,
+      "w": [
+        "Correta. A alternativa conserva o alcance do V e a lista do IX.",
+        "O V inclui outros entes, inclusive Municípios.",
+        "O objeto do VIII é a garantia da União.",
+        "Para o montante federal, a comparação é com o art. 48, XIV."
+      ],
+      "e": "Entes e objetos diferem entre os incisos financeiros; a palavra dívida não uniformiza todas as atribuições.",
+      "i": "Entes e objetos diferem entre os incisos financeiros; a palavra dívida não uniformiza todas as atribuições.",
+      "p": "Não acrescente ou retire entes da enumeração.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 5 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP05-A05",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP05",
+      "unit": 4,
+      "q": "O inciso X do art. 52 atribui ao Senado:",
+      "o": [
+        "declarar livremente a inconstitucionalidade de qualquer lei por discordância política.",
+        "sustar qualquer ato do Executivo pela regra idêntica à do art. 49, V.",
+        "suspender a execução, no todo ou em parte, de lei declarada inconstitucional por decisão definitiva do STF.",
+        "substituir o STF em todo controle de constitucionalidade, inclusive ADI e ADC."
+      ],
+      "a": 2,
+      "w": [
+        "O inciso pressupõe decisão definitiva do STF.",
+        "O art. 49, V, tem sujeito, objeto e hipótese próprios.",
+        "Correta. A alternativa conserva o verbo, o objeto e o pressuposto expressos.",
+        "Não há essa substituição geral nem eliminação dos efeitos do art. 102, § 2º."
+      ],
+      "e": "Suspender execução no recorte do inciso X não é declarar livremente inconstitucionalidade nem absorver todo o controle.",
+      "i": "Suspender execução no recorte do inciso X não é declarar livremente inconstitucionalidade nem absorver todo o controle.",
+      "p": "Distinguir suspender e declarar evita uma ampliação indevida.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 5 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP05-A06",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP05",
+      "unit": 5,
+      "q": "Ao comparar Câmara e Senado, a leitura correta é:",
+      "o": [
+        "os dois terços do art. 51 e do art. 52 são uma votação única do Congresso inteiro.",
+        "a Câmara autoriza no recorte do art. 51, I; a condenação nos casos do art. 52, I e II, exige dois terços do Senado, sob a presidência prevista no parágrafo único.",
+        "a Câmara julga definitivamente os crimes de responsabilidade e o Senado apenas comunica o resultado.",
+        "todos os atos do Senado exigem dois terços porque essa fração aparece no parágrafo único."
+      ],
+      "a": 1,
+      "w": [
+        "São Casas e etapas diferentes.",
+        "Correta. A alternativa distingue órgão, etapa e quórum.",
+        "Há inversão dos papéis constitucionais.",
+        "O quórum do parágrafo não é regra universal para todo o artigo."
+      ],
+      "e": "Mesma fração não significa mesmo órgão ou mesmo efeito jurídico.",
+      "i": "Mesma fração não significa mesmo órgão ou mesmo efeito jurídico.",
+      "p": "Identifique a fase antes de aplicar o quórum.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 5 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP05-A07",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP05",
+      "unit": 2,
+      "q": "Quanto ao TCU, o art. 52, III, b, combinado com a estrutura constitucional de escolha, indica que:",
+      "o": [
+        "o Senado escolhe sozinho todos os Ministros do TCU.",
+        "o Congresso perdeu a escolha de seus dois terços em razão da aprovação senatorial.",
+        "a aprovação do Senado ocorre necessariamente depois da posse de todos os integrantes.",
+        "o Senado aprova previamente a escolha dos indicados pelo Presidente da República, sem absorver a escolha dos dois terços atribuída ao Congresso."
+      ],
+      "a": 3,
+      "w": [
+        "O inciso não entrega ao Senado a escolha integral do Tribunal.",
+        "As competências coexistem nos respectivos objetos.",
+        "A aprovação é prévia na hipótese do inciso.",
+        "Correta. A alternativa diferencia a parcela presidencial sujeita à aprovação e a escolha congressual."
+      ],
+      "e": "Aprovar indicação presidencial ao TCU não equivale a escolher todo o Tribunal.",
+      "i": "Aprovar indicação presidencial ao TCU não equivale a escolher todo o Tribunal.",
+      "p": "Não transforme uma parcela em toda a composição.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 5 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP05-A08",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP05",
+      "unit": 3,
+      "q": "O art. 52, VIII, trata de limites e condições para:",
+      "o": [
+        "a concessão de garantia da União em operações de crédito externo e interno.",
+        "qualquer garantia particular, sem relação com o poder público.",
+        "somente crédito externo, excluída toda operação interna do texto.",
+        "a transferência automática de qualquer dívida municipal para a União, sem requisitos."
+      ],
+      "a": 0,
+      "w": [
+        "Correta. A alternativa preserva o objeto e as modalidades de crédito.",
+        "O inciso refere-se expressamente à garantia da União.",
+        "O texto também inclui crédito interno.",
+        "Não há a transferência automática e irrestrita afirmada."
+      ],
+      "e": "Garantia da União e crédito externo e interno são componentes do inciso VIII.",
+      "i": "Garantia da União e crédito externo e interno são componentes do inciso VIII.",
+      "p": "Não retire interno nem transforme garantia em transferência automática da dívida.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 5 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP05-A09",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP05",
+      "unit": 3,
+      "q": "No inciso VI, o Senado fixa limites globais para a dívida consolidada dos entes enumerados:",
+      "o": [
+        "por proposta exclusiva de qualquer Prefeito, substituindo a previsão presidencial.",
+        "por proposta do Presidente da República, conforme a exigência constitucional.",
+        "sem possibilidade de qualquer participação presidencial, pois a competência é privativa.",
+        "por iniciativa do Presidente da Câmara, que promulga sozinho todos os limites."
+      ],
+      "a": 1,
+      "w": [
+        "A proposta indicada no inciso é do Presidente da República.",
+        "Correta. A alternativa mantém o sujeito da proposta constitucional.",
+        "Competência privativa de decisão pode conviver com proposta de outro agente.",
+        "O inciso não atribui essa proposta ao Presidente da Câmara."
+      ],
+      "e": "O Presidente propõe; o Senado fixa os limites no recorte do inciso VI.",
+      "i": "O Presidente propõe; o Senado fixa os limites no recorte do inciso VI.",
+      "p": "Privativa não significa ausência de toda participação de outro Poder.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 5 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP05-A10",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP05",
+      "unit": 2,
+      "q": "Para aprovar a exoneração de ofício do PGR antes do término do mandato, o art. 52, XI, exige:",
+      "o": [
+        "maioria simples e voto público, sem qualquer condição temporal.",
+        "dois terços e presidência do STF, porque é sempre o mesmo julgamento do inciso II.",
+        "maioria absoluta e voto secreto, distinguindo a aprovação da exoneração antecipada do julgamento por crime de responsabilidade.",
+        "decisão isolada da Mesa do Senado, equivalente à votação do plenário."
+      ],
+      "a": 2,
+      "w": [
+        "O inciso exige maioria absoluta, voto secreto e refere-se à exoneração antes do término.",
+        "Exoneração antecipada e julgamento de crime de responsabilidade são instrumentos distintos.",
+        "Correta. A alternativa conserva quórum, voto e objeto do XI.",
+        "A Mesa não substitui a aprovação constitucional descrita."
+      ],
+      "e": "PGR: compare escolha, julgamento e exoneração. No XI, maioria absoluta e voto secreto.",
+      "i": "PGR: compare escolha, julgamento e exoneração. No XI, maioria absoluta e voto secreto.",
+      "p": "O mesmo cargo não implica o mesmo procedimento.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 5 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP05-A11",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP05",
+      "unit": 4,
+      "q": "Nos incisos XII a XV, é correto reconhecer que o Senado:",
+      "o": [
+        "cuida do próprio regimento e serviços, possui iniciativa de lei remuneratória no recorte próprio, elege sua parcela do Conselho da República e avalia o sistema e as administrações tributárias indicadas.",
+        "edita sozinho o regimento da Câmara e comanda todas as polícias estaduais.",
+        "dispensa lei para remunerar seus serviços e nomeia todos os integrantes do Conselho da República.",
+        "avalia somente a administração tributária federal, pois Estados e Municípios foram excluídos do XV."
+      ],
+      "a": 0,
+      "w": [
+        "Correta. A alternativa conserva objetos e limites dos quatro incisos.",
+        "A competência é sobre a própria Casa e seus serviços.",
+        "Lei remuneratória e distribuição das vagas do Conselho foram ignoradas.",
+        "O XV enumera também Estados, DF e Municípios."
+      ],
+      "e": "Autonomia interna, remuneração, Conselho e avaliação tributária são competências próprias com limites específicos.",
+      "i": "Autonomia interna, remuneração, Conselho e avaliação tributária são competências próprias com limites específicos.",
+      "p": "Não amplie serviços próprios nem restrinja indevidamente a avaliação tributária.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 5 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP05-A12",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP05",
+      "unit": 2,
+      "q": "Sobre voto, arguição e autoridades no art. 52, assinale a alternativa correta:",
+      "o": [
+        "o Governador de qualquer Estado passa pela mesma aprovação do Governador de Território pelo simples fato de exercer governo.",
+        "arguição pública no inciso III torna obrigatoriamente públicos os votos de aprovação.",
+        "qualquer missão diplomática temporária se enquadra automaticamente no caráter permanente do inciso IV.",
+        "o inciso III menciona Governador de Território e voto secreto após arguição pública; o IV cuida de chefes de missão diplomática permanente, com arguição em sessão secreta e voto secreto."
+      ],
+      "a": 3,
+      "w": [
+        "Estado e Território têm regimes constitucionais diferentes.",
+        "O inciso distingue publicidade da arguição e sigilo do voto.",
+        "Temporário e permanente não são termos equivalentes.",
+        "Correta. A alternativa preserva cargos e regras das duas hipóteses."
+      ],
+      "e": "Leia a expressão completa: Governador de Território, missão de caráter permanente, publicidade da arguição e sigilo do voto.",
+      "i": "Leia a expressão completa: Governador de Território, missão de caráter permanente, publicidade da arguição e sigilo do voto.",
+      "p": "Uma palavra trocada pode alterar destinatário e procedimento.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 5 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    }
+  ],
+  "sources": [
+    {
+      "id": "op05_cf",
+      "title": "Constituição Federal — art. 52 integral; conexões com arts. 48, 49, 51, 73, 86, 89, 102 e 128",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "note": "Corte de 29/09/2026; conferência em 21/11/2026. A aula preserva os quinze incisos, alíneas e parágrafo único, distinguindo literalidade e conexões."
+    },
+    {
+      "id": "op05_camara",
+      "title": "Câmara dos Deputados — Constituição atualizada, cotejo das competências privativas do Senado",
+      "url": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "note": "Fonte oficial para autoridades, arguições, votos, finanças, suspensão de execução e competências institucionais."
+    },
+    {
+      "id": "op05_lrf",
+      "title": "Lei Complementar 101/2000, art. 29 — apoio aos conceitos de dívida consolidada e mobiliária",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm",
+      "note": "Apoio conceitual identificado. A aula não substitui a disciplina completa das operações de crédito e dos limites de endividamento."
+    }
+  ]
+}

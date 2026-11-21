@@ -1,0 +1,802 @@
+{
+  "lesson": {
+    "id": "OP02",
+    "topic": "DC4",
+    "number": 2,
+    "title": "Competências do Congresso Nacional — arts. 48 e 49",
+    "goal": "Distinguir a atuação legislativa com fase de sanção das competências exclusivas do Congresso, compreender todos os incisos dos arts. 48 e 49 e aplicar os verbos, limites e conexões constitucionais aos casos práticos.",
+    "minutes": 110,
+    "units": [
+      {
+        "key": "OP02-U1",
+        "title": "Art. 48: matérias da União e participação do Presidente no processo legislativo",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "Esta é a **Aula 2 de Organização dos Poderes**, dedicada aos **arts. 48 e 49**. A Aula 1 apresentou quem compõe o Congresso; agora veremos o que ele pode fazer e como sua atuação se relaciona com o Presidente da República. Corte legislativo: **29/09/2026**; conferência: **21/11/2026**.",
+          "**Art. 48, caput:** cabe ao Congresso dispor sobre matérias de competência da União, **com a sanção do Presidente**, dispensada essa etapa para o especificado nos **arts. 49, 51 e 52**. Sanção, aqui, é concordância presidencial com projeto de lei aprovado; não é uma punição. O veto e a possibilidade constitucional de sua rejeição serão aprofundados no processo legislativo.",
+          "**Comparação central:** no art. 48, estude a atuação legislativa que passa pela fase de sanção ou veto. No art. 49, estude as **competências exclusivas do Congresso**, sem essa fase presidencial. A dispensa de sanção não significa dispensa da Constituição, do procedimento ou dos quóruns cabíveis.",
+          "**I e II — tributos e orçamento:** sistema tributário, arrecadação e distribuição de rendas; PPA, LDO, orçamento anual, crédito e dívida pública. O Congresso delibera, mas isso não torna a iniciativa de todos esses projetos livre para qualquer parlamentar. **Aprovar a lei e iniciar o projeto são competências distintas.**",
+          "**III e IV — defesa e desenvolvimento:** fixar ou modificar o **efetivo das Forças Armadas**; dispor sobre planos e programas nacionais, regionais e setoriais. Não transforme efetivo das Forças Armadas em escala de serviço de qualquer corporação estadual. A ligação com planos regionais retoma o art. 43, estudado em Organização do Estado.",
+          "**V e VI — território e bens:** limites do território, espaços aéreo e marítimo e bens da União; incorporação, subdivisão ou desmembramento de áreas de Estados ou Territórios, ouvidas as Assembleias respectivas. A competência do art. 48 não elimina as demais condições de alteração territorial do **art. 18, § 3º**, como o plebiscito e a LC na hipótese constitucional.",
+          "**VII e VIII — sede e anistia:** transferência temporária da **sede do Governo Federal** e concessão de **anistia** entram no art. 48. Compare depois com a mudança temporária da **sede do próprio Congresso**, no art. 49, VI. Anistia também não é sinônimo de indulto presidencial do art. 84, XII.",
+          "A palavra **especialmente** mostra que a enumeração do art. 48 não é uma lista fechada de todas as matérias legislativas da União. Isso não amplia a competência da União para qualquer assunto estadual ou municipal nem permite ignorar reservas constitucionais."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Uma ficha coloca a concessão de anistia e a transferência temporária da sede do Governo Federal entre as competências do art. 49, dispensando a fase presidencial.",
+            "answer": "Ambas estão no art. 48: incisos VIII e VII. A sede do Congresso é que aparece no art. 49, VI. Identifique o objeto antes de associar a regra de sanção."
+          }
+        ],
+        "traps": [
+          "Sanção como punição, e não concordância legislativa.",
+          "Poder deliberar como iniciativa irrestrita de qualquer projeto.",
+          "Confundir sede do Governo com sede do Congresso.",
+          "Anistia legislativa como indulto presidencial.",
+          "Competência do art. 48 como dispensa dos demais requisitos constitucionais."
+        ],
+        "tips": [
+          "**Art. 48: matéria legislativa da União com fase de sanção/veto. Art. 49: competência exclusiva do Congresso, sem essa fase.**"
+        ],
+        "sources": [
+          "op02_cf",
+          "op02_camara",
+          "op02_pdl"
+        ],
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 48, caput e I a VIII",
+            "text": "Cabe ao Congresso Nacional, com a sanção do Presidente da República, não exigida esta para o especificado nos arts. 49, 51 e 52, dispor sobre todas as matérias de competência da União, especialmente sobre:\nI - sistema tributário, arrecadação e distribuição de rendas;\nII - plano plurianual, diretrizes orçamentárias, orçamento anual, operações de crédito, dívida pública e emissões de curso forçado;\nIII - fixação e modificação do efetivo das Forças Armadas;\nIV - planos e programas nacionais, regionais e setoriais de desenvolvimento;\nV - limites do território nacional, espaço aéreo e marítimo e bens do domínio da União;\nVI - incorporação, subdivisão ou desmembramento de áreas de Territórios ou Estados, ouvidas as respectivas Assembléias Legislativas;\nVII - transferência temporária da sede do Governo Federal;\nVIII - concessão de anistia;"
+          }
+        ],
+        "quiz": [
+          "OP02-A01"
+        ]
+      },
+      {
+        "key": "OP02-U2",
+        "title": "Art. 48: organização pública, cargos, comunicações, finanças e subsídio do STF",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**IX — organização institucional:** observe a redação completa: organização administrativa, judiciária, do Ministério Público e da Defensoria Pública **da União e dos Territórios**, e organização judiciária e do Ministério Público **do DF**. Não acrescente automaticamente a Defensoria Pública do DF à parte final; a redação foi alterada pela EC 69/2012.",
+          "**X — cargos, empregos e funções:** criação, transformação e extinção, com a ressalva expressa do **art. 84, VI, b**. Nessa conexão, o Presidente pode, por decreto, extinguir **funções ou cargos públicos quando vagos**. Não transforme a exceção em autorização para criar cargos por decreto, extinguir empregos indistintamente ou eliminar cargos ocupados pela mesma regra.",
+          "**XI — Ministérios e órgãos:** criação e extinção estão no art. 48. O **art. 84, VI, a** permite ao Presidente dispor por decreto sobre organização e funcionamento da Administração federal **sem aumento de despesa nem criação ou extinção de órgãos**. Organizar o funcionamento dentro desses limites não é criar ou extinguir livremente um Ministério.",
+          "**XII — telecomunicações e radiodifusão:** aqui se trata da disciplina legislativa dessas matérias. No **art. 49, XII**, o objeto é outro: apreciar os **atos de concessão e renovação** de emissoras de rádio e TV. A repetição do tema radiodifusão não torna iguais o objeto e o procedimento.",
+          "**XIII e XIV — finanças:** matéria financeira, cambial e monetária, instituições financeiras e suas operações; moeda, limites de emissão e montante da dívida mobiliária federal. Não troque essa disciplina por toda e qualquer decisão operacional de uma instituição financeira.",
+          "**XV — STF:** fixação do **subsídio dos Ministros do Supremo Tribunal Federal**, com as remissões constitucionais indicadas, integra o art. 48. Subsídio é uma forma constitucional de remuneração. Não confunda esses Ministros com **Ministros de Estado**, cujos subsídios aparecem no art. 49, VIII.",
+          "**Texto atual e iniciativa:** o inciso XV não conserva a antiga redação de iniciativa conjunta de quatro Presidentes; a EC 41/2003 alterou o texto. Também não se deve concluir que o Congresso pode fixar livremente o valor sem observar iniciativa e limites constitucionais aplicáveis, inclusive a conexão com o art. 96, II, b.",
+          "O mapa deste bloco separa **assunto**, **iniciativa**, **instrumento** e **exceção**. Um enunciado pode acertar o assunto cargos públicos e errar ao dizer que qualquer cargo ocupado pode ser extinto por decreto com base no art. 84, VI, b."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Um resumo afirma que o Presidente pode criar qualquer cargo e extinguir qualquer Ministério por decreto, porque o art. 48, X, remete ao art. 84.",
+            "answer": "A remissão não tem esse alcance. O art. 84, VI, b, trata de extinção de funções ou cargos vagos. A alínea a limita organização e funcionamento sem aumento de despesa nem criação ou extinção de órgãos."
+          }
+        ],
+        "traps": [
+          "Extinguir cargo vago como autorização para criar cargo por decreto.",
+          "Decreto de organização como criação ou extinção de órgão.",
+          "Ministro do STF e Ministro de Estado com o mesmo regime de fixação do subsídio.",
+          "Reproduzir a antiga iniciativa conjunta do inciso XV como texto vigente.",
+          "Disciplinar radiodifusão como sinônimo de apreciar uma concessão."
+        ],
+        "tips": [
+          "**STF: art. 48, XV. Ministros de Estado: art. 49, VIII. Decreto do art. 84, VI: leia cada limite e a condição de vacância.**"
+        ],
+        "sources": [
+          "op02_cf",
+          "op02_camara"
+        ],
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 48, IX a XV",
+            "text": "IX - organização administrativa, judiciária, do Ministério Público e da Defensoria Pública da União e dos Territórios e organização judiciária e do Ministério Público do Distrito Federal;\nX - criação, transformação e extinção de cargos, empregos e funções públicas, observado o que estabelece o art. 84, VI, b;\nXI - criação e extinção de Ministérios e órgãos da administração pública;\nXII - telecomunicações e radiodifusão;\nXIII - matéria financeira, cambial e monetária, instituições financeiras e suas operações;\nXIV - moeda, seus limites de emissão, e montante da dívida mobiliária federal.\nXV - fixação do subsídio dos Ministros do Supremo Tribunal Federal, observado o que dispõem os arts. 39, § 4º; 150, II; 153, III; e 153, § 2º, I."
+          }
+        ],
+        "quiz": [
+          "OP02-A02"
+        ]
+      },
+      {
+        "key": "OP02-U3",
+        "title": "Art. 49: relações externas, ausências, medidas excepcionais e sedes",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**Art. 49, caput:** competência **exclusiva do Congresso Nacional**. O caput do art. 48 dispensa sanção para essas matérias. O **decreto legislativo** é o instrumento característico para matérias exclusivas do Congresso, sem sanção ou veto presidencial; não o confunda com decreto editado pelo Presidente.",
+          "**I — atos internacionais:** resolver definitivamente sobre tratados, acordos ou atos que acarretem **encargos ou compromissos gravosos ao patrimônio nacional**. No **art. 84, VIII**, o Presidente celebra tratados, convenções e atos internacionais sujeitos a referendo do Congresso. Celebrar e aprovar no plano parlamentar são etapas e sujeitos distintos; a aprovação legislativa não deve ser confundida com todos os demais atos de incorporação de um tratado.",
+          "**II — guerra, paz e forças estrangeiras:** o texto atribui ao Congresso autorizar o Presidente a declarar guerra, celebrar a paz e permitir trânsito ou permanência temporária de forças estrangeiras, com a **ressalva dos casos previstos em LC**. Não apague a ressalva nem atribua a decisão genérica à Câmara sozinha. As hipóteses específicas do Executivo serão estudadas no tópico correspondente.",
+          "**III — ausência do País:** autorizar Presidente e Vice-Presidente quando a ausência **exceder quinze dias**. **Quinze não excede quinze; dezesseis excede.** O requisito não depende de ambos viajarem juntos, e a competência não é do Presidente do Senado isoladamente.",
+          "**IV — verbos diferentes:** **aprovar** estado de defesa e intervenção federal; **autorizar** estado de sítio; ou **suspender** qualquer dessas medidas. A redação distingue o controle dos atos e a autorização, sem transferir ao Congresso toda a competência executiva de decretá-los. O procedimento completo dos arts. 136 e seguintes ficará em Defesa do Estado.",
+          "**VI — sua sede:** o Congresso pode mudar temporariamente **a própria sede**, sem a fase de sanção. Retome a comparação: **Governo Federal = art. 48, VII; Congresso = art. 49, VI**. A palavra temporariamente aparece nos dois, mas o titular da sede muda.",
+          "**XVIII — calamidade nacional:** o Congresso **decreta** o estado de calamidade pública de âmbito nacional previsto nos arts. **167-B a 167-G**. O dispositivo foi incluído pela **EC 109/2021**, anterior ao corte. Pela conexão com **art. 84, XXVIII**, o Presidente **propõe** ao Congresso a decretação. Não troque propõe por decide sozinho.",
+          "Calamidade pública nacional nesse regime não é sinônimo de estado de defesa, sítio ou qualquer reconhecimento local de emergência. Compare **quem propõe**, **quem decreta**, **qual âmbito** e **qual regime constitucional**."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "O Presidente pretende ausentar-se por dezesseis dias. Um resumo atribui a autorização ao Senado isoladamente e diz que a calamidade nacional do inciso XVIII é decretada exclusivamente pelo Presidente.",
+            "answer": "A autorização de ausência superior a quinze dias é competência exclusiva do Congresso. Na calamidade nacional indicada, o Congresso decreta e o Presidente propõe, pela conexão do art. 84, XXVIII."
+          }
+        ],
+        "traps": [
+          "Autorizar a ausência somente quando Presidente e Vice viajarem juntos.",
+          "Exatamente quinze dias como ausência que excede quinze.",
+          "Aprovar defesa/intervenção trocado por autorizar sítio sem distinguir os verbos.",
+          "Sede do Congresso confundida com sede do Governo.",
+          "Calamidade nacional do inciso XVIII decretada pelo Presidente sem Congresso."
+        ],
+        "tips": [
+          "**Art. 49: Congresso autoriza ausência superior a 15 dias; aprova defesa/intervenção e autoriza sítio; decreta a calamidade nacional prevista, mediante proposta presidencial.**"
+        ],
+        "sources": [
+          "op02_cf",
+          "op02_camara",
+          "op02_pdl"
+        ],
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 49, caput, I a IV, VI e XVIII",
+            "text": "É da competência exclusiva do Congresso Nacional:\nI - resolver definitivamente sobre tratados, acordos ou atos internacionais que acarretem encargos ou compromissos gravosos ao patrimônio nacional;\nII - autorizar o Presidente da República a declarar guerra, a celebrar a paz, a permitir que forças estrangeiras transitem pelo território nacional ou nele permaneçam temporariamente, ressalvados os casos previstos em lei complementar;\nIII - autorizar o Presidente e o Vice-Presidente da República a se ausentarem do País, quando a ausência exceder a quinze dias;\nIV - aprovar o estado de defesa e a intervenção federal, autorizar o estado de sítio, ou suspender qualquer uma dessas medidas;\nVI - mudar temporariamente sua sede;\nXVIII - decretar o estado de calamidade pública de âmbito nacional previsto nos arts. 167-B, 167-C, 167-D, 167-E, 167-F e 167-G desta Constituição."
+          }
+        ],
+        "quiz": [
+          "OP02-A03"
+        ]
+      },
+      {
+        "key": "OP02-U4",
+        "title": "Art. 49: sustação, subsídios, contas e fiscalização do Executivo",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**V — sustar excesso normativo:** o Congresso pode sustar **atos normativos do Executivo** que exorbitem do **poder regulamentar** ou dos **limites de delegação legislativa**. Em termos simples, o Executivo ultrapassou o espaço normativo que lhe foi dado. Não se trata de autorização para invalidar qualquer decisão judicial ou suspender qualquer lei apenas por discordância política.",
+          "**VII — parlamentares:** fixar **idêntico subsídio para Deputados Federais e Senadores**, observadas as remissões do inciso. Não são valores livremente distintos para as duas Casas nem competência do próprio Presidente da República para decidir o valor por decreto.",
+          "**VIII — Executivo federal:** fixar subsídios do **Presidente, Vice-Presidente e Ministros de Estado**, também com limites constitucionais. Trata-se de competência do art. 49, sem fase de sanção presidencial. Compare com o **STF no art. 48, XV**, que segue a via legislativa com a fase presidencial e demais exigências.",
+          "**IX — contas do Presidente:** o Congresso **julga anualmente** as contas prestadas pelo Presidente e **aprecia os relatórios sobre execução dos planos de governo**. Não confunda julgar as contas anuais com julgar crime de responsabilidade, que possui distribuição própria de competências e será estudado depois.",
+          "**Conexão com art. 71, I:** o **TCU aprecia** as contas anuais do Presidente por **parecer prévio**; o **Congresso julga** essas contas. Isso não quer dizer que o TCU jamais julga contas: o **inciso II do art. 71** prevê julgamento de contas dos administradores e demais responsáveis nele indicados. Identifique de quem são as contas.",
+          "**Conexão com art. 51, II:** se as contas presidenciais não forem apresentadas ao Congresso em **sessenta dias após a abertura da sessão legislativa**, cabe à **Câmara proceder à tomada de contas**. Tomar contas, emitir parecer prévio e julgar contas são funções diferentes, mesmo quando aparecem no mesmo caso.",
+          "**X — fiscalizar e controlar:** o Congresso pode agir **diretamente ou por qualquer de suas Casas** sobre atos do Executivo, **incluídos os da Administração indireta**. Uma alternativa que exclui autarquias ou afirma que o controle é sempre de uma única Casa restringe o texto.",
+          "**XI — preservação legislativa:** zelar por sua competência legislativa diante da atribuição normativa dos outros Poderes. O inciso reforça a proteção institucional; não é licença para ignorar competências constitucionais alheias. O caso específico de sustação de excesso do Executivo é identificado pelo inciso V."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "As contas anuais do Presidente chegam ao TCU. Um colega conclui que o Tribunal dará o julgamento final dessas contas e que o Congresso apenas recebe o resultado, sem competência de julgamento.",
+            "answer": "Nesse recorte, TCU emite parecer prévio e Congresso julga as contas anuais do Presidente. Não generalize: o TCU julga outras contas nos termos do art. 71, II."
+          }
+        ],
+        "traps": [
+          "Sustar excesso normativo como revogar qualquer lei ou decisão judicial.",
+          "Subsídio idêntico dos parlamentares como valores diferentes por Casa.",
+          "Contas anuais do Presidente confundidas com julgamento de crime de responsabilidade.",
+          "TCU emitir parecer como prova de que jamais julga qualquer conta.",
+          "Tomada de contas pela Câmara confundida com julgamento pelo Congresso."
+        ],
+        "tips": [
+          "**Contas anuais do Presidente: Câmara toma se houver a omissão constitucional; TCU aprecia por parecer; Congresso julga. Fiscalização também alcança a Administração indireta.**"
+        ],
+        "sources": [
+          "op02_cf",
+          "op02_camara"
+        ],
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 49, V e VII a XI",
+            "text": "V - sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa;\nVII - fixar idêntico subsídio para os Deputados Federais e os Senadores, observado o que dispõem os arts. 37, XI, 39, § 4º, 150, II, 153, III, e 153, § 2º, I;\nVIII - fixar os subsídios do Presidente e do Vice-Presidente da República e dos Ministros de Estado, observado o que dispõem os arts. 37, XI, 39, § 4º, 150, II, 153, III, e 153, § 2º, I;\nIX - julgar anualmente as contas prestadas pelo Presidente da República e apreciar os relatórios sobre a execução dos planos de governo;\nX - fiscalizar e controlar, diretamente, ou por qualquer de suas Casas, os atos do Poder Executivo, incluídos os da administração indireta;\nXI - zelar pela preservação de sua competência legislativa em face da atribuição normativa dos outros Poderes;"
+          }
+        ],
+        "quiz": [
+          "OP02-A04"
+        ]
+      },
+      {
+        "key": "OP02-U5",
+        "title": "Art. 49: concessões, TCU, atividades nucleares, consultas e terras",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**XII — rádio e televisão:** o Congresso **aprecia os atos de concessão e renovação de concessão** de emissoras. Compare com a disciplina legislativa geral de telecomunicações e radiodifusão do art. 48, XII. Apreciar um ato de outorga não é a mesma atividade que aprovar uma lei geral sobre o setor.",
+          "**XIII — TCU:** o Congresso escolhe **dois terços dos membros** do Tribunal de Contas da União. Não são todos os membros nem um terço; tampouco a atribuição é exclusivamente do Senado. As demais etapas e a composição completa do TCU serão aprofundadas em fiscalização contábil.",
+          "**XIV — nuclear:** aprovar iniciativas do Executivo referentes a **atividades nucleares**. Não transforme a atribuição em executar pessoalmente qualquer projeto ou em dispensar as demais condições constitucionais. Aprovação congressual não equivale a autorização genérica para ignorar a finalidade pacífica e outras exigências.",
+          "**XV — consultas populares:** **autorizar referendo e convocar plebiscito**. Guarde os verbos constitucionais. Como apoio já estudado em Direitos Políticos, o **art. 2º da Lei 9.709/1998** distingue o momento: plebiscito é anterior ao ato legislativo ou administrativo; referendo é posterior, para ratificação ou rejeição.",
+          "**XVI — terras indígenas:** autorizar **exploração e aproveitamento de recursos hídricos** e **pesquisa e lavra de riquezas minerais** nessas terras. A competência não é uma autorização automática de qualquer empreendimento. As demais garantias constitucionais e legais aplicáveis continuam exigidas.",
+          "**XVII — terras públicas:** aprovar **previamente** alienação ou concessão de área **superior a 2.500 hectares**. Superior é maior: exatamente 2.500 não preenche esse critério quantitativo do inciso. Isso não equivale a liberar qualquer alienação menor de todas as outras condições legais.",
+          "**Conexão com art. 188:** o § 1º detalha a aprovação prévia e o § 2º **excetua alienações ou concessões para fins de reforma agrária**. Portanto, não diga que toda operação acima do limite, sem qualquer ressalva, depende dessa aprovação. Nos exercícios quantitativos, identificaremos expressamente a ausência de hipótese excepcional.",
+          "Observe o verbo e o objeto em cada inciso: **apreciar concessões**, **escolher membros**, **aprovar iniciativas**, **autorizar/convocar consultas**, **autorizar exploração** e **aprovar previamente alienação/concessão**. Memorizar apenas o tema pode esconder uma troca do titular ou da etapa."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Uma alternativa troca os verbos do inciso XV e afirma que o Congresso escolhe todos os membros do TCU. Outra diz que área exatamente igual a 2.500 hectares já é superior a 2.500.",
+            "answer": "O texto manda autorizar referendo e convocar plebiscito. O Congresso escolhe dois terços do TCU. Igual ao limite não é superior; as demais exigências e ressalvas constitucionais continuam relevantes."
+          }
+        ],
+        "traps": [
+          "Apreciar concessão como legislar genericamente sobre radiodifusão.",
+          "Dois terços do TCU trocados por totalidade ou um terço.",
+          "Autorizar plebiscito e convocar referendo como literalidade do art. 49, XV.",
+          "Exatamente 2.500 hectares como área superior.",
+          "Ignorar a exceção da reforma agrária no art. 188, § 2º."
+        ],
+        "tips": [
+          "**Autoriza referendo; convoca plebiscito. TCU: escolhe 2/3. Terras públicas: aprovação prévia acima de 2.500 ha, observadas as ressalvas constitucionais.**"
+        ],
+        "sources": [
+          "op02_cf",
+          "op02_camara",
+          "op02_l9709"
+        ],
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 49, XII a XVII",
+            "text": "XII - apreciar os atos de concessão e renovação de concessão de emissoras de rádio e televisão;\nXIII - escolher dois terços dos membros do Tribunal de Contas da União;\nXIV - aprovar iniciativas do Poder Executivo referentes a atividades nucleares;\nXV - autorizar referendo e convocar plebiscito;\nXVI - autorizar, em terras indígenas, a exploração e o aproveitamento de recursos hídricos e a pesquisa e lavra de riquezas minerais;\nXVII - aprovar, previamente, a alienação ou concessão de terras públicas com área superior a dois mil e quinhentos hectares;"
+          }
+        ],
+        "quiz": [
+          "OP02-A05"
+        ]
+      },
+      {
+        "key": "OP02-U6",
+        "title": "Comparação final: competência, instrumento, iniciativa e controle",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**Primeiro identifique o sujeito:** União, Congresso, Câmara, Senado e Presidente não são palavras intercambiáveis. O art. 48 trata da atuação do Congresso sobre matérias legislativas da União; o art. 49 reúne competências exclusivas do Congresso. Os arts. 51 e 52 distribuem competências privativas das Casas e serão estudados em aulas próprias.",
+          "**Depois identifique a fase presidencial:** para o art. 48, há a fase de sanção ou veto no processo legislativo cabível. Para o art. 49, não há sanção ou veto presidencial. Isso não exclui participação do Executivo em outro momento: por exemplo, o Presidente **propõe** a calamidade nacional indicada, e o Congresso **decreta**.",
+          "**Não confunda competência e iniciativa:** a possibilidade de o Congresso deliberar sobre orçamento, órgãos públicos ou subsídio do STF não permite a qualquer parlamentar iniciar todos esses projetos. Regras de iniciativa, quórum e procedimentos especiais continuam valendo. Ausência de sanção também não transforma toda decisão em reunião conjunta das Casas com simples soma de votos.",
+          "**Compare os pares:** sede do **Governo Federal** no art. 48, VII, e sede do **Congresso** no art. 49, VI; subsídio do **STF** no art. 48, XV, e dos **Ministros de Estado** no art. 49, VIII; disciplina de **radiodifusão** no art. 48, XII, e apreciação de **concessões** no art. 49, XII.",
+          "**Compare os controles:** aprovar defesa e intervenção; autorizar sítio; sustar excesso normativo do Executivo; fiscalizar atos inclusive da Administração indireta; julgar as contas presidenciais, com parecer prévio do TCU. Cada verbo revela uma atribuição determinada, sem abolir a separação entre os Poderes.",
+          "**Números com objeto:** ausência que **excede quinze dias**; **dois terços** do TCU escolhidos pelo Congresso; área **superior a 2.500 hectares**, com as ressalvas indicadas. Não guarde o número sem dizer a que ele se refere.",
+          "**Treino e revisão:** resolva seis questões ao longo da aula e seis novas no treino final; depois explique o erro de cada alternativa e responda aos oito cartões antes de revelar. Todos os itens desta aula são **autorais**, sem atribuição à AOCP nem estimativa inventada de frequência de cobrança.",
+          "**Próxima aula:** **art. 50 — convocações e pedidos de informações**, com a fiscalização política e seus destinatários e consequências. Em seguida continuaremos nas competências privativas da Câmara e do Senado e nos demais temas de Organização dos Poderes. Esta aula não encerra o tópico 4."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Um esquema afirma: sem sanção significa ausência de qualquer participação presidencial; aprovar uma lei significa poder iniciá-la livremente; e apreciar contas significa sempre julgá-las.",
+            "answer": "As três generalizações são incorretas. Pode existir proposta presidencial sem sanção; a iniciativa possui regras próprias; e o TCU aprecia as contas anuais do Presidente por parecer, enquanto o Congresso as julga."
+          }
+        ],
+        "traps": [
+          "Sem sanção como ausência de qualquer participação do Executivo.",
+          "Competência para deliberar como iniciativa irrestrita.",
+          "Apreciar, tomar e julgar contas como sinônimos.",
+          "Temas parecidos como procedimentos necessariamente iguais."
+        ],
+        "tips": [
+          "**Para cada item, responda: quem atua, sobre o quê, com qual verbo e em qual etapa?**"
+        ],
+        "sources": [
+          "op02_cf",
+          "op02_camara",
+          "op02_pdl"
+        ],
+        "supportLaw": [],
+        "quiz": [
+          "OP02-A06"
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "id": "OP02-F1",
+        "q": "Qual é a diferença central entre os arts. 48 e 49?",
+        "a": "Art. 48: Congresso delibera sobre matérias legislativas da União, com fase de sanção/veto e demais exigências. Art. 49: competências exclusivas do Congresso, sem sanção ou veto presidencial. A iniciativa e os procedimentos próprios continuam relevantes.",
+        "lesson": "OP02"
+      },
+      {
+        "id": "OP02-F2",
+        "q": "Como distinguir as duas sedes, os subsídios e a radiodifusão?",
+        "a": "Art. 48: sede do Governo Federal, subsídio de Ministros do STF e disciplina de telecomunicações/radiodifusão. Art. 49: sede do Congresso, subsídios dos parlamentares e de Presidente/Vice/Ministros de Estado, e apreciação de concessões de rádio/TV.",
+        "lesson": "OP02"
+      },
+      {
+        "id": "OP02-F3",
+        "q": "O art. 84, VI, permite criar qualquer cargo ou extinguir órgão por decreto?",
+        "a": "Não. Alínea b: extinção de funções ou cargos públicos quando vagos. Alínea a: organização e funcionamento da Administração federal sem aumento de despesa nem criação ou extinção de órgãos. A ressalva do art. 48, X, não elimina esses limites.",
+        "lesson": "OP02"
+      },
+      {
+        "id": "OP02-F4",
+        "q": "O que o Congresso faz em ausências, defesa, sítio e calamidade nacional?",
+        "a": "Autoriza ausência do Presidente e Vice que exceda 15 dias; aprova defesa e intervenção federal; autoriza sítio ou suspende as medidas. Decreta a calamidade nacional prevista nos arts. 167-B a 167-G, mediante proposta presidencial do art. 84, XXVIII.",
+        "lesson": "OP02"
+      },
+      {
+        "id": "OP02-F5",
+        "q": "O que pode ser sustado e até onde vai a fiscalização?",
+        "a": "Art. 49, V: atos normativos do Executivo que excedam o poder regulamentar ou os limites da delegação legislativa. Inciso X: fiscalizar/controlar atos do Executivo, inclusive Administração indireta, diretamente ou por qualquer Casa. Não é sustação genérica de toda lei ou decisão judicial.",
+        "lesson": "OP02"
+      },
+      {
+        "id": "OP02-F6",
+        "q": "Quem toma, aprecia e julga as contas anuais do Presidente?",
+        "a": "Congresso julga: art. 49, IX. TCU aprecia por parecer prévio: art. 71, I, sem negar seus julgamentos de outras contas do inciso II. Câmara procede à tomada se não apresentadas em 60 dias após abertura da sessão legislativa: art. 51, II.",
+        "lesson": "OP02"
+      },
+      {
+        "id": "OP02-F7",
+        "q": "Quais decisões envolvem TCU, atividades nucleares, consultas e terras indígenas?",
+        "a": "Congresso escolhe 2/3 do TCU, aprova iniciativas nucleares do Executivo, autoriza referendo e convoca plebiscito, e autoriza os aproveitamentos hídricos e a pesquisa/lavra mineral do inciso XVI nas terras indígenas. Demais exigências constitucionais e legais continuam valendo.",
+        "lesson": "OP02"
+      },
+      {
+        "id": "OP02-F8",
+        "q": "Qual é o limite das terras públicas e qual será a próxima aula?",
+        "a": "Art. 49, XVII: aprovação prévia para alienar ou conceder terras públicas com área superior a 2.500 ha. Exatamente 2.500 não supera o limite; art. 188, § 2º, ressalva a reforma agrária. Próxima aula: art. 50, convocações e pedidos de informações.",
+        "lesson": "OP02"
+      }
+    ],
+    "sessions": [
+      {
+        "title": "Sessão 1 · art. 48 e competências externas e excepcionais",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "title": "Sessão 2 · controle, autorizações e comparação integrada",
+        "start": 3,
+        "end": 5
+      }
+    ],
+    "practiceMeta": {
+      "questions": 12,
+      "inline": 6,
+      "final": 6,
+      "authoral": 12,
+      "adapted": 0,
+      "cards": 8
+    },
+    "reviewRows": [
+      [
+        "Qual é a diferença central entre os arts. 48 e 49?",
+        "Art. 48: Congresso delibera sobre matérias legislativas da União, com fase de sanção/veto e demais exigências. Art. 49: competências exclusivas do Congresso, sem sanção ou veto presidencial. A iniciativa e os procedimentos próprios continuam relevantes."
+      ],
+      [
+        "Como distinguir as duas sedes, os subsídios e a radiodifusão?",
+        "Art. 48: sede do Governo Federal, subsídio de Ministros do STF e disciplina de telecomunicações/radiodifusão. Art. 49: sede do Congresso, subsídios dos parlamentares e de Presidente/Vice/Ministros de Estado, e apreciação de concessões de rádio/TV."
+      ],
+      [
+        "O art. 84, VI, permite criar qualquer cargo ou extinguir órgão por decreto?",
+        "Não. Alínea b: extinção de funções ou cargos públicos quando vagos. Alínea a: organização e funcionamento da Administração federal sem aumento de despesa nem criação ou extinção de órgãos. A ressalva do art. 48, X, não elimina esses limites."
+      ],
+      [
+        "O que o Congresso faz em ausências, defesa, sítio e calamidade nacional?",
+        "Autoriza ausência do Presidente e Vice que exceda 15 dias; aprova defesa e intervenção federal; autoriza sítio ou suspende as medidas. Decreta a calamidade nacional prevista nos arts. 167-B a 167-G, mediante proposta presidencial do art. 84, XXVIII."
+      ],
+      [
+        "O que pode ser sustado e até onde vai a fiscalização?",
+        "Art. 49, V: atos normativos do Executivo que excedam o poder regulamentar ou os limites da delegação legislativa. Inciso X: fiscalizar/controlar atos do Executivo, inclusive Administração indireta, diretamente ou por qualquer Casa. Não é sustação genérica de toda lei ou decisão judicial."
+      ],
+      [
+        "Quem toma, aprecia e julga as contas anuais do Presidente?",
+        "Congresso julga: art. 49, IX. TCU aprecia por parecer prévio: art. 71, I, sem negar seus julgamentos de outras contas do inciso II. Câmara procede à tomada se não apresentadas em 60 dias após abertura da sessão legislativa: art. 51, II."
+      ],
+      [
+        "Quais decisões envolvem TCU, atividades nucleares, consultas e terras indígenas?",
+        "Congresso escolhe 2/3 do TCU, aprova iniciativas nucleares do Executivo, autoriza referendo e convoca plebiscito, e autoriza os aproveitamentos hídricos e a pesquisa/lavra mineral do inciso XVI nas terras indígenas. Demais exigências constitucionais e legais continuam valendo."
+      ],
+      [
+        "Qual é o limite das terras públicas e qual será a próxima aula?",
+        "Art. 49, XVII: aprovação prévia para alienar ou conceder terras públicas com área superior a 2.500 ha. Exatamente 2.500 não supera o limite; art. 188, § 2º, ressalva a reforma agrária. Próxima aula: art. 50, convocações e pedidos de informações."
+      ]
+    ]
+  },
+  "questions": [
+    {
+      "id": "OP02-A01",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP02",
+      "unit": 0,
+      "q": "A distinção entre os arts. 48 e 49 está corretamente descrita em:",
+      "o": [
+        "O art. 49 exige sanção presidencial para todas as competências exclusivas.",
+        "O art. 48 prevê atuação legislativa com a fase presidencial cabível; as matérias do art. 49 são exclusivas do Congresso e não se submetem a sanção ou veto presidencial.",
+        "O art. 48 dispensa toda regra de iniciativa, porque o Congresso delibera sobre matérias da União.",
+        "Sem sanção significa que nenhum ato do Executivo pode participar de qualquer etapa relacionada ao art. 49."
+      ],
+      "a": 1,
+      "w": [
+        "O caput do art. 48 dispensa sanção para o art. 49.",
+        "Correta. A alternativa preserva a distinção sem eliminar iniciativa e procedimentos próprios.",
+        "Competência para deliberar não elimina iniciativa reservada.",
+        "Pode haver proposta ou atuação presidencial em outra etapa, como na calamidade nacional."
+      ],
+      "e": "Sanção e veto não integram a decisão exclusiva do art. 49; isso não dispensa as demais exigências constitucionais.",
+      "i": "Sanção e veto não integram a decisão exclusiva do art. 49; isso não dispensa as demais exigências constitucionais.",
+      "p": "Separe fase presidencial, iniciativa e competência de decisão.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 2 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP02-A02",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP02",
+      "unit": 1,
+      "q": "A ressalva do art. 48, X, ao art. 84, VI, b, permite ao Presidente, por decreto:",
+      "o": [
+        "criar quaisquer cargos públicos federais.",
+        "extinguir qualquer Ministério, mesmo sem lei.",
+        "extinguir funções ou cargos públicos quando vagos, no recorte constitucional.",
+        "extinguir indistintamente cargos ocupados, pois a vacância é irrelevante."
+      ],
+      "a": 2,
+      "w": [
+        "A alínea b trata de extinção, não de criação.",
+        "A regra não autoriza a criação ou extinção de órgãos por esse decreto.",
+        "Correta. A alternativa mantém objeto e condição expressos na alínea b.",
+        "O texto exige que as funções ou cargos estejam vagos."
+      ],
+      "e": "Extinção de funções ou cargos vagos é exceção delimitada; não é autorização genérica para criar cargos ou extinguir órgãos.",
+      "i": "Extinção de funções ou cargos vagos é exceção delimitada; não é autorização genérica para criar cargos ou extinguir órgãos.",
+      "p": "Leia o objeto e a condição da exceção.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 2 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP02-A03",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP02",
+      "unit": 2,
+      "q": "Sobre o art. 49, assinale a alternativa correta:",
+      "o": [
+        "exatamente quinze dias de ausência já excedem o limite constitucional do inciso III.",
+        "somente o Senado pode autorizar Presidente e Vice a se ausentarem por dezesseis dias.",
+        "o Congresso autoriza estado de defesa e apenas aprova previamente estado de sítio, pois os verbos são equivalentes.",
+        "o Congresso autoriza a ausência que exceda quinze dias, aprova defesa e intervenção federal e autoriza o estado de sítio, conforme o texto."
+      ],
+      "a": 3,
+      "w": [
+        "Quinze não é superior a quinze.",
+        "A atribuição é do Congresso, não do Senado isoladamente.",
+        "O inciso IV distingue aprovar defesa/intervenção e autorizar sítio.",
+        "Correta. A alternativa conserva o sujeito, o limite e os verbos dos incisos III e IV."
+      ],
+      "e": "Ausência: superior a quinze dias. Defesa e intervenção: aprovar. Sítio: autorizar.",
+      "i": "Ausência: superior a quinze dias. Defesa e intervenção: aprovar. Sítio: autorizar.",
+      "p": "Um verbo ou um dia trocado pode alterar o enquadramento.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 2 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP02-A04",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP02",
+      "unit": 3,
+      "q": "Quanto às contas anuais prestadas pelo Presidente da República, a relação correta é:",
+      "o": [
+        "TCU aprecia mediante parecer prévio; Congresso Nacional julga, nos termos dos arts. 71, I, e 49, IX.",
+        "TCU julga definitivamente essas contas e Congresso apenas recebe comunicação sem poder decisório.",
+        "Senado sozinho julga essas contas porque toda fiscalização é privativa dessa Casa.",
+        "a Câmara sempre substitui o Congresso no julgamento, porque pode proceder à tomada de contas na hipótese de omissão."
+      ],
+      "a": 0,
+      "w": [
+        "Correta. A alternativa distingue a apreciação técnica do julgamento congressual no recorte indicado.",
+        "Para essas contas, o TCU emite parecer e o Congresso julga.",
+        "A competência do art. 49, IX, é do Congresso.",
+        "Tomada de contas e julgamento são atribuições distintas."
+      ],
+      "e": "Contas anuais do Presidente: TCU aprecia por parecer prévio; Congresso julga. A tomada de contas por omissão tem hipótese própria na Câmara.",
+      "i": "Contas anuais do Presidente: TCU aprecia por parecer prévio; Congresso julga. A tomada de contas por omissão tem hipótese própria na Câmara.",
+      "p": "Identifique de quem são as contas e qual ato cada órgão pratica.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 2 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP02-A05",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP02",
+      "unit": 4,
+      "q": "Conforme o art. 49, XV e XIII, compete ao Congresso:",
+      "o": [
+        "convocar referendo, autorizar plebiscito e escolher todos os membros do TCU.",
+        "autorizar plebiscito, convocar referendo e escolher um terço do TCU.",
+        "autorizar referendo, convocar plebiscito e escolher dois terços dos membros do TCU.",
+        "dispensar toda consulta popular e transferir a escolha dos dois terços ao Presidente isoladamente."
+      ],
+      "a": 2,
+      "w": [
+        "Os verbos foram invertidos e a fração foi ampliada.",
+        "Os verbos e a fração não correspondem aos incisos.",
+        "Correta. A alternativa mantém os dois verbos constitucionais e a fração de escolha.",
+        "Não existe a substituição genérica afirmada."
+      ],
+      "e": "Referendo: autorizar. Plebiscito: convocar. TCU: Congresso escolhe dois terços.",
+      "i": "Referendo: autorizar. Plebiscito: convocar. TCU: Congresso escolhe dois terços.",
+      "p": "Não memorize o tema sem o verbo e a fração.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 2 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP02-A06",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP02",
+      "unit": 5,
+      "q": "A comparação entre sede do Governo Federal e sede do Congresso está correta em:",
+      "o": [
+        "ambas são matérias do art. 49, porque temporariamente elimina a fase presidencial.",
+        "a transferência temporária da sede do Governo Federal está no art. 48, VII; a mudança temporária da própria sede do Congresso está no art. 49, VI.",
+        "a sede do Congresso está no art. 48, enquanto a do Governo está no art. 49.",
+        "a escolha de qualquer sede é competência exclusiva do Presidente do Senado."
+      ],
+      "a": 1,
+      "w": [
+        "O objeto de cada inciso é diferente, apesar do caráter temporário.",
+        "Correta. A alternativa identifica corretamente o titular da sede e o artigo.",
+        "Os enquadramentos foram invertidos.",
+        "Não há essa atribuição geral ao Presidente do Senado."
+      ],
+      "e": "Governo Federal: art. 48. Congresso: art. 49. O titular da sede muda o enquadramento.",
+      "i": "Governo Federal: art. 48. Congresso: art. 49. O titular da sede muda o enquadramento.",
+      "p": "Não pare na palavra temporária; leia de quem é a sede.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 2 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP02-A07",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP02",
+      "unit": 3,
+      "q": "Um ato normativo do Executivo ultrapassou os limites da delegação legislativa. Pelo art. 49, V, o Congresso pode:",
+      "o": [
+        "sustar qualquer decisão judicial, ainda que não tenha relação com o ato.",
+        "dispensar a identificação do excesso e revogar toda lei federal por simples discordância.",
+        "delegar definitivamente toda a própria competência legislativa ao Executivo.",
+        "sustar o ato normativo na hipótese constitucional de excesso, sem sanção presidencial."
+      ],
+      "a": 3,
+      "w": [
+        "O inciso tem por objeto atos normativos do Executivo no recorte indicado.",
+        "O fundamento do inciso é o excesso previsto, não discordância genérica.",
+        "A norma não autoriza abdicação integral da competência legislativa.",
+        "Correta. A alternativa conserva sujeito, objeto e hipótese de sustação."
+      ],
+      "e": "A sustação do inciso V controla os excessos normativos do Executivo ali previstos e integra a competência exclusiva do Congresso.",
+      "i": "A sustação do inciso V controla os excessos normativos do Executivo ali previstos e integra a competência exclusiva do Congresso.",
+      "p": "Não transforme uma hipótese delimitada em controle genérico de qualquer ato.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 2 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP02-A08",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP02",
+      "unit": 1,
+      "q": "A fixação do subsídio dos Ministros do STF e a dos Ministros de Estado:",
+      "o": [
+        "situam-se, respectivamente, no art. 48, XV, e no art. 49, VIII, com diferença quanto à fase de sanção presidencial e respeito às demais exigências.",
+        "são ambas competências do art. 49, sem qualquer regra de iniciativa ou limite.",
+        "são ambas de livre decisão presidencial por decreto.",
+        "situam-se, respectivamente, no art. 49 e no art. 48, porque Ministro é categoria única."
+      ],
+      "a": 0,
+      "w": [
+        "Correta. A alternativa distingue os cargos e suas vias constitucionais.",
+        "O STF está no art. 48, e as exigências constitucionais permanecem.",
+        "Não são valores livremente fixados por decreto presidencial.",
+        "Os enquadramentos foram invertidos; a palavra Ministro não uniformiza os regimes."
+      ],
+      "e": "STF: art. 48, XV. Ministros de Estado: art. 49, VIII. Competência, fase presidencial e iniciativa devem ser separadas.",
+      "i": "STF: art. 48, XV. Ministros de Estado: art. 49, VIII. Competência, fase presidencial e iniciativa devem ser separadas.",
+      "p": "Leia a instituição à qual pertence o Ministro.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 2 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP02-A09",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP02",
+      "unit": 3,
+      "q": "Uma autarquia federal pratica ato do Poder Executivo sujeito a fiscalização parlamentar. Pelo art. 49, X:",
+      "o": [
+        "o ato está fora do controle do Congresso, porque pertence à Administração indireta.",
+        "o Congresso pode fiscalizar e controlar diretamente ou por qualquer de suas Casas, incluídos atos da Administração indireta.",
+        "somente o Senado fiscaliza qualquer entidade indireta, sem atuação da Câmara.",
+        "a existência da autarquia elimina toda prestação de contas e controle externo."
+      ],
+      "a": 1,
+      "w": [
+        "O inciso expressamente inclui a Administração indireta.",
+        "Correta. A alternativa conserva o alcance e as vias de fiscalização previstas.",
+        "O texto permite diretamente ou por qualquer das Casas.",
+        "A personalidade da entidade não produz a dispensa genérica afirmada."
+      ],
+      "e": "A Administração indireta integra o alcance da fiscalização do art. 49, X; qualquer das Casas pode atuar no recorte constitucional.",
+      "i": "A Administração indireta integra o alcance da fiscalização do art. 49, X; qualquer das Casas pode atuar no recorte constitucional.",
+      "p": "Não restrinja o controle à Administração direta.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 2 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP02-A10",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP02",
+      "unit": 2,
+      "q": "No estado de calamidade pública de âmbito nacional previsto no art. 49, XVIII, combinado com o art. 84, XXVIII:",
+      "o": [
+        "o Presidente decreta sozinho e o Congresso não participa.",
+        "o Senado apenas comunica a decisão de qualquer governo municipal.",
+        "o Congresso decreta e o Presidente propõe ao Congresso a decretação, nos termos constitucionais.",
+        "o regime é necessariamente idêntico ao estado de sítio, sem qualquer distinção."
+      ],
+      "a": 2,
+      "w": [
+        "Há competências constitucionais de proposta presidencial e decretação congressual.",
+        "O inciso trata do âmbito nacional e do regime constitucional indicado.",
+        "Correta. A alternativa separa os sujeitos e verbos dos dois dispositivos.",
+        "Calamidade nacional nesse regime e estado de sítio não são sinônimos."
+      ],
+      "e": "Art. 49, XVIII: Congresso decreta. Art. 84, XXVIII: Presidente propõe. EC 109/2021 já integra o corte da aula.",
+      "i": "Art. 49, XVIII: Congresso decreta. Art. 84, XXVIII: Presidente propõe. EC 109/2021 já integra o corte da aula.",
+      "p": "Compare âmbito, regime e etapa, em vez de igualar todas as medidas excepcionais.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 2 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP02-A11",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP02",
+      "unit": 4,
+      "q": "Entre as competências exclusivas do Congresso no art. 49 estão:",
+      "o": [
+        "apreciar concessões e renovações de rádio/TV, aprovar iniciativas nucleares do Executivo e autorizar os aproveitamentos hídricos e minerais indicados em terras indígenas, preservadas as demais exigências.",
+        "executar pessoalmente todas as atividades nucleares e dispensar qualquer condição ambiental.",
+        "criar qualquer emissora privada sem apreciar a disciplina constitucional e transferir terras indígenas automaticamente ao interessado.",
+        "fixar por decreto legislativo toda lei geral de telecomunicações do art. 48, dispensando a fase presidencial dessa disciplina."
+      ],
+      "a": 0,
+      "w": [
+        "Correta. A alternativa reúne XII, XIV e XVI sem eliminar as demais garantias.",
+        "Aprovar iniciativas não equivale a executar tudo nem dispensa outras condições.",
+        "Não há transferência automática de terras nem dispensa de exigências.",
+        "Disciplina legislativa geral e apreciação de concessões pertencem a enquadramentos diferentes."
+      ],
+      "e": "Art. 49: atos de concessão, iniciativas nucleares e autorizações específicas. O art. 48 cuida da disciplina legislativa geral do setor.",
+      "i": "Art. 49: atos de concessão, iniciativas nucleares e autorizações específicas. O art. 48 cuida da disciplina legislativa geral do setor.",
+      "p": "O mesmo tema pode aparecer com objetos e vias diferentes.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 2 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP02-A12",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP02",
+      "unit": 4,
+      "q": "Uma concessão de terra pública, fora das exceções constitucionais, envolve 2.501 hectares. Outra envolve exatamente 2.500. Quanto ao requisito quantitativo do art. 49, XVII:",
+      "o": [
+        "ambas são áreas superiores a 2.500, pois o limite inclui a igualdade.",
+        "nenhuma exige aprovação prévia, porque o Congresso somente controla terras privadas.",
+        "a aprovação congressual é sempre posterior e dispensa qualquer outra condição.",
+        "a primeira supera o limite e exige aprovação prévia; a segunda não supera esse limite, sem que isso dispense as demais exigências aplicáveis."
+      ],
+      "a": 3,
+      "w": [
+        "Igualdade não é superioridade.",
+        "O inciso trata de terras públicas e da aprovação prévia na hipótese.",
+        "A aprovação é prévia e não elimina outros requisitos.",
+        "Correta. A alternativa aplica corretamente o limite sem criar uma liberação geral para áreas menores."
+      ],
+      "e": "Superior a 2.500: maior que 2.500, com aprovação prévia e respeito às ressalvas, como a reforma agrária do art. 188, § 2º.",
+      "i": "Superior a 2.500: maior que 2.500, com aprovação prévia e respeito às ressalvas, como a reforma agrária do art. 188, § 2º.",
+      "p": "Número, momento da aprovação e exceções precisam ser lidos em conjunto.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 2 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    }
+  ],
+  "sources": [
+    {
+      "id": "op02_cf",
+      "title": "Constituição Federal — arts. 48 e 49 integrais; conexões com arts. 18, 51, 71, 84, 96 e 188",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "note": "Corte legislativo de 29/09/2026; conferência em 21/11/2026. Inclui art. 49, XVIII, da EC 109/2021. As conexões não substituem as aulas próprias de processo legislativo, fiscalização e Defesa do Estado."
+    },
+    {
+      "id": "op02_camara",
+      "title": "Câmara dos Deputados — Constituição atualizada, conferência dos incisos e remissões",
+      "url": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "note": "Fonte oficial de cotejo da lei seca. Redações históricas não são apresentadas como texto vigente no corte adotado."
+    },
+    {
+      "id": "op02_pdl",
+      "title": "Agência Câmara — Projeto de Decreto Legislativo: competência exclusiva e ausência de sanção/veto",
+      "url": "https://www.camara.leg.br/noticias/68180-projeto-de-decreto-legislativo-pdc/",
+      "note": "Apoio institucional para distinguir decreto legislativo e decreto do Executivo; descrição conceitual, sem transcrição extensa."
+    },
+    {
+      "id": "op02_l9709",
+      "title": "Lei 9.709/1998, art. 2º — momento do plebiscito e do referendo",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9709.htm",
+      "note": "Conexão identificada com Direitos Políticos. No art. 49, XV, os verbos são autorizar referendo e convocar plebiscito."
+    }
+  ]
+}

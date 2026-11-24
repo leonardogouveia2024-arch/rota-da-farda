@@ -1,0 +1,808 @@
+{
+  "lesson": {
+    "id": "OP10",
+    "topic": "DC4",
+    "number": 10,
+    "title": "Perda e preservação do mandato, licenças e suplência — arts. 55 e 56",
+    "goal": "Distinguir hipóteses e procedimentos de perda, situações de preservação, limites das licenças, convocação de suplente e eleição para vaga, separando literalidade e jurisprudência identificada.",
+    "minutes": 110,
+    "units": [
+      {
+        "key": "OP10-U1",
+        "title": "Art. 55: as seis hipóteses de perda do mandato e o decoro",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "Esta é a **Aula 10 de Organização dos Poderes**, dedicada aos **arts. 55 e 56**: perda e preservação do mandato, licenças e suplência. Corte legislativo e jurisprudencial adotado: **29/09/2026**; fontes conferidas em **24/11/2026**. A redação constitucional será separada das observações jurisprudenciais.",
+          "**Art. 55, I:** infração a qualquer proibição do **art. 54**, estudado na Aula 9. **Inciso II:** procedimento declarado incompatível com o **decoro parlamentar**. Decoro envolve deveres éticos e institucionais do mandato; não é simples discordância política ou falta de popularidade.",
+          "**§ 1º:** além das situações regimentais, são incompatíveis com o decoro o **abuso das prerrogativas** asseguradas a membro do Congresso ou a **percepção de vantagens indevidas**. Prerrogativa existe para proteger a função; seu abuso não se torna legítimo pelo nome imunidade.",
+          "**Inciso III:** deixar de comparecer, **em cada sessão legislativa**, à **terça parte das sessões ordinárias** da Casa, salvo licença ou missão por ela autorizada. A fração não é um terço dos quatro anos da legislatura, nem dos dias corridos do ano. Também não elimine a ressalva de licença ou missão autorizada.",
+          "**Incisos IV e V:** perda ou suspensão dos **direitos políticos**; e decretação pela **Justiça Eleitoral**, nos casos constitucionais. Não substitua Justiça Eleitoral por qualquer decisão informal de partido ou por uma pesquisa de opinião.",
+          "**Inciso VI:** condenação criminal em **sentença transitada em julgado**. Na literalidade, não basta investigação, denúncia recebida ou decisão ainda sujeita a recurso para preencher esse inciso. A aplicação da perda em condenações criminais possui particularidades jurisprudenciais, examinadas no bloco 3.",
+          "**Método:** identifique a hipótese antes de escolher o procedimento. A Constituição não entrega todas as situações ao mesmo órgão pelo mesmo rito. Ampla defesa é expressamente assegurada nos dois grupos procedimentais dos §§ 2º e 3º."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Um resumo calcula as faltas por dias corridos da legislatura e dispensa considerar licença autorizada. Também troca condenação transitada em julgado por mera denúncia.",
+            "answer": "O inciso III considera a terça parte das sessões ordinárias em cada sessão legislativa e preserva sua ressalva. O VI exige trânsito em julgado na redação constitucional. A hipótese deve ser identificada com seus elementos."
+          }
+        ],
+        "traps": [
+          "Sessão legislativa confundida com legislatura.",
+          "Sessões ordinárias substituídas por dias corridos.",
+          "Ressalva de licença ou missão apagada.",
+          "Mera denúncia tratada como trânsito em julgado."
+        ],
+        "tips": [
+          "**Art. 55: incompatibilidades; decoro; faltas; direitos políticos; Justiça Eleitoral; condenação definitiva. Cada hipótese tem requisitos.**"
+        ],
+        "sources": [
+          "op10_cf",
+          "op10_camara"
+        ],
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 55, caput e incisos",
+            "text": "Perderá o mandato o Deputado ou Senador:\nI - que infringir qualquer das proibições estabelecidas no artigo anterior;\nII - cujo procedimento for declarado incompatível com o decoro parlamentar;\nIII - que deixar de comparecer, em cada sessão legislativa, à terça parte das sessões ordinárias da Casa a que pertencer, salvo licença ou missão por esta autorizada;\nIV - que perder ou tiver suspensos os direitos políticos;\nV - quando o decretar a Justiça Eleitoral, nos casos previstos nesta Constituição;\nVI - que sofrer condenação criminal em sentença transitada em julgado."
+          },
+          {
+            "title": "Lei seca | art. 55, § 1º",
+            "text": "É incompatível com o decoro parlamentar, além dos casos definidos no regimento interno, o abuso das prerrogativas asseguradas a membro do Congresso Nacional ou a percepção de vantagens indevidas."
+          }
+        ],
+        "quiz": [
+          "OP10-A01"
+        ]
+      },
+      {
+        "key": "OP10-U2",
+        "title": "Decidir ou declarar: órgãos, iniciativas, ampla defesa e renúncia",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**§ 2º — I, II e VI:** na distribuição expressa do texto, a perda é **decidida pela Câmara dos Deputados ou pelo Senado Federal**, por **maioria absoluta**, mediante provocação da **respectiva Mesa** ou de **partido político representado no Congresso Nacional**, assegurada ampla defesa.",
+          "**Quem provoca não é quem decide.** A Mesa ou o partido legitimado inicia a atuação no recorte do § 2º; a deliberação é da Casa. Não atribua a decisão exclusivamente ao Presidente nem reduza a maioria absoluta à maioria dos presentes. No Senado de 81 membros, maioria absoluta corresponde a 41 votos.",
+          "**§ 3º — III, IV e V:** a perda é **declarada pela Mesa da Casa respectiva**, de ofício ou por provocação de **qualquer de seus membros** ou de **partido político representado no Congresso Nacional**, com ampla defesa. De ofício significa sem precisar aguardar requerimento de outro legitimado.",
+          "**Compare a iniciativa:** no § 2º, respectiva Mesa ou partido representado no Congresso; no § 3º, a Mesa pode agir de ofício e o texto inclui a provocação por qualquer de seus membros. Não acrescente esse legitimado individual à lista textual do § 2º por simples analogia.",
+          "**Voto secreto?** A redação atual do § 2º não contém a antiga exigência de voto secreto, retirada pela **EC 76/2013**. Não reproduza material antigo que a mantém como texto vigente. O quórum de maioria absoluta foi preservado.",
+          "**§ 4º — renúncia:** se o parlamentar está submetido a processo que vise ou possa levar à perda do mandato nos termos do artigo, os **efeitos da renúncia ficam suspensos** até as deliberações finais dos §§ 2º e 3º. A regra não proíbe para sempre toda renúncia nem permite usá-la para encerrar imediatamente o procedimento descrito.",
+          "**Não confunda declarar com dispensar defesa.** O § 3º também assegura ampla defesa. E o quadro textual dos grupos não elimina a necessidade de observar determinações judiciais e particularidades da condenação criminal, objeto do próximo bloco."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Um parlamentar submetido ao processo indicado no § 4º apresenta renúncia para produzir imediatamente a vacância e impedir a deliberação final. Um resumo afirma que a Casa não pode mais prosseguir.",
+            "answer": "O dispositivo suspende os efeitos da renúncia até as deliberações finais previstas. Apresentar a renúncia não produz, nesse contexto, o encerramento automático pretendido."
+          }
+        ],
+        "traps": [
+          "Decisão da Casa confundida com decisão isolada da Mesa.",
+          "Maioria absoluta trocada por maioria dos presentes.",
+          "Ampla defesa retirada do grupo declaratório.",
+          "Renúncia com efeito imediato em qualquer processo.",
+          "Voto secreto antigo apresentado como redação atual."
+        ],
+        "tips": [
+          "**Texto: I, II, VI → Casa decide, maioria absoluta. III, IV, V → Mesa declara. Ampla defesa nos dois; renúncia pode ter efeitos suspensos.**"
+        ],
+        "sources": [
+          "op10_cf",
+          "op10_camara"
+        ],
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 55, §§ 2º e 3º",
+            "text": "§ 2º Nos casos dos incisos I, II e VI, a perda do mandato será decidida pela Câmara dos Deputados ou pelo Senado Federal, por maioria absoluta, mediante provocação da respectiva Mesa ou de partido político representado no Congresso Nacional, assegurada ampla defesa.\n§ 3º Nos casos previstos nos incisos III a V, a perda será declarada pela Mesa da Casa respectiva, de ofício ou mediante provocação de qualquer de seus membros ou de partido político representado no Congresso Nacional, assegurada ampla defesa."
+          },
+          {
+            "title": "Lei seca | art. 55, § 4º",
+            "text": "A renúncia de parlamentar submetido a processo que vise ou possa levar à perda do mandato, nos termos deste artigo, terá seus efeitos suspensos até as deliberações finais de que tratam os §§ 2º e 3º."
+          }
+        ],
+        "quiz": [
+          "OP10-A02"
+        ]
+      },
+      {
+        "key": "OP10-U3",
+        "title": "Condenação criminal: separar a letra do § 2º das particularidades do STF",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**Ponto de partida:** o inciso VI trata de sentença criminal transitada em julgado e aparece no grupo do § 2º. Uma questão que peça expressamente a **distribuição literal dos incisos** deve ser respondida com essa organização. Isso não autoriza dizer que, em qualquer caso concreto, a decisão judicial depende de escolha política livre da Casa.",
+          "**Jurisprudência identificada — AP 694, 1ª Turma, julgamento em 02/05/2017, Informativo STF 863:** diante de longa pena em regime inicial fechado e impossibilidade de exercício parlamentar no caso, houve determinação de perda com declaração pela Mesa, pela ligação com a hipótese de faltas do art. 55, III e § 3º.",
+          "**Aplicação posterior — AP 2.428, em 2025:** a Primeira Turma também determinou a perda em condenação com pena em regime fechado superior a 120 dias, com declaração pela Câmara. A referência mostra por que o resumo nunca há perda determinada judicialmente por condenação é inadequado.",
+          "**Cuidado com os 120 dias:** na **letra do art. 55, III**, a regra de faltas é a **terça parte das sessões ordinárias, em cada sessão legislativa**. A referência a 120 dias nesse debate criminal pertence à fundamentação e aplicação jurisprudencial citadas; não substitui a redação do inciso por um novo texto.",
+          "**Cuidado oposto:** não transforme o precedente em toda condenação, por qualquer pena e antes do trânsito em julgado, gera automaticamente a mesma consequência. Regime, duração, possibilidade de exercício do mandato, decisão judicial e contexto processual importam. A aula não apresenta a regra de um caso como solução única para todos os outros.",
+          "**Prisão cautelar, condenação e perda não são sinônimos.** A mera prisão não comprova condenação definitiva; a suspensão de direitos políticos e os efeitos de uma sentença têm disciplina própria. Não use uma única palavra para dispensar a identificação da hipótese constitucional e do comando judicial.",
+          "**Nos exercícios:** quando o enunciado disser literalidade, mantenha o mapa dos §§ 2º e 3º. Nos casos jurisprudenciais, considere os fatos e o precedente indicado. Os itens desta aula evitam dar a uma disputa complexa uma resposta absoluta sem delimitar o que está sendo perguntado."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Um aluno diz que o § 2º inclui literalmente o inciso VI. Outro conclui daí que nenhuma decisão do STF jamais poderá determinar perda de mandato ligada a condenação e impossibilidade de comparecimento.",
+            "answer": "A primeira afirmação descreve o texto; a segunda generaliza indevidamente. Os precedentes identificados mostram aplicação ligada ao art. 55, III e § 3º em hipóteses de pena em regime fechado que inviabiliza o exercício, sem alterar a redação literal da regra de faltas."
+          }
+        ],
+        "traps": [
+          "Mapa literal usado para negar toda particularidade judicial.",
+          "Precedente específico transformado em perda automática por qualquer acusação.",
+          "120 dias jurisprudenciais escritos como literalidade do art. 55, III.",
+          "Prisão cautelar confundida com sentença transitada em julgado."
+        ],
+        "tips": [
+          "**Literalidade e jurisprudência são camadas distintas. Faltas no texto: 1/3 das sessões ordinárias. Condenação: examinar também o precedente e a decisão.**"
+        ],
+        "sources": [
+          "op10_cf",
+          "op10_stf863",
+          "op10_ap2428"
+        ],
+        "supportLaw": [],
+        "quiz": [
+          "OP10-A03"
+        ]
+      },
+      {
+        "key": "OP10-U4",
+        "title": "Art. 56, I: investiduras que preservam o mandato e opção de remuneração",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**Não perderá o mandato:** o art. 56 preserva o mandato nas situações expressamente previstas. No inciso I, a investidura nas funções listadas não equivale a continuar exercendo simultaneamente, sem afastamento pertinente, todas as atribuições da cadeira parlamentar.",
+          "**Lista completa do inciso I:** **Ministro de Estado; Governador de Território; Secretário de Estado, do Distrito Federal, de Território ou de Prefeitura de capital; chefe de missão diplomática temporária**. Leia o complemento dos cargos: Prefeitura de capital não é Prefeitura de qualquer Município.",
+          "**Governador de Território não é Governador de Estado.** O dispositivo não abre uma autorização genérica para qualquer cargo do Executivo. Tampouco a menção a Secretário de Prefeitura de capital abrange automaticamente toda função municipal com nome semelhante.",
+          "**Missão diplomática temporária:** preserve o adjetivo. Não substitua por chefe de missão permanente apenas porque a Aula 5 mencionou a aprovação senatorial dos chefes de missão permanente em outro dispositivo. Mesma área de atuação não significa mesma hipótese constitucional.",
+          "**§ 3º — remuneração:** na hipótese do inciso I, o parlamentar **poderá optar pela remuneração do mandato**. Optar é escolher, não receber automaticamente as duas remunerações. O texto não obriga que o parlamentar renuncie à remuneração do mandato em qualquer dessas investiduras.",
+          "**§ 1º — suplente:** a investidura em funções previstas no artigo é uma das hipóteses de convocação do suplente. Não é preciso tratá-la como perda definitiva para que haja substituição no exercício. Também não se exige aqui uma licença superior a 120 dias para usar a hipótese autônoma de investidura.",
+          "**Conexão com art. 54:** as incompatibilidades da aula anterior devem ser lidas com as situações constitucionais de preservação. A exceção é delimitada; não se converte em permissão para aceitar qualquer emprego ou ocupar qualquer função."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Uma Senadora é investida em Ministro de Estado. A questão afirma que ela necessariamente perde o mandato e que, se o preservasse, receberia obrigatoriamente ambas as remunerações.",
+            "answer": "O art. 56, I, prevê preservação nessa investidura, com convocação do suplente na hipótese do § 1º. O § 3º permite optar pela remuneração do mandato; não determina acumulação obrigatória das duas."
+          }
+        ],
+        "traps": [
+          "Governador de Território trocado por Governador de Estado.",
+          "Secretário de Prefeitura de capital como qualquer Secretário municipal.",
+          "Missão temporária trocada por permanente.",
+          "Opção remuneratória como pagamento obrigatório em dobro.",
+          "Substituição por suplente confundida com perda definitiva."
+        ],
+        "tips": [
+          "**Art. 56, I: cargos enumerados, com complementos. § 3º: pode optar pela remuneração do mandato. Investidura também convoca suplente.**"
+        ],
+        "sources": [
+          "op10_cf",
+          "op10_camara"
+        ],
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 56, caput e I",
+            "text": "Não perderá o mandato o Deputado ou Senador:\nI - investido no cargo de Ministro de Estado, Governador de Território, Secretário de Estado, do Distrito Federal, de Território, de Prefeitura de capital ou chefe de missão diplomática temporária;"
+          },
+          {
+            "title": "Lei seca | art. 56, § 3º",
+            "text": "Na hipótese do inciso I, o Deputado ou Senador poderá optar pela remuneração do mandato."
+          }
+        ],
+        "quiz": [
+          "OP10-A04"
+        ]
+      },
+      {
+        "key": "OP10-U5",
+        "title": "Licenças: doença, interesse particular e o limite de 120 dias",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**Inciso II:** não perderá o mandato o parlamentar **licenciado pela respectiva Casa por motivo de doença**, ou para tratar, **sem remuneração**, de **interesse particular**, desde que, **neste caso**, o afastamento não ultrapasse **120 dias por sessão legislativa**.",
+          "**Duas hipóteses:** doença e interesse particular. A expressão neste caso liga o limite de 120 dias à licença para interesse particular. Não coloque, por essa frase constitucional, o mesmo teto na licença por doença. As regras regimentais e demais requisitos pertinentes continuam a ser observados.",
+          "**Sem remuneração:** é condição expressa da licença por interesse particular nesse dispositivo. Não invente uma licença pessoal remunerada de 120 dias como se constasse do texto. A licença precisa ser da Casa respectiva, não mero comunicado unilateral de ausência.",
+          "**Por sessão legislativa:** o teto não é um saldo único de 120 dias para os quatro anos da legislatura. Também não é renovável sem limite dentro da mesma sessão legislativa apenas porque o interessado divide o pedido em períodos menores.",
+          "**§ 1º — convocação por licença:** o suplente será convocado quando a licença for **superior a 120 dias**. Esse critério é diferente de até 120 dias de interesse particular. Uma licença por doença de 150 dias, regularmente concedida, é exemplo que permite aplicar o critério superior sem inventar licença particular acima do teto.",
+          "**Exatamente 120 não é superior a 120.** Essa é a leitura do critério temporal de licença do § 1º. Isso não elimina as outras hipóteses autônomas de convocação por vaga ou investidura em funções previstas no artigo.",
+          "**Como comparar os números:** interesse particular, até 120 por sessão legislativa; suplente por licença, superior a 120; perda por faltas, 1/3 das sessões ordinárias na letra do art. 55. Não transporte o número de uma regra para reescrever a outra."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Um Deputado tem licença por doença regularmente concedida por 150 dias. Um resumo diz que ele deve perder o mandato porque toda licença constitucional tem teto de 120 dias e que o suplente só pode ser chamado em caso de vaga definitiva.",
+            "answer": "O teto do inciso II é ligado à hipótese de interesse particular. A licença por doença não recebe esse teto pela mesma expressão. O § 1º também prevê suplente por licença superior a 120 dias, além de vaga e investidura nas funções indicadas."
+          }
+        ],
+        "traps": [
+          "Teto de interesse particular aplicado automaticamente à doença.",
+          "Interesse particular como licença remunerada.",
+          "120 dias por sessão legislativa trocados por toda a legislatura.",
+          "Superior a 120 lido como igual ou superior.",
+          "Licença particular de 150 dias inventada para exemplificar a suplência."
+        ],
+        "tips": [
+          "**Doença ≠ interesse particular. Particular: sem remuneração e até 120 dias por sessão legislativa. Suplente por licença: mais de 120.**"
+        ],
+        "sources": [
+          "op10_cf",
+          "op10_camara"
+        ],
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 56, II",
+            "text": "II - licenciado pela respectiva Casa por motivo de doença, ou para tratar, sem remuneração, de interesse particular, desde que, neste caso, o afastamento não ultrapasse cento e vinte dias por sessão legislativa."
+          },
+          {
+            "title": "Lei seca | art. 56, § 1º",
+            "text": "O suplente será convocado nos casos de vaga, de investidura em funções previstas neste artigo ou de licença superior a cento e vinte dias."
+          }
+        ],
+        "quiz": [
+          "OP10-A05"
+        ]
+      },
+      {
+        "key": "OP10-U6",
+        "title": "Suplência, vaga sem suplente e revisão dos arts. 55 e 56",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**Três hipóteses do § 1º:** convocação do suplente por **vaga**, por **investidura em funções previstas no artigo** ou por **licença superior a 120 dias**. A hipótese de licença tem seu critério temporal próprio; não imponha 120 dias de espera a uma vaga já existente.",
+          "**§ 2º — eleição para preencher vaga:** exige **vaga**, **ausência de suplente** e que faltem **mais de 15 meses para o término do mandato**. São condições cumulativas. Não basta faltar suplente numa licença temporária para transformar toda ausência em nova eleição.",
+          "**Mais de 15 meses:** 16 meses satisfazem o requisito temporal; exatamente 15 não satisfaz a expressão mais de. O marco de comparação é o **término do mandato**, não a próxima sessão legislativa. A aula identifica a condição constitucional sem inventar solução fora da hipótese expressa.",
+          "**Duas palavras distintas:** vaga envolve abertura da cadeira; afastamento temporário com preservação do mandato não é necessariamente vacância. Convocar suplente não significa, sozinho, cassar o titular. A norma contempla substituição temporária e preenchimento de vaga conforme o fundamento.",
+          "**Revisão da perda:** seis hipóteses do art. 55; grupos textuais de decisão da Casa e declaração da Mesa; ampla defesa em ambos; efeitos de renúncia suspensos no processo indicado. Em condenação criminal, considere também a jurisprudência identificada, sem confundi-la com a literalidade.",
+          "**Revisão da preservação:** cargos do art. 56, I; licenças por doença e interesse particular; opção remuneratória do § 3º apenas na hipótese do inciso I; suplência e eleição conforme os §§ 1º e 2º. Não transformar preservar mandato em autorização para qualquer acumulação.",
+          "**Seu treino:** seis questões ao longo da aula, seis finais e oito cartões, com comentários de todas as alternativas. Os itens são **autorais**, sem atribuição à AOCP como questões efetivamente aplicadas e sem estatística inventada de cobrança.",
+          "**Próxima aula:** **reuniões do Congresso Nacional — art. 57**: sessões legislativas, reuniões conjuntas e convocação extraordinária. Depois avançaremos em comissões e processo legislativo. Organização dos Poderes ainda não está concluída."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Ocorre vaga, não há suplente e faltam exatamente 15 meses para o término do mandato. Uma alternativa aplica o § 2º afirmando que mais de 15 equivale a 15 ou mais.",
+            "answer": "O requisito textual é mais de 15 meses. Exatamente 15 não preenche essa condição. No exemplo de 16 meses, com vaga e sem suplente, o conjunto do § 2º estaria preenchido."
+          }
+        ],
+        "traps": [
+          "Qualquer afastamento tratado como vaga.",
+          "Ausência de suplente isolada como motivo suficiente para eleição.",
+          "Mais de 15 trocado por 15 ou mais.",
+          "Prazo contado para a próxima sessão e não para o fim do mandato."
+        ],
+        "tips": [
+          "**Suplente: vaga, investidura prevista ou licença >120 dias. Eleição: vaga + sem suplente + mais de 15 meses até o término.**"
+        ],
+        "sources": [
+          "op10_cf",
+          "op10_camara"
+        ],
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 56, § 2º",
+            "text": "Ocorrendo vaga e não havendo suplente, far-se-á eleição para preenchê-la se faltarem mais de quinze meses para o término do mandato."
+          }
+        ],
+        "quiz": [
+          "OP10-A06"
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "id": "OP10-F1",
+        "q": "Quais hipóteses de perda aparecem no art. 55?",
+        "a": "I: infração ao art. 54; II: decoro; III: falta a 1/3 das sessões ordinárias em cada sessão legislativa, salvo licença ou missão autorizada; IV: perda/suspensão de direitos políticos; V: Justiça Eleitoral nos casos constitucionais; VI: condenação criminal transitada em julgado.",
+        "lesson": "OP10"
+      },
+      {
+        "id": "OP10-F2",
+        "q": "Como os §§ 2º e 3º distribuem literalmente a perda?",
+        "a": "I, II e VI: Casa decide, maioria absoluta, por provocação da Mesa ou partido representado no Congresso. III, IV e V: Mesa declara, de ofício ou provocação de qualquer de seus membros ou partido representado no Congresso. Ampla defesa em ambos. Não manter voto secreto antigo.",
+        "lesson": "OP10"
+      },
+      {
+        "id": "OP10-F3",
+        "q": "Como ler condenação criminal e jurisprudência?",
+        "a": "O VI integra literalmente o § 2º; porém há determinações judiciais de perda com declaração pela Mesa em hipóteses identificadas de regime fechado e impossibilidade de exercício, como AP 694 e AP 2.428. Não generalizar para toda condenação. Faltas no texto: 1/3 das sessões ordinárias, não 120 dias corridos.",
+        "lesson": "OP10"
+      },
+      {
+        "id": "OP10-F4",
+        "q": "O que o § 4º faz com a renúncia no processo indicado?",
+        "a": "Suspende seus efeitos até as deliberações finais dos §§ 2º e 3º. Não é proibição eterna de renunciar nem encerramento automático de processo pela simples apresentação da renúncia.",
+        "lesson": "OP10"
+      },
+      {
+        "id": "OP10-F5",
+        "q": "Quais funções do art. 56, I, preservam o mandato?",
+        "a": "Ministro de Estado; Governador de Território; Secretário de Estado, DF, Território ou Prefeitura de capital; chefe de missão diplomática temporária. Pode optar pela remuneração do mandato. Não são quaisquer cargos nem pagamento obrigatório em dobro.",
+        "lesson": "OP10"
+      },
+      {
+        "id": "OP10-F6",
+        "q": "Como diferenciar as licenças e os 120 dias?",
+        "a": "Doença e interesse particular são hipóteses distintas. Particular: sem remuneração, até 120 dias por sessão legislativa. O teto não é imposto à doença por essa expressão. Suplente por licença: superior a 120 dias, não exatamente 120.",
+        "lesson": "OP10"
+      },
+      {
+        "id": "OP10-F7",
+        "q": "Quando se convoca suplente e quando há eleição?",
+        "a": "Suplente: vaga, investidura em funções do artigo ou licença superior a 120 dias. Eleição do § 2º: vaga, sem suplente e mais de 15 meses para terminar o mandato. Não confundir licença com vaga nem mais de 15 com exatamente 15.",
+        "lesson": "OP10"
+      },
+      {
+        "id": "OP10-F8",
+        "q": "Qual o mapa final e o próximo passo?",
+        "a": "Perder mandato, afastar-se com preservação, chamar suplente e realizar eleição são efeitos diferentes. Identifique fundamento e condições antes de concluir. Próxima aula: reuniões do Congresso, art. 57.",
+        "lesson": "OP10"
+      }
+    ],
+    "sessions": [
+      {
+        "title": "Sessão 1 · perda, procedimentos e jurisprudência",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "title": "Sessão 2 · preservação, licenças e suplência",
+        "start": 3,
+        "end": 5
+      }
+    ],
+    "practiceMeta": {
+      "questions": 12,
+      "inline": 6,
+      "final": 6,
+      "authoral": 12,
+      "adapted": 0,
+      "cards": 8
+    },
+    "reviewRows": [
+      [
+        "Quais hipóteses de perda aparecem no art. 55?",
+        "I: infração ao art. 54; II: decoro; III: falta a 1/3 das sessões ordinárias em cada sessão legislativa, salvo licença ou missão autorizada; IV: perda/suspensão de direitos políticos; V: Justiça Eleitoral nos casos constitucionais; VI: condenação criminal transitada em julgado."
+      ],
+      [
+        "Como os §§ 2º e 3º distribuem literalmente a perda?",
+        "I, II e VI: Casa decide, maioria absoluta, por provocação da Mesa ou partido representado no Congresso. III, IV e V: Mesa declara, de ofício ou provocação de qualquer de seus membros ou partido representado no Congresso. Ampla defesa em ambos. Não manter voto secreto antigo."
+      ],
+      [
+        "Como ler condenação criminal e jurisprudência?",
+        "O VI integra literalmente o § 2º; porém há determinações judiciais de perda com declaração pela Mesa em hipóteses identificadas de regime fechado e impossibilidade de exercício, como AP 694 e AP 2.428. Não generalizar para toda condenação. Faltas no texto: 1/3 das sessões ordinárias, não 120 dias corridos."
+      ],
+      [
+        "O que o § 4º faz com a renúncia no processo indicado?",
+        "Suspende seus efeitos até as deliberações finais dos §§ 2º e 3º. Não é proibição eterna de renunciar nem encerramento automático de processo pela simples apresentação da renúncia."
+      ],
+      [
+        "Quais funções do art. 56, I, preservam o mandato?",
+        "Ministro de Estado; Governador de Território; Secretário de Estado, DF, Território ou Prefeitura de capital; chefe de missão diplomática temporária. Pode optar pela remuneração do mandato. Não são quaisquer cargos nem pagamento obrigatório em dobro."
+      ],
+      [
+        "Como diferenciar as licenças e os 120 dias?",
+        "Doença e interesse particular são hipóteses distintas. Particular: sem remuneração, até 120 dias por sessão legislativa. O teto não é imposto à doença por essa expressão. Suplente por licença: superior a 120 dias, não exatamente 120."
+      ],
+      [
+        "Quando se convoca suplente e quando há eleição?",
+        "Suplente: vaga, investidura em funções do artigo ou licença superior a 120 dias. Eleição do § 2º: vaga, sem suplente e mais de 15 meses para terminar o mandato. Não confundir licença com vaga nem mais de 15 com exatamente 15."
+      ],
+      [
+        "Qual o mapa final e o próximo passo?",
+        "Perder mandato, afastar-se com preservação, chamar suplente e realizar eleição são efeitos diferentes. Identifique fundamento e condições antes de concluir. Próxima aula: reuniões do Congresso, art. 57."
+      ]
+    ]
+  },
+  "questions": [
+    {
+      "id": "OP10-A01",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP10",
+      "unit": 0,
+      "q": "Na literalidade do art. 55, III, a hipótese de faltas considera:",
+      "o": [
+        "120 dias corridos de qualquer legislatura, sem ressalva.",
+        "a terça parte das sessões ordinárias em cada sessão legislativa, salvo licença ou missão autorizada pela Casa.",
+        "metade de qualquer reunião em todo o mandato.",
+        "qualquer ausência isolada, ainda que licenciada pela Casa."
+      ],
+      "a": 1,
+      "w": [
+        "Esse não é o texto do inciso.",
+        "Correta. A alternativa conserva fração, base temporal, sessões e ressalva.",
+        "Fração, objeto e período foram alterados.",
+        "Não se elimina a ressalva nem se reduz a hipótese a uma ausência."
+      ],
+      "e": "A base é de sessões ordinárias por sessão legislativa.",
+      "i": "A base é de sessões ordinárias por sessão legislativa.",
+      "p": "Não troque sessões por dias corridos.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 10 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP10-A02",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP10",
+      "unit": 1,
+      "q": "Segundo a distribuição expressa dos §§ 2º e 3º do art. 55:",
+      "o": [
+        "todos os incisos dependem de decisão isolada do Presidente.",
+        "a ampla defesa só existe quando decide a Casa.",
+        "I, II e VI estão no grupo de decisão da Casa; III, IV e V no de declaração pela Mesa, com ampla defesa em ambos.",
+        "os grupos são idênticos e não há diferença de iniciativa."
+      ],
+      "a": 2,
+      "w": [
+        "O texto não entrega tudo ao Presidente.",
+        "O § 3º também assegura ampla defesa.",
+        "Correta. A alternativa preserva o mapa literal e a garantia comum.",
+        "Órgãos e iniciativas diferem."
+      ],
+      "e": "Identifique o inciso antes de escolher o procedimento.",
+      "i": "Identifique o inciso antes de escolher o procedimento.",
+      "p": "A pergunta pede a distribuição literal.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 10 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP10-A03",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP10",
+      "unit": 2,
+      "q": "A relação correta entre literalidade e precedentes de condenação criminal é:",
+      "o": [
+        "o VI não aparece no § 2º em nenhuma redação atual.",
+        "qualquer denúncia já impõe perda automática pelo STF.",
+        "todo caso judicial dispensa exame do regime, da pena e da decisão.",
+        "o VI consta literalmente no § 2º, mas há hipóteses jurisprudenciais identificadas de perda determinada judicialmente e declarada pela Mesa, sem generalização para toda condenação."
+      ],
+      "a": 3,
+      "w": [
+        "O VI é expressamente incluído.",
+        "Denúncia não equivale a condenação definitiva.",
+        "O contexto é relevante.",
+        "Correta. A alternativa separa as camadas e limita a conclusão aos casos pertinentes."
+      ],
+      "e": "Os precedentes não autorizam apagar o texto nem criar regra automática para qualquer acusação.",
+      "i": "Os precedentes não autorizam apagar o texto nem criar regra automática para qualquer acusação.",
+      "p": "Evite sempre e nunca em tema com particularidades.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 10 · fixação",
+      "source": "https://www.stf.jus.br/arquivo/informativo/documento/informativo863.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP10-A04",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP10",
+      "unit": 3,
+      "q": "No art. 56, I e § 3º, é correto reconhecer:",
+      "o": [
+        "preservação do mandato na investidura em Ministro de Estado e possibilidade de optar pela remuneração do mandato.",
+        "preservação para qualquer cargo municipal, sem limite.",
+        "pagamento obrigatório e cumulativo das duas remunerações.",
+        "substituição de missão diplomática temporária por qualquer missão permanente como texto da regra."
+      ],
+      "a": 0,
+      "w": [
+        "Correta. A alternativa conserva hipótese e opção remuneratória.",
+        "A lista tem cargos e complementos determinados.",
+        "Optar não é receber obrigatoriamente ambas.",
+        "O adjetivo constitucional é temporária."
+      ],
+      "e": "Preservação é delimitada e opção não é acumulação automática.",
+      "i": "Preservação é delimitada e opção não é acumulação automática.",
+      "p": "Leia o complemento do cargo.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 10 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP10-A05",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP10",
+      "unit": 4,
+      "q": "Sobre licença por interesse particular e convocação de suplente por licença:",
+      "o": [
+        "a particular é remunerada e não tem teto.",
+        "qualquer licença de exatamente 120 dias satisfaz superior a 120.",
+        "a particular é sem remuneração e até 120 dias por sessão legislativa; o critério de suplente por licença é superior a 120 dias.",
+        "o teto do interesse particular vale necessariamente para toda doença pela mesma expressão."
+      ],
+      "a": 2,
+      "w": [
+        "Condição e teto foram eliminados.",
+        "Exatamente não é superior.",
+        "Correta. A alternativa distingue as duas regras.",
+        "Neste caso liga o teto à hipótese de interesse particular."
+      ],
+      "e": "Os 120 dias têm objetos distintos no inciso II e no § 1º.",
+      "i": "Os 120 dias têm objetos distintos no inciso II e no § 1º.",
+      "p": "Não confunda até com superior a.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 10 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP10-A06",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP10",
+      "unit": 5,
+      "q": "O art. 56, § 2º, prevê eleição para preencher a vaga quando:",
+      "o": [
+        "não há suplente em qualquer afastamento, mesmo sem vaga.",
+        "ocorre vaga, não há suplente e faltam mais de 15 meses para o término do mandato.",
+        "faltam exatamente 15 dias para a próxima sessão.",
+        "há suplente disponível, mas o titular prefere nova eleição."
+      ],
+      "a": 1,
+      "w": [
+        "O texto exige também vaga e condição temporal.",
+        "Correta. A alternativa conserva os três requisitos.",
+        "Prazo e marco não correspondem ao dispositivo.",
+        "Preferência pessoal não substitui as condições."
+      ],
+      "e": "Vaga, ausência de suplente e prazo são cumulativos.",
+      "i": "Vaga, ausência de suplente e prazo são cumulativos.",
+      "p": "Mais de 15 meses não significa 15 dias.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 10 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP10-A07",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP10",
+      "unit": 1,
+      "q": "No processo que vise ou possa levar à perda do mandato, nos termos do art. 55, a renúncia do parlamentar submetido a ele:",
+      "o": [
+        "sempre impede imediatamente a deliberação final.",
+        "tem seus efeitos anulados para sempre em qualquer situação.",
+        "dispensa a aplicação dos §§ 2º e 3º.",
+        "tem seus efeitos suspensos até as deliberações finais indicadas no § 4º."
+      ],
+      "a": 3,
+      "w": [
+        "A renúncia não encerra automaticamente o procedimento descrito.",
+        "Suspensão até deliberações não é proibição eterna.",
+        "A norma remete justamente a essas deliberações.",
+        "Correta. A alternativa reproduz o efeito e seu limite."
+      ],
+      "e": "A regra evita efeito imediato da renúncia no processo indicado.",
+      "i": "A regra evita efeito imediato da renúncia no processo indicado.",
+      "p": "Suspenso não é proibido para sempre.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 10 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP10-A08",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP10",
+      "unit": 1,
+      "q": "No grupo do art. 55, § 2º, a redação atual exige:",
+      "o": [
+        "maioria absoluta da Casa e provocação da respectiva Mesa ou partido representado no Congresso, assegurada ampla defesa.",
+        "maioria simples dos presentes e qualquer pedido pessoal como lista textual de iniciativa.",
+        "voto secreto obrigatório ainda escrito no texto atual.",
+        "decisão de ofício da Mesa como único procedimento para I, II e VI."
+      ],
+      "a": 0,
+      "w": [
+        "Correta. A alternativa conserva órgão, quórum, iniciativa e defesa.",
+        "O quórum e a lista foram alterados.",
+        "A exigência antiga foi retirada pela EC 76/2013.",
+        "Esse não é o procedimento textual do § 2º."
+      ],
+      "e": "Distinguir quórum e iniciativa evita misturar os grupos.",
+      "i": "Distinguir quórum e iniciativa evita misturar os grupos.",
+      "p": "Não reproduza voto secreto de material antigo.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 10 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP10-A09",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP10",
+      "unit": 3,
+      "q": "Assinale a função expressamente indicada no art. 56, I:",
+      "o": [
+        "Secretário de qualquer Prefeitura, sem distinguir a cidade.",
+        "chefe de missão diplomática temporária.",
+        "Governador de qualquer Estado, por substituição do termo Território.",
+        "qualquer cargo de direção em empresa privada."
+      ],
+      "a": 1,
+      "w": [
+        "O texto menciona Prefeitura de capital.",
+        "Correta. A alternativa mantém o cargo e seu complemento.",
+        "O texto traz Governador de Território.",
+        "Essa hipótese não consta da lista."
+      ],
+      "e": "Os complementos delimitam os cargos.",
+      "i": "Os complementos delimitam os cargos.",
+      "p": "Não substitua temporária por permanente.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 10 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP10-A10",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP10",
+      "unit": 4,
+      "q": "Licença por doença regularmente concedida por 150 dias:",
+      "o": [
+        "perde necessariamente a proteção do art. 56 porque todo afastamento tem teto constitucional de 120.",
+        "dispensa sempre suplente porque só vaga definitiva permite convocação.",
+        "não é atingida pelo teto de interesse particular apenas por essa expressão e satisfaz o critério de licença superior a 120 dias do § 1º.",
+        "deve ser reclassificada como interesse particular remunerado."
+      ],
+      "a": 2,
+      "w": [
+        "O teto textual está ligado à hipótese particular.",
+        "Há outras hipóteses autônomas de convocação.",
+        "Correta. A alternativa separa causa da licença e regra de substituição.",
+        "Não se deve alterar a causa nem inventar remuneração particular."
+      ],
+      "e": "Doença e interesse particular não são a mesma hipótese.",
+      "i": "Doença e interesse particular não são a mesma hipótese.",
+      "p": "Use exemplo de doença para licença acima do teto particular.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 10 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP10-A11",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP10",
+      "unit": 5,
+      "q": "Havendo vaga e ausência de suplente, quanto ao requisito temporal do art. 56, § 2º:",
+      "o": [
+        "16 meses até o término satisfazem mais de 15; exatamente 15 não satisfazem essa expressão.",
+        "exatamente 15 e mais de 15 são equivalentes.",
+        "o prazo é contado para o início da próxima sessão legislativa.",
+        "qualquer número de dias restante basta, sem condição."
+      ],
+      "a": 0,
+      "w": [
+        "Correta. A alternativa preserva a comparação estrita e o marco.",
+        "A igualdade não atende à expressão mais de.",
+        "O marco é o término do mandato.",
+        "O texto contém condição temporal."
+      ],
+      "e": "A palavra mais altera o alcance da regra.",
+      "i": "A palavra mais altera o alcance da regra.",
+      "p": "Não arredonde o prazo do enunciado.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 10 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP10-A12",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP10",
+      "unit": 0,
+      "q": "Quanto ao decoro no art. 55, § 1º:",
+      "o": [
+        "apenas falta de popularidade caracteriza automaticamente a hipótese.",
+        "o dispositivo elimina todos os casos regimentais.",
+        "prerrogativas permitem qualquer vantagem pessoal sem consequência.",
+        "além dos casos regimentais, há abuso de prerrogativas ou percepção de vantagens indevidas."
+      ],
+      "a": 3,
+      "w": [
+        "Impopularidade não é o critério constitucional.",
+        "O texto preserva os casos regimentais.",
+        "A finalidade funcional não legitima vantagem indevida.",
+        "Correta. A alternativa conserva as duas condutas e a referência regimental."
+      ],
+      "e": "O § 1º descreve condutas incompatíveis com o decoro.",
+      "i": "O § 1º descreve condutas incompatíveis com o decoro.",
+      "p": "Não confunda garantia institucional com licença pessoal.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 10 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    }
+  ],
+  "sources": [
+    {
+      "id": "op10_cf",
+      "title": "Constituição Federal — arts. 55 e 56 integrais; conexão com art. 54",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "note": "Corte de 29/09/2026; conferência em 24/11/2026. A aula separa literalidade, hipóteses, procedimentos e observações jurisprudenciais."
+    },
+    {
+      "id": "op10_camara",
+      "title": "Câmara dos Deputados — Constituição atualizada, perda, preservação e suplência",
+      "url": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "note": "Cotejo oficial dos incisos e parágrafos. Sessões ordinárias não são substituídas por dias corridos na leitura do art. 55, III."
+    },
+    {
+      "id": "op10_stf863",
+      "title": "STF — Informativo 863, AP 694, julgamento de 02/05/2017",
+      "url": "https://www.stf.jus.br/arquivo/informativo/documento/informativo863.htm",
+      "note": "Referência jurisprudencial delimitada sobre condenação em regime fechado, impossibilidade de exercício e declaração da perda pela Mesa. Não é alteração da redação do inciso III nem regra para toda condenação."
+    },
+    {
+      "id": "op10_ap2428",
+      "title": "STF — AP 2.428, julgamento divulgado em 17/05/2025: condenação e perda do mandato",
+      "url": "https://noticias.stf.jus.br/postsnoticias/por-unanimidade-stf-condena-deputada-carla-zambelli-e-hacker-walter-delgatti/",
+      "note": "Aplicação posterior identificada, anterior ao corte adotado. Usada para distinguir comando judicial e mapa literal, sem transformar toda acusação em perda automática."
+    }
+  ]
+}

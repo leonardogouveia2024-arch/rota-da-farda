@@ -1,0 +1,790 @@
+{
+  "lesson": {
+    "id": "OP13",
+    "topic": "DC4",
+    "number": 13,
+    "title": "Comissões Parlamentares de Inquérito — art. 58, § 3º",
+    "goal": "Dominar requisitos de criação de CPI, proteção da minoria, poderes de investigação e seus limites, dados sigilosos, reserva judicial, garantias dos depoentes e destino das conclusões.",
+    "minutes": 110,
+    "units": [
+      {
+        "key": "OP13-U1",
+        "title": "Criação de CPI: um terço, fato determinado e prazo certo",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "Esta é a **Aula 13 de Organização dos Poderes**, sobre **CPIs — art. 58, § 3º**. O conteúdo integra o tema **Poder Legislativo** do edital verticalizado utilizado. A Aula 12 apresentou as demais comissões; agora estudaremos os requisitos, poderes e limites específicos do inquérito parlamentar. Corte legislativo e jurisprudencial: **29/09/2026**; fontes conferidas em **24/11/2026**.",
+          "**CPI significa Comissão Parlamentar de Inquérito.** É instrumento de investigação parlamentar, não tribunal criminal. O texto atribui poderes de investigação próprios das autoridades judiciais; não transforma seus integrantes em juízes com todas as competências do Poder Judiciário.",
+          "**Três requisitos constitucionais:** **requerimento de um terço dos membros**, **fato determinado** a apurar e **prazo certo**. São requisitos cumulativos. Não basta ter apoio político numeroso se o objeto e a duração forem deixados inteiramente indefinidos.",
+          "**Câmara e Senado, em conjunto ou separadamente:** pode haver CPI de uma Casa ou comissão mista com participação das duas, usualmente chamada **CPMI**. No caso conjunto, a exigência de um terço deve ser atendida em cada Casa; não se soma uma quantidade indiferenciada de Deputados e Senadores para compensar falta de apoio numa delas.",
+          "**Um terço é dos membros**, não só dos presentes nem da futura comissão. No Senado de 81 integrantes, corresponde a **27**. Compare com **um décimo da Casa**, do recurso contra dispensa de Plenário na aula anterior: os números se referem a instrumentos diferentes.",
+          "**Direito da minoria — STF, MS 37.760, Informativo 1.013:** preenchidos os requisitos constitucionais, a instalação não depende de escolha política discricionária da Presidência ou de veto da maioria por conveniência. Fiscalização parlamentar não fica condicionada ao desejo de quem será fiscalizado.",
+          "**Aplicação:** a proteção da minoria não elimina as exigências de fato determinado e prazo certo nem dispensa as regras pertinentes à composição e funcionamento. O ponto é impedir que os requisitos sejam substituídos por um juízo de oportunidade política da maioria."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Um requerimento tem um terço dos membros, fato determinado e prazo certo. A maioria quer impedir a instalação apenas porque considera a investigação politicamente inconveniente.",
+            "answer": "O precedente do STF protege a criação quando preenchidos os requisitos constitucionais. A Presidência ou a maioria não pode substituí-los por veto de conveniência política. Isso não apaga as regras de funcionamento aplicáveis."
+          }
+        ],
+        "traps": [
+          "Um terço dos presentes no lugar de um terço dos membros.",
+          "Maioria política como requisito adicional de conveniência.",
+          "CPMI com soma global que compensa ausência de apoio numa Casa.",
+          "Um terço confundido com o recurso de um décimo."
+        ],
+        "tips": [
+          "**CPI: 1/3 dos membros + fato determinado + prazo certo. Atendidos os requisitos, protege-se o direito da minoria.**"
+        ],
+        "sources": [
+          "op13_cf",
+          "op13_camara",
+          "op13_minoria"
+        ],
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 58, § 3º",
+            "text": "As comissões parlamentares de inquérito, que terão poderes de investigação próprios das autoridades judiciais, além de outros previstos nos regimentos das respectivas Casas, serão criadas pela Câmara dos Deputados e pelo Senado Federal, em conjunto ou separadamente, mediante requerimento de um terço de seus membros, para a apuração de fato determinado e por prazo certo, sendo suas conclusões, se for o caso, encaminhadas ao Ministério Público, para que promova a responsabilidade civil ou criminal dos infratores."
+          }
+        ],
+        "quiz": [
+          "OP13-A01"
+        ]
+      },
+      {
+        "key": "OP13-U2",
+        "title": "Objeto e duração: investigar fatos delimitados sem criar inquérito eterno",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**Fato determinado:** a CPI precisa ter objeto identificável. O requerimento deve delimitar o que será apurado, permitindo compreender o vínculo entre o fato e as diligências. Não é autorização genérica para investigar toda a vida de qualquer pessoa sobre qualquer assunto.",
+          "**Exemplo didático:** apurar irregularidades descritas na execução de determinado programa federal, em período indicado, é objeto delimitado. Já investigar tudo o que estiver errado, por tempo indeterminado, elimina os parâmetros constitucionais.",
+          "**Delimitação não é conclusão antecipada de culpa.** Investigar possível irregularidade não significa que todos os envolvidos já cometeram ilícito. A apuração busca esclarecer fatos; as conclusões precisam considerar as provas e os direitos dos participantes.",
+          "**Prazo certo:** o trabalho tem duração definida. O § 3º não fixa, por si só, um número universal de 30, 90 ou 120 dias para qualquer CPI. Eventual prorrogação deve observar o regime aplicável; não serve para tornar a investigação indefinida ou ignorar os limites temporais pertinentes.",
+          "**Apoio legal identificado:** a Lei **1.579/1952**, com a redação pertinente, disciplina a atuação das CPIs. A aula usa essa lei como complemento expresso, sem transformar todas as suas regras procedimentais em transcrição do art. 58.",
+          "**Diligência e objeto:** pedir informação ou acesso a dados precisa guardar relação justificável com a investigação. Não se legitima uma medida invasiva apenas com o nome CPI; o conteúdo e a necessidade do ato também serão controlados.",
+          "**Novos elementos:** não vamos ensinar que qualquer fato surgido autoriza investigação ilimitada, nem que toda descoberta de conexão precisa ser ignorada. O essencial nesta etapa é manter a pertinência com o objeto e fundamentar as medidas no regime cabível."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Um requerimento propõe investigar toda e qualquer irregularidade que surgir, sem indicar fato nem estabelecer fim. O argumento é que a palavra inquérito permite duração ilimitada.",
+            "answer": "Faltam fato determinado e prazo certo. A amplitude dos poderes de investigação não elimina os requisitos constitucionais do objeto e do tempo."
+          }
+        ],
+        "traps": [
+          "Fato determinado confundido com acusação já provada.",
+          "Prazo certo como prazo universal de 120 dias escrito na Constituição.",
+          "CPI como investigação eterna sobre qualquer pessoa.",
+          "Medida invasiva sem ligação com o objeto."
+        ],
+        "tips": [
+          "**Objeto identificável e duração definida; investigar não é presumir culpa nem receber autorização ilimitada.**"
+        ],
+        "sources": [
+          "op13_cf",
+          "op13_lei"
+        ],
+        "supportLaw": [],
+        "quiz": [
+          "OP13-A02"
+        ]
+      },
+      {
+        "key": "OP13-U3",
+        "title": "Poderes de investigação: documentos, depoimentos e acesso fundamentado a dados",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**Poderes investigatórios:** a CPI pode realizar diligências, ouvir pessoas e obter informações e documentos no âmbito de suas atribuições. A Lei 1.579/1952, art. 2º, complementa essa atuação. Não se resume a emitir opiniões, mas também não recebe todo poder jurisdicional.",
+          "**Dados bancários e fiscais:** a jurisprudência admite que a CPI federal determine acesso aos dados sigilosos pertinentes, mediante **deliberação fundamentada**, com indicação concreta da necessidade e da relação com o fato investigado. Não é um acesso pessoal e irrestrito de qualquer integrante.",
+          "**Registros telefônicos:** o acesso a dados como registros de chamadas, no recorte juridicamente cabível, não se confunde com ouvir o conteúdo de conversas em andamento. **Quebra de sigilo de registros não é interceptação telefônica.** A distinção muda a competência para determinar a medida.",
+          "**STF, MS 23.452, transcrito no Informativo 163:** a fundamentação precisa acompanhar a deliberação que restringe o sigilo. Uma justificativa genérica, sem conexão concreta, não satisfaz a exigência; inventar razões depois, ao responder a processo judicial, não corrige a falta originária.",
+          "**Coletivo e motivação:** não basta que o Presidente ou o relator declare vontade pessoal de acessar tudo. É necessário observar deliberação colegiada e fundamentos do ato no âmbito pertinente. Indique quem, quais dados, qual período e por que a medida é necessária ao fato, em vez de devassa sem critério.",
+          "**Acesso não é divulgação livre.** A obtenção legítima de dados reservados não autoriza exposição arbitrária de intimidade para entretenimento ou constrangimento. Uso na investigação e encaminhamentos legais não se confundem com publicidade indiscriminada.",
+          "**Exemplo:** para analisar transferências relacionadas ao fato, uma deliberação identifica pessoas, período e razões concretas. Outra pede todos os dados de todos os parentes de qualquer citado, sem ligação demonstrada. A palavra sigilo aparece nas duas, mas a fundamentação e a pertinência não são equivalentes."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Uma CPI aprova acesso a dados bancários sem qualquer fundamentação e promete escrever as razões apenas se alguém impetrar mandado de segurança.",
+            "answer": "A motivação deve ser contemporânea à deliberação. A justificativa posterior não substitui os fundamentos que deveriam sustentar o ato restritivo desde sua adoção. A medida também precisa de pertinência com o fato e respeito ao âmbito investigatório."
+          }
+        ],
+        "traps": [
+          "Acesso a registros telefônicos tratado como interceptação de conversas.",
+          "Vontade pessoal do relator no lugar de deliberação pertinente.",
+          "Fundamentação posterior usada para consertar ato originalmente imotivado.",
+          "Acesso lícito como autorização de exposição indiscriminada."
+        ],
+        "tips": [
+          "**CPI pode acessar dados pertinentes nas hipóteses admitidas, com deliberação e motivação concreta; registros telefônicos ≠ interceptação.**"
+        ],
+        "sources": [
+          "op13_cf",
+          "op13_lei",
+          "op13_sigilo"
+        ],
+        "supportLaw": [],
+        "quiz": [
+          "OP13-A03"
+        ]
+      },
+      {
+        "key": "OP13-U4",
+        "title": "Reserva de jurisdição: o que a CPI não pode determinar por conta própria",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**Reserva de jurisdição** significa que determinadas decisões são constitucionalmente reservadas ao Judiciário. Ter poderes de investigação próprios das autoridades judiciais não transfere à CPI toda competência de juiz nem o poder geral de impor qualquer cautelar.",
+          "**Interceptação telefônica:** a CPI não pode, por autoridade própria, ordenar a captação do conteúdo de conversas protegidas. Isso é diferente de acesso a registros telefônicos no âmbito admitido. Se o enunciado diz escutar as conversas em curso, não responda como se fossem apenas dados de chamadas.",
+          "**Busca e apreensão domiciliar coercitiva:** a CPI não expede mandado judicial para ingressar forçadamente em domicílio e apreender bens. A reserva judicial deve ser respeitada. Não se confundem essa medida e as exceções constitucionais próprias de flagrante, desastre, socorro ou consentimento válido, que não nascem do poder da comissão.",
+          "**Prisão preventiva ou temporária:** a CPI não as decreta. A hipótese de prisão em flagrante é distinta, nos requisitos legais; não autoriza usar a prisão como ameaça para obrigar alguém a produzir prova contra si. A investigação parlamentar não cria prisão punitiva pela mera recusa legítima de resposta.",
+          "**Cautelares patrimoniais e pessoais:** os poderes de investigação não incluem, por si, determinar indisponibilidade de bens ou proibição de sair do país como se houvesse poder judicial geral de cautela. A comissão pode buscar a atuação dos órgãos competentes nas condições legais, sem usurpar a decisão reservada.",
+          "**Controle judicial:** decisões de CPI podem ser questionadas judicialmente quando violam direitos. Isso não elimina a fiscalização parlamentar; assegura que ela se mantenha dentro da Constituição. Investigar com poderes relevantes é compatível com ter limites e prestar contas por atos ilegais.",
+          "**Conexão identificada — MS 23.452:** o STF distingue competência investigatória da reserva jurisdicional. Nos exercícios, o contraste principal será entre acesso fundamentado a dados e medidas como interceptação, mandado domiciliar e prisão cautelar."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "Uma alternativa concede à CPI poder para interceptar conversas, expedir mandado de busca domiciliar e decretar prisão preventiva, porque o texto menciona autoridades judiciais.",
+            "answer": "Ela amplia poderes de investigação para decisões reservadas ao Judiciário. A expressão constitucional não transforma CPI em juiz com competência para essas medidas. A exceção do flagrante também não se confunde com prisão preventiva."
+          }
+        ],
+        "traps": [
+          "Poder investigatório como transferência integral de jurisdição.",
+          "Preventiva confundida com flagrante.",
+          "Dados telefônicos confundidos com conteúdo interceptado.",
+          "Cautelar de indisponibilidade como decisão livre da CPI."
+        ],
+        "tips": [
+          "**CPI não ordena por si interceptação, mandado de busca domiciliar, prisão preventiva/temporária nem cautelar geral de indisponibilidade.**"
+        ],
+        "sources": [
+          "op13_cf",
+          "op13_reserva",
+          "op13_sigilo"
+        ],
+        "supportLaw": [],
+        "quiz": [
+          "OP13-A04"
+        ]
+      },
+      {
+        "key": "OP13-U5",
+        "title": "Depoimento: não autoincriminação, assistência por advogado e condição da pessoa",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**Ninguém é obrigado a produzir prova contra si.** O direito ao silêncio, no âmbito da não autoincriminação, deve ser respeitado pela CPI. Não significa que a pessoa confessou nem autoriza punição por exercê-lo legitimamente.",
+          "**Investigado e testemunha têm posições diferentes.** Não se pode usar o rótulo testemunha para retirar de alguém que materialmente está sob investigação as garantias correspondentes. O investigado não é colocado sob compromisso de dizer a verdade como se fosse testemunha contra si próprio.",
+          "**Testemunha:** deve observar seus deveres legais, preservado o direito de não responder a perguntas cujas respostas possam incriminá-la. Não conclua que toda testemunha pode mentir livremente ou que qualquer silêncio, independentemente da situação, está automaticamente abrangido pela garantia.",
+          "**Assistência por advogado:** o participante tem direito à defesa e à comunicação com seu defensor no âmbito assegurado. A condução dos trabalhos pela comissão não autoriza humilhações, constrangimentos ou impedimento arbitrário do exercício da defesa.",
+          "**STF, HC 205.779, em 2021:** a decisão identificada assegurou silêncio quanto a fatos incriminadores, assistência por advogado e proteção contra restrições pelo exercício das prerrogativas. O caso também mostra a importância de examinar se a pessoa é ouvida como investigada ou testemunha.",
+          "**Comparecimento não é a mesma pergunta que dever de responder.** A condição material do convocado, o fundamento da convocação, a jurisprudência e eventual ordem judicial importam. Não ensine que toda testemunha pode simplesmente ignorar convocação, nem que se pode conduzir coercitivamente um investigado para interrogatório só para obter autoincriminação.",
+          "**Como resolver:** se o caso descreve pergunta incriminadora e silêncio protegido, não marque prisão ou confissão automática. Se pergunta sobre deveres da testemunha, não converta a proteção constitucional em autorização geral para faltar com a verdade."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "O depoente, diante de pergunta que poderia incriminá-lo, exerce o silêncio legitimamente e consulta seu advogado. Um resumo permite prisão preventiva pela CPI apenas para fazê-lo responder.",
+            "answer": "A comissão deve respeitar a não autoincriminação e a assistência defensiva. Não decreta prisão preventiva nem pode punir o silêncio protegido como método para forçar resposta."
+          }
+        ],
+        "traps": [
+          "Silêncio protegido como confissão automática.",
+          "Testemunha e investigado tratados como posições sempre idênticas.",
+          "Advogado afastado arbitrariamente para facilitar respostas.",
+          "Prisão como meio de obrigar autoincriminação.",
+          "Proteção contra autoincriminação como licença geral para mentira."
+        ],
+        "tips": [
+          "**Respeitar condição da pessoa, silêncio protegido e advogado. Não transformar direito em confissão nem investigação em constrangimento.**"
+        ],
+        "sources": [
+          "op13_cf",
+          "op13_silencio"
+        ],
+        "supportLaw": [],
+        "quiz": [
+          "OP13-A05"
+        ]
+      },
+      {
+        "key": "OP13-U6",
+        "title": "Conclusões, Ministério Público e revisão dos limites da investigação parlamentar",
+        "refs": [],
+        "lawParts": {},
+        "explain": [
+          "**Relatório e conclusões:** a CPI reúne e avalia elementos, apresenta conclusões e pode apontar indícios de responsabilidades. Isso não é sentença criminal nem condenação civil definitiva. O texto atribui investigação, não poder de aplicar pena de prisão ou indenização por decisão própria.",
+          "**Destino constitucional:** as conclusões, **se for o caso**, são encaminhadas ao **Ministério Público**, para que promova a responsabilidade **civil ou criminal** dos infratores. Não substitua o destinatário por apenas o Tribunal de Contas nem limite o texto à esfera criminal.",
+          "**Se for o caso não é condenação automática.** O Ministério Público atua segundo suas atribuições e os elementos recebidos. O encaminhamento não obriga julgamento de culpa sem processo, não vincula automaticamente o Judiciário e não faz do relatório uma prova imune a exame.",
+          "**Mapa pode/dependência judicial:** diligências e obtenção de documentos dentro da competência; acesso a dados reservados nas hipóteses admitidas e com fundamentação; sem interceptação própria, busca domiciliar coercitiva por ordem da CPI ou prisão cautelar decretada por ela. As garantias acompanham todos os atos.",
+          "**Três requisitos e três limites:** requerimento de um terço, fato determinado e prazo certo; respeito ao objeto, à reserva judicial e aos direitos das pessoas. A proteção da minoria na instalação não dá imunidade aos atos ilegais cometidos durante a investigação.",
+          "**Ligação com a Aula 12:** comissões têm competências gerais e regime representativo; CPI é comissão de investigação com previsão própria. Não atribua indistintamente esses poderes a qualquer comissão, nem suponha que o nome CPI elimina as regras constitucionais de composição e atuação.",
+          "**Treino:** seis questões nos blocos, seis finais e oito cartões. Os itens são **autorais**, com comentários de todas as alternativas. Não são apresentados como questões efetivamente aplicadas pela AOCP nem acompanhados de estatísticas de cobrança inventadas.",
+          "**Próxima aula:** **processo legislativo — espécies normativas do art. 59**. Depois avançaremos nos procedimentos de cada espécie. Concluir o art. 58 não encerra o Poder Legislativo nem Organização dos Poderes."
+        ],
+        "cases": [
+          {
+            "title": "Aplique ao caso",
+            "text": "O relatório aponta indícios e é encaminhado ao Ministério Público. Uma alternativa afirma que o próprio relatório já condenou os investigados e que o MP deve obter punição sem examinar os elementos nem observar processo.",
+            "answer": "O § 3º prevê encaminhamento, se for o caso, para promover responsabilidade civil ou criminal. Não transforma relatório em sentença nem elimina as atribuições do MP, o exame da prova e as garantias processuais."
+          }
+        ],
+        "traps": [
+          "Relatório de investigação como sentença condenatória.",
+          "Encaminhamento como condenação automática pelo MP.",
+          "Responsabilidade constitucional reduzida apenas à criminal.",
+          "Destinatário expresso substituído exclusivamente por outro órgão."
+        ],
+        "tips": [
+          "**CPI investiga e conclui; se for o caso, encaminha ao MP para responsabilidade civil ou criminal. Relatório não é sentença.**"
+        ],
+        "sources": [
+          "op13_cf",
+          "op13_lei"
+        ],
+        "supportLaw": [],
+        "quiz": [
+          "OP13-A06"
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "id": "OP13-F1",
+        "q": "Quais requisitos criam CPI e como fica a minoria?",
+        "a": "Requerimento de 1/3 dos membros, fato determinado e prazo certo. Pode ser de uma Casa ou mista; no conjunto, atender ao apoio em cada Casa. STF, MS 37.760: preenchidos os requisitos, não cabe veto político discricionário da maioria à instalação.",
+        "lesson": "OP13"
+      },
+      {
+        "id": "OP13-F2",
+        "q": "O que significam fato determinado e prazo certo?",
+        "a": "Objeto identificável e duração definida, sem devassa genérica ou investigação eterna. O § 3º não fixa um prazo universal de 120 dias. Medidas precisam guardar pertinência com o objeto e observar as regras aplicáveis.",
+        "lesson": "OP13"
+      },
+      {
+        "id": "OP13-F3",
+        "q": "Como a CPI acessa dados bancários, fiscais e registros telefônicos?",
+        "a": "Nas hipóteses admitidas, por deliberação fundamentada, com necessidade concreta e pertinência ao fato. Motivação acompanha o ato; não é inventada depois. Acesso a registros telefônicos não é interceptação e não libera divulgação arbitrária.",
+        "lesson": "OP13"
+      },
+      {
+        "id": "OP13-F4",
+        "q": "O que está fora do poder próprio da CPI?",
+        "a": "Interceptação de conversas, mandado de busca domiciliar, prisão preventiva/temporária e poder cautelar geral de indisponibilidade de bens ou proibição de sair do país. Reserva de jurisdição deve ser respeitada. Flagrante é hipótese distinta, com requisitos legais.",
+        "lesson": "OP13"
+      },
+      {
+        "id": "OP13-F5",
+        "q": "Que garantias existem no depoimento?",
+        "a": "Não autoincriminação, silêncio protegido, assistência por advogado e comunicação defensiva. Investigado não é testemunha sob compromisso contra si. Testemunha preserva garantias sem receber licença geral para mentir. Não punir exercício legítimo do silêncio.",
+        "lesson": "OP13"
+      },
+      {
+        "id": "OP13-F6",
+        "q": "Comparecimento e resposta são a mesma coisa?",
+        "a": "Não. Condição material, convocação, jurisprudência e ordem judicial importam. Não presumir que toda testemunha pode ignorar convocação nem que investigado pode ser coagido a interrogatório para se autoincriminar.",
+        "lesson": "OP13"
+      },
+      {
+        "id": "OP13-F7",
+        "q": "Qual o destino das conclusões e seu efeito?",
+        "a": "Se for o caso, Ministério Público para promover responsabilidade civil ou criminal. Relatório não é sentença e não impõe condenação automática. O MP e o Judiciário atuam nas competências próprias com garantias e exame dos elementos.",
+        "lesson": "OP13"
+      },
+      {
+        "id": "OP13-F8",
+        "q": "Como revisar e qual o próximo passo?",
+        "a": "Requisitos de criação, pertinência, deliberação motivada, reserva judicial, garantias e relatório. Não confundir poderes de investigação com toda jurisdição. Próxima aula: processo legislativo e espécies normativas, art. 59.",
+        "lesson": "OP13"
+      }
+    ],
+    "sessions": [
+      {
+        "title": "Sessão 1 · criação, objeto e poderes de investigação",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "title": "Sessão 2 · reserva judicial, garantias e conclusões",
+        "start": 3,
+        "end": 5
+      }
+    ],
+    "practiceMeta": {
+      "questions": 12,
+      "inline": 6,
+      "final": 6,
+      "authoral": 12,
+      "adapted": 0,
+      "cards": 8
+    },
+    "reviewRows": [
+      [
+        "Quais requisitos criam CPI e como fica a minoria?",
+        "Requerimento de 1/3 dos membros, fato determinado e prazo certo. Pode ser de uma Casa ou mista; no conjunto, atender ao apoio em cada Casa. STF, MS 37.760: preenchidos os requisitos, não cabe veto político discricionário da maioria à instalação."
+      ],
+      [
+        "O que significam fato determinado e prazo certo?",
+        "Objeto identificável e duração definida, sem devassa genérica ou investigação eterna. O § 3º não fixa um prazo universal de 120 dias. Medidas precisam guardar pertinência com o objeto e observar as regras aplicáveis."
+      ],
+      [
+        "Como a CPI acessa dados bancários, fiscais e registros telefônicos?",
+        "Nas hipóteses admitidas, por deliberação fundamentada, com necessidade concreta e pertinência ao fato. Motivação acompanha o ato; não é inventada depois. Acesso a registros telefônicos não é interceptação e não libera divulgação arbitrária."
+      ],
+      [
+        "O que está fora do poder próprio da CPI?",
+        "Interceptação de conversas, mandado de busca domiciliar, prisão preventiva/temporária e poder cautelar geral de indisponibilidade de bens ou proibição de sair do país. Reserva de jurisdição deve ser respeitada. Flagrante é hipótese distinta, com requisitos legais."
+      ],
+      [
+        "Que garantias existem no depoimento?",
+        "Não autoincriminação, silêncio protegido, assistência por advogado e comunicação defensiva. Investigado não é testemunha sob compromisso contra si. Testemunha preserva garantias sem receber licença geral para mentir. Não punir exercício legítimo do silêncio."
+      ],
+      [
+        "Comparecimento e resposta são a mesma coisa?",
+        "Não. Condição material, convocação, jurisprudência e ordem judicial importam. Não presumir que toda testemunha pode ignorar convocação nem que investigado pode ser coagido a interrogatório para se autoincriminar."
+      ],
+      [
+        "Qual o destino das conclusões e seu efeito?",
+        "Se for o caso, Ministério Público para promover responsabilidade civil ou criminal. Relatório não é sentença e não impõe condenação automática. O MP e o Judiciário atuam nas competências próprias com garantias e exame dos elementos."
+      ],
+      [
+        "Como revisar e qual o próximo passo?",
+        "Requisitos de criação, pertinência, deliberação motivada, reserva judicial, garantias e relatório. Não confundir poderes de investigação com toda jurisdição. Próxima aula: processo legislativo e espécies normativas, art. 59."
+      ]
+    ]
+  },
+  "questions": [
+    {
+      "id": "OP13-A01",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP13",
+      "unit": 0,
+      "q": "Os requisitos constitucionais de criação de CPI são:",
+      "o": [
+        "maioria absoluta, assunto inteiramente genérico e duração ilimitada.",
+        "requerimento de um terço dos membros, fato determinado e prazo certo.",
+        "requerimento de um décimo dos presentes e autorização pessoal do investigado.",
+        "apenas vontade do Presidente da Casa, sem objeto definido."
+      ],
+      "a": 1,
+      "w": [
+        "Quórum, objeto e duração foram alterados.",
+        "Correta. A alternativa conserva os três requisitos cumulativos.",
+        "Fração, base e autorização não constam da regra.",
+        "Não é poder pessoal sem os requisitos."
+      ],
+      "e": "O § 3º reúne apoio, objeto e tempo.",
+      "i": "O § 3º reúne apoio, objeto e tempo.",
+      "p": "Não confunda 1/3 com o recurso de 1/10.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 13 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP13-A02",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP13",
+      "unit": 1,
+      "q": "Quanto a fato determinado e prazo certo:",
+      "o": [
+        "permitem investigar qualquer assunto para sempre.",
+        "significam que a Constituição fixa sempre 120 dias para toda CPI.",
+        "exigem objeto identificável e duração definida, sem presumir culpa ou permitir devassa sem pertinência.",
+        "dispensam justificar qualquer medida que restrinja direitos."
+      ],
+      "a": 2,
+      "w": [
+        "Isso elimina os requisitos.",
+        "O § 3º não contém esse prazo universal.",
+        "Correta. A alternativa preserva delimitação e finalidade investigatória.",
+        "Medidas restritivas exigem fundamento e respeito aos limites."
+      ],
+      "e": "Delimitar investigação não equivale a concluir antecipadamente a culpa.",
+      "i": "Delimitar investigação não equivale a concluir antecipadamente a culpa.",
+      "p": "Não invente número universal no texto.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 13 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP13-A03",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP13",
+      "unit": 2,
+      "q": "Sobre dados bancários, fiscais e registros telefônicos, a CPI federal:",
+      "o": [
+        "pode devassar qualquer pessoa por simples vontade pessoal do relator.",
+        "só precisa apresentar fundamentos depois de ser acionada judicialmente.",
+        "pode usar todo dado legitimamente obtido para exposição arbitrária.",
+        "pode determinar acesso nas hipóteses admitidas, com deliberação fundamentada e pertinência ao fato, distinguindo registros de interceptação."
+      ],
+      "a": 3,
+      "w": [
+        "Não existe poder pessoal irrestrito.",
+        "A motivação precisa acompanhar a deliberação.",
+        "Acesso não autoriza publicidade arbitrária.",
+        "Correta. A alternativa preserva poder, condições e distinção."
+      ],
+      "e": "O poder de acesso não dispensa motivação, pertinência e garantias.",
+      "i": "O poder de acesso não dispensa motivação, pertinência e garantias.",
+      "p": "Não confunda registros com conteúdo captado.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 13 · fixação",
+      "source": "https://www.stf.jus.br/arquivo/informativo/documento/informativo163.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP13-A04",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP13",
+      "unit": 3,
+      "q": "A reserva de jurisdição impede que a CPI, por conta própria:",
+      "o": [
+        "decrete prisão preventiva ou ordene interceptação telefônica.",
+        "realize qualquer diligência lícita pertinente ao objeto.",
+        "receba documentos de órgãos públicos nas condições legais.",
+        "apresente conclusões de investigação."
+      ],
+      "a": 0,
+      "w": [
+        "Correta. São medidas que não integram o poder próprio da comissão.",
+        "Diligência lícita não é universalmente vedada.",
+        "Obtenção lícita de documentos pode integrar a investigação.",
+        "Concluir é parte do trabalho investigatório."
+      ],
+      "e": "Poder de investigar não é toda competência judicial.",
+      "i": "Poder de investigar não é toda competência judicial.",
+      "p": "Prisão preventiva não é flagrante.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 13 · fixação",
+      "source": "https://www.stf.jus.br/arquivo/informativo/documento/informativo151.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP13-A05",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP13",
+      "unit": 4,
+      "q": "Diante de pergunta que pode incriminar o depoente, o exercício legítimo do silêncio:",
+      "o": [
+        "equivale automaticamente a confissão.",
+        "autoriza CPI a decretar prisão preventiva para fazê-lo responder.",
+        "deve ser respeitado, assim como a assistência defensiva, sem punição pelo exercício da garantia.",
+        "permite concluir que toda testemunha pode mentir livremente sobre qualquer fato."
+      ],
+      "a": 2,
+      "w": [
+        "O direito não presume culpa.",
+        "A CPI não decreta preventiva e não pode coagir autoincriminação.",
+        "Correta. A alternativa preserva a garantia e sua finalidade.",
+        "Proteção não é licença geral para mentira."
+      ],
+      "e": "Não autoincriminação e defesa também limitam o inquérito parlamentar.",
+      "i": "Não autoincriminação e defesa também limitam o inquérito parlamentar.",
+      "p": "Silêncio protegido não é confissão.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 13 · fixação",
+      "source": "https://noticias.stf.jus.br/postsnoticias/ministro-fachin-assegura-direito-ao-silencio-a-jose-ricardo-santana-na-cpi/",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP13-A06",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP13",
+      "unit": 5,
+      "q": "As conclusões da CPI, conforme o § 3º:",
+      "o": [
+        "são sentença criminal definitiva da própria comissão.",
+        "serão, se for o caso, encaminhadas ao Ministério Público para promover responsabilidade civil ou criminal.",
+        "dispensam o exame do MP e condenam automaticamente todos os citados.",
+        "só podem ser encaminhadas ao Tribunal de Contas, excluído o MP."
+      ],
+      "a": 1,
+      "w": [
+        "CPI não é tribunal condenatório.",
+        "Correta. A alternativa conserva condição, destinatário e esferas.",
+        "Relatório não substitui processo e atribuições competentes.",
+        "O destinatário constitucional expresso é o MP."
+      ],
+      "e": "Encaminhar conclusões não é aplicar pena.",
+      "i": "Encaminhar conclusões não é aplicar pena.",
+      "p": "Não apague civil nem se for o caso.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 13 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP13-A07",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP13",
+      "unit": 0,
+      "q": "Preenchidos os requisitos constitucionais, segundo o STF no MS 37.760:",
+      "o": [
+        "a maioria pode vetar a instalação por mera inconveniência política.",
+        "o Presidente da Casa pode recusar livremente por discordar do objeto politicamente.",
+        "o direito da minoria elimina a exigência de fato e prazo.",
+        "a criação não se submete a veto político discricionário da Presidência ou maioria por conveniência."
+      ],
+      "a": 3,
+      "w": [
+        "O precedente protege a minoria nessa hipótese.",
+        "A discricionariedade política não substitui os requisitos.",
+        "Os três requisitos permanecem.",
+        "Correta. A alternativa preserva o direito da minoria com seus pressupostos."
+      ],
+      "e": "Atendidos os requisitos, não cabe veto de conveniência à fiscalização.",
+      "i": "Atendidos os requisitos, não cabe veto de conveniência à fiscalização.",
+      "p": "Proteção da minoria não apaga os requisitos.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 13 · treino final",
+      "source": "https://www.stf.jus.br/arquivo/informativo/documento/informativo1013.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP13-A08",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP13",
+      "unit": 0,
+      "q": "No Senado de 81 membros, um terço exigido para requerer CPI corresponde a:",
+      "o": [
+        "27 membros, tomando a composição como base.",
+        "10% dos presentes em qualquer sessão.",
+        "41 votos, porque maioria absoluta e um terço são idênticos.",
+        "54 votos em toda hipótese de criação."
+      ],
+      "a": 0,
+      "w": [
+        "Correta. Um terço de 81 é 27.",
+        "A fração e a base foram trocadas.",
+        "41 é maioria absoluta, não um terço.",
+        "54 corresponde a dois terços de 81."
+      ],
+      "e": "Fração e base devem ser preservadas.",
+      "i": "Fração e base devem ser preservadas.",
+      "p": "Não use o quórum de outra decisão.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 13 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP13-A09",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP13",
+      "unit": 2,
+      "q": "Requisitar registros de chamadas e captar conteúdo de conversas em andamento:",
+      "o": [
+        "são medidas idênticas e ambas podem ser feitas livremente pelo relator.",
+        "são medidas distintas; a possibilidade de acesso a registros pela CPI não lhe transfere poder para ordenar interceptação.",
+        "dispensam motivação em qualquer circunstância.",
+        "são sempre aprovação de lei pela comissão."
+      ],
+      "a": 1,
+      "w": [
+        "Natureza e condições foram confundidas.",
+        "Correta. A alternativa distingue dados e interceptação.",
+        "Não se elimina a exigência de fundamentos.",
+        "São instrumentos investigatórios, não deliberação legislativa sobre lei."
+      ],
+      "e": "O conteúdo protegido da comunicação não se confunde com seus registros.",
+      "i": "O conteúdo protegido da comunicação não se confunde com seus registros.",
+      "p": "Leia o que a medida efetivamente faz.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 13 · treino final",
+      "source": "https://www.stf.jus.br/arquivo/informativo/documento/informativo163.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP13-A10",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP13",
+      "unit": 3,
+      "q": "Uma CPI quer ordenar bloqueio geral de bens e proibir pessoa de sair do país como cautelares próprias. No recorte estudado:",
+      "o": [
+        "basta alegar que possui todos os poderes de juiz.",
+        "o Presidente da CPI tem jurisdição irrestrita sobre a vida dos investigados.",
+        "poderes de investigação não equivalem ao poder judicial geral de cautela para impor essas restrições.",
+        "a vontade do relator substitui toda decisão competente."
+      ],
+      "a": 2,
+      "w": [
+        "O texto não transfere toda jurisdição.",
+        "Não existe esse poder pessoal.",
+        "Correta. A alternativa preserva o limite da competência.",
+        "Vontade pessoal não é fundamento suficiente."
+      ],
+      "e": "Reserva judicial e competências próprias limitam a investigação.",
+      "i": "Reserva judicial e competências próprias limitam a investigação.",
+      "p": "Não transforme apurar em impor qualquer cautelar.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 13 · treino final",
+      "source": "https://www.stf.jus.br/arquivo/informativo/documento/informativo151.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP13-A11",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP13",
+      "unit": 4,
+      "q": "Ao ser ouvido por CPI, o investigado:",
+      "o": [
+        "não deve ser submetido a compromisso de testemunha contra si e conserva garantias contra autoincriminação e assistência por advogado.",
+        "perde todos os direitos porque não está diante de tribunal.",
+        "pode ser preso preventivamente pela comissão apenas por consultar advogado.",
+        "deve confessar para poder receber assistência defensiva."
+      ],
+      "a": 0,
+      "w": [
+        "Correta. A alternativa preserva condição e garantias.",
+        "Garantias constitucionais também incidem na investigação.",
+        "A CPI não decreta preventiva e não pode punir a defesa legítima.",
+        "Defesa não depende de confissão."
+      ],
+      "e": "A condição material importa, não apenas o nome atribuído na convocação.",
+      "i": "A condição material importa, não apenas o nome atribuído na convocação.",
+      "p": "Investigar não autoriza retirar defesa.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 13 · treino final",
+      "source": "https://noticias.stf.jus.br/postsnoticias/ministro-fachin-assegura-direito-ao-silencio-a-jose-ricardo-santana-na-cpi/",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP13-A12",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP13",
+      "unit": 5,
+      "q": "O envio de relatório ao Ministério Público:",
+      "o": [
+        "obriga condenação judicial sem processo.",
+        "transforma CPI em órgão jurisdicional permanente.",
+        "dispensa a verificação dos elementos de prova pelos órgãos competentes.",
+        "integra o encaminhamento das conclusões, se for o caso, sem substituir a atuação própria do MP e o processo cabível."
+      ],
+      "a": 3,
+      "w": [
+        "Relatório não é sentença nem dispensa processo.",
+        "A comissão continua sendo parlamentar de investigação.",
+        "Os elementos continuam sujeitos a exame.",
+        "Correta. A alternativa distingue encaminhamento e responsabilização."
+      ],
+      "e": "O relatório pode apontar indícios, mas não condena automaticamente.",
+      "i": "O relatório pode apontar indícios, mas não condena automaticamente.",
+      "p": "Separar investigar, encaminhar e julgar.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral · Organização dos Poderes · Aula 13 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "format": "mc",
+      "stage": "final"
+    }
+  ],
+  "sources": [
+    {
+      "id": "op13_cf",
+      "title": "Constituição Federal — art. 58, § 3º; garantias do art. 5º",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "note": "Corte de 29/09/2026; conferência em 24/11/2026. Recorte do tema Poder Legislativo do edital utilizado."
+    },
+    {
+      "id": "op13_camara",
+      "title": "Câmara dos Deputados — Constituição atualizada: CPI e conclusões ao MP",
+      "url": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "note": "Cotejo oficial da redação constitucional. Requisitos, poderes e garantias não se confundem com sentença ou poder judicial geral."
+    },
+    {
+      "id": "op13_lei",
+      "title": "Lei 1.579/1952 — disciplina das Comissões Parlamentares de Inquérito",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l1579.htm",
+      "note": "Apoio legal identificado, especialmente arts. 1º e 2º, sem inserir prazo universal inexistente no § 3º da Constituição."
+    },
+    {
+      "id": "op13_minoria",
+      "title": "STF — Informativo 1.013, MS 37.760 MC-Ref, julgamento de 14/04/2021",
+      "url": "https://www.stf.jus.br/arquivo/informativo/documento/informativo1013.htm",
+      "note": "Direito das minorias e requisitos constitucionais para instalação. Não depende de veto político discricionário quando atendidas as exigências."
+    },
+    {
+      "id": "op13_sigilo",
+      "title": "STF — Informativo 163, transcrição do MS 23.452: dados sigilosos e fundamentação",
+      "url": "https://www.stf.jus.br/arquivo/informativo/documento/informativo163.htm",
+      "note": "Acesso a dados nas hipóteses admitidas; motivação contemporânea; distinguir registros telefônicos de interceptação de conversas."
+    },
+    {
+      "id": "op13_reserva",
+      "title": "STF — Informativo 151, MS 23.452: reserva de jurisdição e limites",
+      "url": "https://www.stf.jus.br/arquivo/informativo/documento/informativo151.htm",
+      "note": "Apoio à distinção entre poderes investigatórios e medidas judiciais reservadas, inclusive cautelares e restrições patrimoniais."
+    },
+    {
+      "id": "op13_silencio",
+      "title": "STF — HC 205.779, decisão divulgada em 25/08/2021: não autoincriminação e defesa",
+      "url": "https://noticias.stf.jus.br/postsnoticias/ministro-fachin-assegura-direito-ao-silencio-a-jose-ricardo-santana-na-cpi/",
+      "note": "Garantias do depoente, condição de investigado ou testemunha e assistência por advogado. Não se generaliza dever de comparecimento ou silêncio a todo caso sem examinar o fundamento."
+    }
+  ]
+}

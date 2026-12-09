@@ -51,7 +51,7 @@ for (const file of ['app/public/index.html','app/private/app.html']) {
  const marker='applyTheme();render();';
  const at=html.lastIndexOf(marker);
  if(at<0)throw new Error('Ponto de inicialização não encontrado em '+file);
- await writeFile(file,html.slice(0,at)+script+'\\n'+html.slice(at));
+ await writeFile(file,html.slice(0,at)+script+'\n'+html.slice(at));
 }
 execFileSync(process.execPath,['--test','patches/routes.test.mjs'],{stdio:'inherit'});
 console.log('Rotas amigáveis instaladas nos documentos público e privado.');

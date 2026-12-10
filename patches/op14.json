@@ -1,0 +1,867 @@
+{
+  "lesson": {
+    "id": "OP14",
+    "topic": "DC4",
+    "number": 14,
+    "title": "Processo legislativo: espécies normativas — art. 59",
+    "goal": "Reconhecer as sete espécies normativas, diferenciar lei complementar de ordinária e medida provisória de lei delegada, e saber para que servem emendas, decretos legislativos e resoluções.",
+    "minutes": 100,
+    "units": [
+      {
+        "key": "OP14-U1",
+        "title": "O que são as espécies normativas",
+        "refs": [],
+        "lawParts": {},
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 59",
+            "text": "Art. 59. O processo legislativo compreende a elaboração de: I - emendas à Constituição; II - leis complementares; III - leis ordinárias; IV - leis delegadas; V - medidas provisórias; VI - decretos legislativos; VII - resoluções.\nParágrafo único. Lei complementar disporá sobre a elaboração, redação, alteração e consolidação das leis."
+          }
+        ],
+        "explain": [
+          "Esta aula pertence ao item 4 do edital de Soldado, **Organização dos Poderes: Poder Legislativo**. Fazer normas é a função principal desse Poder.",
+          "**Em outras palavras:** processo legislativo é o caminho para criar normas. **Espécie normativa** é o tipo de norma que sai desse caminho.",
+          "São **sete**. Para memorizar: **E**mendas, leis **C**omplementares, leis **O**rdinárias, leis **D**elegadas, **M**edidas provisórias, **D**ecretos legislativos e **R**esoluções.",
+          "**Fora da lista:** decreto do Presidente ou do Governador, portaria e instrução normativa. São atos do Poder Executivo ou da administração, não espécies do art. 59."
+        ],
+        "blocks": [],
+        "cases": [
+          {
+            "title": "Exemplo prático",
+            "text": "O comandante de um batalhão publica uma portaria sobre a escala de serviço.",
+            "answer": "A portaria organiza o serviço interno. Ela **não** é espécie normativa do art. 59."
+          }
+        ],
+        "traps": [
+          "Incluir decreto do Executivo ou portaria no art. 59.",
+          "Trocar decreto legislativo por decreto presidencial."
+        ],
+        "tips": [
+          "**São 7 espécies. Decreto do Presidente não está entre elas.**"
+        ],
+        "sources": [
+          "op14_cf"
+        ],
+        "quiz": [
+          "OP14-A01"
+        ]
+      },
+      {
+        "key": "OP14-U2",
+        "title": "Lei complementar e lei ordinária",
+        "refs": [],
+        "lawParts": {},
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 69",
+            "text": "Art. 69. As leis complementares serão aprovadas por maioria absoluta."
+          },
+          {
+            "title": "Lei seca | art. 47",
+            "text": "Art. 47. Salvo disposição constitucional em contrário, as deliberações de cada Casa e de suas Comissões serão tomadas por maioria dos votos, presente a maioria absoluta de seus membros."
+          }
+        ],
+        "explain": [
+          "**Lei ordinária** é a lei comum. Quando a Constituição diz apenas \"a lei disporá\", em regra está falando dela. É aprovada por **maioria simples**: mais votos a favor que contra, desde que esteja presente a maioria absoluta dos membros.",
+          "**Lei complementar** é usada só nos assuntos que a Constituição **reservou expressamente** a ela. Exige **maioria absoluta**: mais da metade de **todos** os membros. Na Câmara (513), são 257 votos; no Senado (81), 41.",
+          "**Não há hierarquia** entre elas, segundo o entendimento que prevalece no STF (RE 377.457). A diferença está no **assunto** e no **quórum** (número mínimo para aprovar). A Constituição está acima das duas."
+        ],
+        "blocks": [
+          {
+            "t": "table",
+            "head": [
+              "Ponto",
+              "Lei ordinária",
+              "Lei complementar"
+            ],
+            "rows": [
+              [
+                "Assunto",
+                "Regra geral",
+                "Só o reservado pela Constituição"
+              ],
+              [
+                "Aprovação",
+                "Maioria simples (art. 47)",
+                "Maioria absoluta (art. 69)"
+              ],
+              [
+                "Hierarquia entre si",
+                "Não há",
+                "Não há"
+              ]
+            ]
+          }
+        ],
+        "cases": [
+          {
+            "title": "Exemplo prático",
+            "text": "No Senado, estão presentes 50 senadores. Um projeto recebe 30 votos a favor e 20 contra.",
+            "answer": "Se for **lei ordinária**, está aprovado nessa votação. Se for **lei complementar**, não: faltaram votos para chegar a 41."
+          }
+        ],
+        "traps": [
+          "Dizer que lei complementar é superior à lei ordinária.",
+          "Calcular maioria absoluta sobre os presentes.",
+          "Dizer que lei complementar pode ser exigida de forma implícita para qualquer assunto importante."
+        ],
+        "tips": [
+          "**Complementar: assunto reservado + maioria absoluta. Ordinária: regra geral + maioria simples.**"
+        ],
+        "sources": [
+          "op14_cf",
+          "op14_stf"
+        ],
+        "quiz": [
+          "OP14-A02"
+        ]
+      },
+      {
+        "key": "OP14-U3",
+        "title": "Emenda à Constituição",
+        "refs": [],
+        "lawParts": {},
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 60, § 2º",
+            "text": "§ 2º A proposta será discutida e votada em cada Casa do Congresso Nacional, em dois turnos, considerando-se aprovada se obtiver, em ambos, três quintos dos votos dos respectivos membros."
+          }
+        ],
+        "explain": [
+          "**Emenda constitucional** é a norma que **muda o texto da Constituição**: acrescenta, altera ou retira regras. Depois de aprovada, passa a ter força de Constituição.",
+          "**Na prática:** é muito mais difícil aprová-la. São **dois turnos** em cada Casa, com **três quintos** dos membros em cada votação (308 Deputados e 49 Senadores).",
+          "Quem promulga (declara que a norma existe e deve ser cumprida) são as **Mesas da Câmara e do Senado**. Não há sanção nem veto do Presidente. Quem pode propor, os limites e o passo a passo ficam para a aula própria."
+        ],
+        "blocks": [],
+        "cases": [
+          {
+            "title": "Exemplo prático",
+            "text": "Um projeto de lei ordinária tenta mudar uma regra escrita na própria Constituição.",
+            "answer": "Não pode. Para mudar o texto constitucional é preciso **emenda**."
+          }
+        ],
+        "traps": [
+          "Dizer que o Presidente sanciona emenda.",
+          "Trocar três quintos por maioria absoluta ou dois terços."
+        ],
+        "tips": [
+          "**PEC: 2 Casas, 2 turnos, 3/5, sem sanção.**"
+        ],
+        "sources": [
+          "op14_cf"
+        ],
+        "quiz": [
+          "OP14-A03"
+        ]
+      },
+      {
+        "key": "OP14-U4",
+        "title": "Medida provisória",
+        "refs": [],
+        "lawParts": {},
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 62, caput",
+            "text": "Art. 62. Em caso de relevância e urgência, o Presidente da República poderá adotar medidas provisórias, com força de lei, devendo submetê-las de imediato ao Congresso Nacional."
+          }
+        ],
+        "explain": [
+          "**Medida provisória (MP)** é um ato do **Presidente** que já **vale como lei desde a publicação**, mas precisa ser examinado pelo Congresso. Exige **relevância e urgência**, as duas juntas.",
+          "**Prazo:** 60 dias, prorrogáveis uma vez por mais 60. O prazo fica suspenso no recesso. Se não virar lei no prazo, a MP **perde a eficácia desde a edição**, e o Congresso disciplina por **decreto legislativo** os efeitos que ela produziu (§§ 3º, 4º e 11 do art. 62).",
+          "**Alguns assuntos proibidos** (art. 62, § 1º): nacionalidade, cidadania, direitos políticos, direito eleitoral, direito **penal**, processual penal e processual civil, e matéria **reservada a lei complementar**. Há outras vedações no mesmo parágrafo."
+        ],
+        "blocks": [],
+        "cases": [
+          {
+            "title": "Exemplo prático",
+            "text": "Diante de uma onda de crimes, o Presidente pensa em criar um novo crime por medida provisória.",
+            "answer": "Não pode. **MP não trata de direito penal**, mesmo que o caso pareça urgente."
+          }
+        ],
+        "traps": [
+          "Dizer que a MP só vale depois de aprovada.",
+          "Trocar \"relevância e urgência\" por \"relevância ou urgência\".",
+          "Permitir MP em matéria de lei complementar ou penal."
+        ],
+        "tips": [
+          "**MP: Presidente, relevância E urgência, força de lei imediata, 60 + 60 dias.**"
+        ],
+        "sources": [
+          "op14_cf"
+        ],
+        "quiz": [
+          "OP14-A04"
+        ]
+      },
+      {
+        "key": "OP14-U5",
+        "title": "Lei delegada",
+        "refs": [],
+        "lawParts": {},
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 68, caput e § 2º",
+            "text": "Art. 68. As leis delegadas serão elaboradas pelo Presidente da República, que deverá solicitar a delegação ao Congresso Nacional.\n§ 2º A delegação ao Presidente da República terá a forma de resolução do Congresso Nacional, que especificará seu conteúdo e os termos de seu exercício."
+          }
+        ],
+        "explain": [
+          "**Traduzindo:** o Presidente **pede licença** ao Congresso para fazer uma lei. O Congresso autoriza por **resolução**, dizendo o assunto e os limites.",
+          "**Não se delega** (art. 68, § 1º): competências exclusivas do Congresso e privativas da Câmara ou do Senado; matéria de lei complementar; organização do Judiciário e do Ministério Público; nacionalidade, cidadania, direitos individuais, políticos e eleitorais; planos plurianuais, diretrizes orçamentárias e orçamentos.",
+          "Se o Presidente passar dos limites, o Congresso pode **sustar** (suspender) a parte que exagerou (art. 49, V)."
+        ],
+        "blocks": [
+          {
+            "t": "table",
+            "head": [
+              "Ponto",
+              "Medida provisória",
+              "Lei delegada"
+            ],
+            "rows": [
+              [
+                "Pede autorização antes?",
+                "Não",
+                "Sim"
+              ],
+              [
+                "Requisito",
+                "Relevância e urgência",
+                "Delegação por resolução"
+              ],
+              [
+                "Quem elabora",
+                "Presidente",
+                "Presidente"
+              ]
+            ]
+          }
+        ],
+        "cases": [
+          {
+            "title": "Exemplo prático",
+            "text": "O Congresso autoriza o Presidente a legislar sobre um tema, mas ele inclui outro assunto no texto.",
+            "answer": "O Congresso pode sustar o que **ultrapassou a delegação**."
+          }
+        ],
+        "traps": [
+          "Trocar a resolução por decreto legislativo na delegação.",
+          "Dizer que o Presidente delega a si mesmo.",
+          "Permitir lei delegada sobre direitos individuais."
+        ],
+        "tips": [
+          "**Delegada: o Presidente pede; o Congresso autoriza por RESOLUÇÃO.**"
+        ],
+        "sources": [
+          "op14_cf"
+        ],
+        "quiz": [
+          "OP14-A05"
+        ]
+      },
+      {
+        "key": "OP14-U6",
+        "title": "Decreto legislativo e resolução",
+        "refs": [],
+        "lawParts": {},
+        "supportLaw": [
+          {
+            "title": "Lei seca | art. 49, caput e V",
+            "text": "Art. 49. É da competência exclusiva do Congresso Nacional: [...] V - sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa;"
+          }
+        ],
+        "explain": [
+          "**Decreto legislativo** é, em regra, usado nas **competências exclusivas do Congresso** (art. 49), como aprovar tratados internacionais. Também regula os efeitos de MP rejeitada ou que perdeu a eficácia.",
+          "**Resolução** é usada, em regra, nas **competências privativas da Câmara e do Senado** (arts. 51 e 52), e também pelo Congresso para **delegar** ao Presidente a lei delegada.",
+          "**Ponto comum:** nas competências dos arts. 49, 51 e 52, **não há sanção nem veto** do Presidente (art. 48, caput)."
+        ],
+        "blocks": [
+          {
+            "t": "table",
+            "head": [
+              "Espécie",
+              "Palavra-chave"
+            ],
+            "rows": [
+              [
+                "Emenda",
+                "Muda a Constituição; 3/5 em 2 turnos"
+              ],
+              [
+                "Lei complementar",
+                "Matéria reservada; maioria absoluta"
+              ],
+              [
+                "Lei ordinária",
+                "Regra geral; maioria simples"
+              ],
+              [
+                "Lei delegada",
+                "Presidente autorizado por resolução"
+              ],
+              [
+                "Medida provisória",
+                "Relevância e urgência; Presidente"
+              ],
+              [
+                "Decreto legislativo",
+                "Competência do Congresso (art. 49)"
+              ],
+              [
+                "Resolução",
+                "Câmara e Senado; delegação"
+              ]
+            ]
+          }
+        ],
+        "cases": [
+          {
+            "title": "Exemplo prático",
+            "text": "O Senado vai tratar de assunto de sua competência privativa do art. 52; o Congresso vai aprovar um tratado.",
+            "answer": "Em regra, o Senado usa **resolução**. O Congresso usa **decreto legislativo**."
+          }
+        ],
+        "traps": [
+          "Confundir decreto legislativo (Congresso) com decreto (Chefe do Executivo).",
+          "Exigir sanção presidencial."
+        ],
+        "tips": [
+          "**Art. 49: decreto legislativo. Arts. 51 e 52: resolução. Sem sanção.**"
+        ],
+        "sources": [
+          "op14_cf"
+        ],
+        "quiz": [
+          "OP14-A06"
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "id": "OP14-F1",
+        "q": "Quais são as 7 espécies do art. 59?",
+        "a": "Emendas, leis complementares, ordinárias e delegadas, medidas provisórias, decretos legislativos e resoluções.",
+        "lesson": "OP14"
+      },
+      {
+        "id": "OP14-F2",
+        "q": "Qual a diferença entre lei complementar e ordinária?",
+        "a": "Matéria e quórum. Complementar: assunto reservado e maioria absoluta. Ordinária: regra geral e maioria simples.",
+        "lesson": "OP14"
+      },
+      {
+        "id": "OP14-F3",
+        "q": "Há hierarquia entre lei complementar e ordinária?",
+        "a": "Não, segundo o entendimento que prevalece no STF.",
+        "lesson": "OP14"
+      },
+      {
+        "id": "OP14-F4",
+        "q": "Como se aprova uma emenda?",
+        "a": "Duas Casas, dois turnos, três quintos dos membros. Sem sanção.",
+        "lesson": "OP14"
+      },
+      {
+        "id": "OP14-F5",
+        "q": "Quais os requisitos da MP?",
+        "a": "Relevância e urgência.",
+        "lesson": "OP14"
+      },
+      {
+        "id": "OP14-F6",
+        "q": "Qual o prazo da MP?",
+        "a": "60 dias, prorrogáveis uma vez por mais 60.",
+        "lesson": "OP14"
+      },
+      {
+        "id": "OP14-F7",
+        "q": "Quem autoriza a lei delegada e como?",
+        "a": "O Congresso Nacional, por resolução.",
+        "lesson": "OP14"
+      },
+      {
+        "id": "OP14-F8",
+        "q": "Decreto legislativo ou resolução?",
+        "a": "Em regra: art. 49, decreto legislativo; arts. 51 e 52, resolução.",
+        "lesson": "OP14"
+      }
+    ],
+    "sessions": [
+      {
+        "title": "Sessão 1 · espécies, leis e emenda",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "title": "Sessão 2 · MP, delegada, decretos e resoluções",
+        "start": 3,
+        "end": 5
+      }
+    ],
+    "practiceMeta": {
+      "questions": 12,
+      "inline": 6,
+      "final": 6,
+      "authoral": 12,
+      "adapted": 0,
+      "cards": 8
+    },
+    "reviewRows": [
+      [
+        "Quais são as 7 espécies do art. 59?",
+        "Emendas, leis complementares, ordinárias e delegadas, medidas provisórias, decretos legislativos e resoluções."
+      ],
+      [
+        "Qual a diferença entre lei complementar e ordinária?",
+        "Matéria e quórum. Complementar: assunto reservado e maioria absoluta. Ordinária: regra geral e maioria simples."
+      ],
+      [
+        "Há hierarquia entre lei complementar e ordinária?",
+        "Não, segundo o entendimento que prevalece no STF."
+      ],
+      [
+        "Como se aprova uma emenda?",
+        "Duas Casas, dois turnos, três quintos dos membros. Sem sanção."
+      ],
+      [
+        "Quais os requisitos da MP?",
+        "Relevância e urgência."
+      ],
+      [
+        "Qual o prazo da MP?",
+        "60 dias, prorrogáveis uma vez por mais 60."
+      ],
+      [
+        "Quem autoriza a lei delegada e como?",
+        "O Congresso Nacional, por resolução."
+      ],
+      [
+        "Decreto legislativo ou resolução?",
+        "Em regra: art. 49, decreto legislativo; arts. 51 e 52, resolução."
+      ]
+    ]
+  },
+  "questions": [
+    {
+      "id": "OP14-A01",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP14",
+      "unit": 0,
+      "q": "Assinale a alternativa que apresenta uma espécie normativa prevista no art. 59 da Constituição.",
+      "o": [
+        "Portaria ministerial.",
+        "Decreto regulamentar.",
+        "Resolução.",
+        "Instrução normativa.",
+        "Ordem de serviço."
+      ],
+      "a": 2,
+      "w": [
+        "É ato administrativo.",
+        "É ato do Chefe do Executivo, fora da lista.",
+        "Correta. Está no inciso VII.",
+        "É ato administrativo.",
+        "É ato interno da administração."
+      ],
+      "e": "Fundamento: art. 59, VII.",
+      "i": "Fundamento: art. 59, VII.",
+      "p": "Atos do Executivo parecidos no nome não entram na lista.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 14 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP14-A02",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP14",
+      "unit": 1,
+      "q": "Sobre leis complementares e ordinárias, é correto afirmar que",
+      "o": [
+        "a lei complementar é hierarquicamente superior à ordinária.",
+        "ambas exigem maioria absoluta.",
+        "a lei ordinária só trata de matéria expressamente reservada.",
+        "a lei complementar exige maioria absoluta e trata de matéria reservada pela Constituição.",
+        "a maioria absoluta é calculada sobre os parlamentares presentes."
+      ],
+      "a": 3,
+      "w": [
+        "Não há hierarquia entre elas.",
+        "A ordinária segue, em regra, a maioria simples.",
+        "A reserva expressa caracteriza a complementar.",
+        "Correta. Reúne os dois traços da lei complementar.",
+        "Calcula-se sobre o total de membros."
+      ],
+      "e": "Fundamento: arts. 47 e 69.",
+      "i": "Fundamento: arts. 47 e 69.",
+      "p": "Diferença é de matéria e quórum, não de hierarquia.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 14 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP14-A03",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP14",
+      "unit": 2,
+      "q": "Uma proposta de emenda à Constituição é aprovada quando obtém, em cada Casa,",
+      "o": [
+        "maioria simples, em um turno.",
+        "maioria absoluta, em dois turnos.",
+        "três quintos dos votos dos respectivos membros, em dois turnos.",
+        "dois terços dos presentes, em dois turnos.",
+        "três quintos dos presentes, em um turno."
+      ],
+      "a": 2,
+      "w": [
+        "Quórum e turnos errados.",
+        "Quórum errado.",
+        "Correta. Repete o art. 60, § 2º.",
+        "Fração e base erradas.",
+        "Base e turnos errados."
+      ],
+      "e": "Fundamento: art. 60, § 2º.",
+      "i": "Fundamento: art. 60, § 2º.",
+      "p": "Três quintos dos MEMBROS, nos dois turnos.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 14 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP14-A04",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP14",
+      "unit": 3,
+      "q": "Em caso de relevância e urgência, o Presidente da República poderá adotar medida provisória, que",
+      "o": [
+        "só produz efeitos após aprovação do Congresso.",
+        "tem força de lei e deve ser submetida de imediato ao Congresso Nacional.",
+        "tem força de emenda constitucional.",
+        "depende de delegação prévia por resolução.",
+        "é submetida apenas ao Senado Federal."
+      ],
+      "a": 1,
+      "w": [
+        "Produz efeitos desde a edição.",
+        "Correta. Repete o art. 62.",
+        "Tem força de lei, não de emenda.",
+        "Delegação é da lei delegada.",
+        "Vai ao Congresso Nacional."
+      ],
+      "e": "Fundamento: art. 62, caput.",
+      "i": "Fundamento: art. 62, caput.",
+      "p": "Não misture MP com lei delegada.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 14 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP14-A05",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP14",
+      "unit": 4,
+      "q": "A delegação ao Presidente da República para elaborar lei delegada terá a forma de",
+      "o": [
+        "decreto legislativo do Congresso Nacional.",
+        "lei complementar.",
+        "resolução do Congresso Nacional.",
+        "resolução apenas da Câmara dos Deputados.",
+        "decreto do próprio Presidente."
+      ],
+      "a": 2,
+      "w": [
+        "A Constituição indica resolução.",
+        "Não é lei.",
+        "Correta. Repete o art. 68, § 2º.",
+        "É ato do Congresso, não de uma só Casa.",
+        "Ninguém delega a si mesmo."
+      ],
+      "e": "Fundamento: art. 68, § 2º.",
+      "i": "Fundamento: art. 68, § 2º.",
+      "p": "Troca clássica: resolução por decreto legislativo.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 14 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP14-A06",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP14",
+      "unit": 5,
+      "q": "Se um ato normativo do Poder Executivo ultrapassar os limites da delegação legislativa,",
+      "o": [
+        "o Congresso Nacional pode sustá-lo.",
+        "apenas o próprio Presidente pode suspendê-lo.",
+        "o Senado deve sancioná-lo.",
+        "o ato se transforma em emenda.",
+        "nenhum controle parlamentar é possível."
+      ],
+      "a": 0,
+      "w": [
+        "Correta. É competência exclusiva do Congresso.",
+        "A Constituição dá esse poder ao Congresso.",
+        "O Senado não sanciona atos.",
+        "Não existe essa transformação.",
+        "O art. 49, V, prevê o controle."
+      ],
+      "e": "Fundamento: art. 49, V.",
+      "i": "Fundamento: art. 49, V.",
+      "p": "Sustar é suspender o excesso.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 14 · fixação",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP14-A07",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP14",
+      "unit": 0,
+      "q": "Um estudante listou: emendas à Constituição, leis ordinárias, medidas provisórias, decretos do Governador e resoluções. Qual item NÃO consta do art. 59?",
+      "o": [
+        "Emendas à Constituição.",
+        "Leis ordinárias.",
+        "Medidas provisórias.",
+        "Decretos do Governador.",
+        "Resoluções."
+      ],
+      "a": 3,
+      "w": [
+        "Inciso I.",
+        "Inciso III.",
+        "Inciso V.",
+        "Correta. O art. 59 prevê decretos legislativos, não decretos do Executivo.",
+        "Inciso VII."
+      ],
+      "e": "Fundamento: art. 59.",
+      "i": "Fundamento: art. 59.",
+      "p": "Leia o enunciado: ele pede o que NÃO consta.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 14 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP14-A08",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP14",
+      "unit": 1,
+      "q": "Na Câmara dos Deputados, composta por 513 membros, estão presentes 400. Para aprovar um projeto de lei complementar, são necessários, no mínimo,",
+      "o": [
+        "201 votos.",
+        "257 votos.",
+        "308 votos.",
+        "342 votos.",
+        "129 votos."
+      ],
+      "a": 1,
+      "w": [
+        "Seria mais da metade só dos presentes.",
+        "Correta. Maioria absoluta de 513.",
+        "É três quintos, usado em emenda.",
+        "É dois terços.",
+        "Não corresponde à maioria absoluta."
+      ],
+      "e": "Fundamento: art. 69.",
+      "i": "Fundamento: art. 69.",
+      "p": "O número de presentes não muda a base.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 14 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP14-A09",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP14",
+      "unit": 3,
+      "q": "Segundo a Constituição, é vedada a edição de medida provisória sobre",
+      "o": [
+        "qualquer assunto administrativo.",
+        "direito penal.",
+        "assunto que seja urgente.",
+        "qualquer assunto econômico.",
+        "todo e qualquer direito."
+      ],
+      "a": 1,
+      "w": [
+        "Não há vedação genérica.",
+        "Correta. Vedação do art. 62, § 1º, I, b.",
+        "Urgência é requisito, ao lado da relevância.",
+        "Não há vedação genérica.",
+        "Generalização indevida."
+      ],
+      "e": "Fundamento: art. 62, § 1º, I, b.",
+      "i": "Fundamento: art. 62, § 1º, I, b.",
+      "p": "Desconfie de \"qualquer\" e \"todo\".",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 14 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP14-A10",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP14",
+      "unit": 4,
+      "q": "NÃO pode ser objeto de lei delegada a legislação sobre",
+      "o": [
+        "direitos individuais.",
+        "um tema administrativo não vedado.",
+        "matéria autorizada em resolução e fora das proibições.",
+        "assunto de lei ordinária não excluído pela Constituição.",
+        "tema econômico não excluído pela Constituição."
+      ],
+      "a": 0,
+      "w": [
+        "Correta. Vedação do art. 68, § 1º, II.",
+        "Não está vedado.",
+        "É o caso normal de delegação.",
+        "Pode ser delegado.",
+        "Pode ser delegado."
+      ],
+      "e": "Fundamento: art. 68, § 1º, II.",
+      "i": "Fundamento: art. 68, § 1º, II.",
+      "p": "Direitos individuais, políticos e eleitorais ficam fora.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 14 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP14-A11",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP14",
+      "unit": 5,
+      "q": "Em regra, o Congresso Nacional trata das matérias de sua competência exclusiva, do art. 49, por meio de",
+      "o": [
+        "lei ordinária com sanção.",
+        "medida provisória.",
+        "decreto legislativo, sem sanção presidencial.",
+        "portaria.",
+        "lei delegada."
+      ],
+      "a": 2,
+      "w": [
+        "O art. 48 dispensa a sanção nesses casos.",
+        "MP é do Presidente.",
+        "Correta. É o instrumento usual dessas competências.",
+        "É ato administrativo.",
+        "É elaborada pelo Presidente."
+      ],
+      "e": "Fundamento: arts. 48, caput, 49 e 59, VI.",
+      "i": "Fundamento: arts. 48, caput, 49 e 59, VI.",
+      "p": "Decreto legislativo não é decreto do Presidente.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 14 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP14-A12",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP14",
+      "unit": 3,
+      "q": "Uma medida provisória não foi convertida em lei no prazo constitucional, já considerada a prorrogação. Em regra, ela",
+      "o": [
+        "passa a valer definitivamente.",
+        "é prorrogada sem limite.",
+        "vira lei delegada.",
+        "perde a eficácia desde a edição.",
+        "vira emenda à Constituição."
+      ],
+      "a": 3,
+      "w": [
+        "O silêncio não aprova MP.",
+        "A prorrogação é uma só.",
+        "Não há conversão automática.",
+        "Correta. Art. 62, § 3º, com ressalva dos §§ 11 e 12 sobre relações já constituídas.",
+        "Não há essa conversão."
+      ],
+      "e": "Fundamento: art. 62, § 3º.",
+      "i": "Fundamento: art. 62, § 3º.",
+      "p": "Decurso de prazo não é aprovação.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 14 · treino final",
+      "source": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "format": "mc",
+      "stage": "final"
+    }
+  ],
+  "sources": [
+    {
+      "id": "op14_cf",
+      "title": "Constituição Federal — arts. 47 a 49, 59, 60, 62, 68 e 69",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "note": "Corte de 29/09/2026; conferência em 10/12/2026. Item 4 do edital: Poder Legislativo."
+    },
+    {
+      "id": "op14_stf",
+      "title": "STF — RE 377.457: relação entre lei complementar e lei ordinária",
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=71",
+      "note": "Não há hierarquia formal; a distinção é de matéria reservada."
+    }
+  ]
+}

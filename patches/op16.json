@@ -1,0 +1,768 @@
+{
+  "lesson": {
+    "id": "OP16",
+    "topic": "DC4",
+    "number": 16,
+    "title": "Iniciativa das leis — art. 61",
+    "goal": "Distinguir a iniciativa parlamentar, a reserva presidencial e a iniciativa popular. Calcular os três requisitos do art. 61, § 2º.",
+    "minutes": 100,
+    "units": [
+      {
+        "key": "OP16-U1",
+        "title": "Quem pode começar uma lei?",
+        "refs": [],
+        "lawParts": {},
+        "supportLaw": [
+          {
+            "title": "Lei seca | Art. 61, caput",
+            "text": "Art. 61. A iniciativa das leis complementares e ordinárias cabe a qualquer membro ou comissão da Câmara dos Deputados, do Senado Federal ou do Congresso Nacional, ao Presidente da República, ao Supremo Tribunal Federal, aos Tribunais Superiores, ao Procurador-Geral da República e aos cidadãos, na forma e nos casos previstos nesta Constituição."
+          }
+        ],
+        "explain": [
+          "Na Aula 15, você viu quem pode propor uma mudança na Constituição. Agora imagine que a intenção seja aprovar uma lei federal sem alterar a Constituição. Um deputado precisa reunir um terço dos colegas para começar?",
+          "**Não.** Se o assunto não estiver reservado a outro autor, um deputado federal pode apresentar o projeto sozinho. O mínimo de um terço estudado na aula anterior vale para a via parlamentar da proposta de emenda à Constituição (PEC).",
+          "**Iniciativa** é a competência para colocar formalmente um projeto em tramitação. Um eleitor pode sugerir uma ideia a um deputado. Se o deputado apresentar o projeto em seu nome, a iniciativa formal será parlamentar.",
+          "Leia o fim do artigo. A expressão **na forma e nos casos previstos** limita a lista. O texto abrange tanto as leis ordinárias quanto as complementares. A espécie da lei, sozinha, não revela quem pode iniciar o projeto."
+        ],
+        "blocks": [],
+        "cases": [
+          {
+            "title": "Na prática",
+            "text": "Uma associação sugere a uma senadora uma campanha de conscientização. A senadora assina e apresenta o projeto sobre matéria sem reserva de iniciativa. Quem iniciou o processo?",
+            "answer": "A senadora. A associação foi a fonte da ideia. O projeto entrou na Casa pela iniciativa parlamentar."
+          }
+        ],
+        "traps": [
+          "Exigir um terço para qualquer projeto de lei.",
+          "Confundir a pessoa que deu a ideia com quem apresentou o projeto."
+        ],
+        "tips": [
+          "Identifique primeiro o instrumento. É PEC ou projeto de lei?"
+        ],
+        "sources": [
+          "op16_cf"
+        ],
+        "quiz": [
+          "OP16-A01"
+        ]
+      },
+      {
+        "key": "OP16-U2",
+        "title": "A lista geral e a reserva de iniciativa",
+        "refs": [],
+        "lawParts": {},
+        "supportLaw": [
+          {
+            "title": "Lei seca | Art. 61, § 1º, abertura",
+            "text": "§ 1º São de iniciativa privativa do Presidente da República as leis que:"
+          }
+        ],
+        "explain": [
+          "O primeiro parágrafo muda a pergunta. Em vez de procurar todos os possíveis autores, verifique se a Constituição **reservou aquele assunto** ao Presidente da República.",
+          "Na **iniciativa comum**, diferentes pessoas ou órgãos podem dar início ao procedimento, dentro das suas atribuições. Além de deputados e senadores, o caput menciona comissões da Câmara, do Senado ou do Congresso. Uma comissão é um grupo de parlamentares encarregado de determinados assuntos.",
+          "O caput também cita o Presidente, o Supremo Tribunal Federal (STF), os Tribunais Superiores, o Procurador-Geral da República (PGR) e os cidadãos. A lista não dá ao STF ou ao PGR autorização para propor qualquer matéria.",
+          "Na **iniciativa privativa**, o assunto exige um autor específico. Se outra pessoa iniciar o projeto sem autorização, o problema está na forma como ele nasceu. É o chamado **vício formal de iniciativa**. A competência para apresentar não equivale à de aprovar."
+        ],
+        "blocks": [],
+        "cases": [
+          {
+            "title": "Na prática",
+            "text": "Um deputado apresenta projeto para fixar o efetivo do Exército. A intenção é melhorar a defesa nacional. A finalidade permite que ele inicie o projeto?",
+            "answer": "Não. O § 1º, I, reserva essa iniciativa ao Presidente. A finalidade da proposta não muda a competência."
+          }
+        ],
+        "traps": [
+          "Tratar o caput como autorização sem limites.",
+          "Concluir que quem pode propor pode aprovar sozinho."
+        ],
+        "tips": [
+          "Depois de identificar o instrumento, procure o assunto e só então confira o autor."
+        ],
+        "sources": [
+          "op16_cf"
+        ],
+        "quiz": [
+          "OP16-A02"
+        ]
+      },
+      {
+        "key": "OP16-U3",
+        "title": "Efetivo e carreira nas Forças Armadas",
+        "refs": [],
+        "lawParts": {},
+        "supportLaw": [
+          {
+            "title": "Lei seca | Art. 61, § 1º, I e II, f",
+            "text": "I - fixem ou modifiquem os efetivos das Forças Armadas;\nII - disponham sobre:\nf) militares das Forças Armadas, seu regime jurídico, provimento de cargos, promoções, estabilidade, remuneração, reforma e transferência para a reserva."
+          }
+        ],
+        "explain": [
+          "**Efetivo** é a quantidade de militares prevista para a força. A iniciativa de lei para fixar ou modificar esse número cabe ao Presidente. Fixar é estabelecer a quantidade. Modificar pode significar aumentar ou reduzir.",
+          "A alínea f trata de outro aspecto. Em vez de perguntar quantos militares existem, pergunte quais regras regem sua carreira. **Provimento** é o preenchimento de um cargo. **Promoção** é a passagem para um grau hierárquico superior. Reforma e transferência para a reserva são situações de inatividade militar.",
+          "O art. 142 identifica as Forças Armadas como Marinha, Exército e Aeronáutica. A Polícia Militar de Pernambuco é uma instituição estadual de segurança pública. A palavra **militar** no nome da PMPE não a coloca dentro das Forças Armadas.",
+          "Isso importa na prova. A alínea f, isoladamente, não informa quem inicia uma lei estadual sobre promoção na PMPE. Seria preciso examinar as regras aplicáveis ao Estado."
+        ],
+        "blocks": [],
+        "cases": [
+          {
+            "title": "Na prática",
+            "text": "Um projeto altera a promoção de oficiais da Marinha sem criar vagas. A ausência de aumento no efetivo afasta a reserva presidencial?",
+            "answer": "Não. A promoção aparece na alínea f. A reserva incide mesmo que o total de militares fique igual."
+          }
+        ],
+        "traps": [
+          "Limitar o inciso I aos aumentos.",
+          "Aplicar diretamente a alínea f à carreira de um soldado estadual."
+        ],
+        "tips": [
+          "Quantidade remete ao inciso I. Regras de carreira remetem ao inciso II, alínea f."
+        ],
+        "sources": [
+          "op16_cf"
+        ],
+        "quiz": [
+          "OP16-A03"
+        ]
+      },
+      {
+        "key": "OP16-U4",
+        "title": "Cargos, remuneração e servidores",
+        "refs": [],
+        "lawParts": {},
+        "supportLaw": [
+          {
+            "title": "Lei seca | Art. 61, § 1º, II, a a c",
+            "text": "a) criação de cargos, funções ou empregos públicos na administração direta e autárquica ou aumento de sua remuneração;\nb) organização administrativa e judiciária, matéria tributária e orçamentária, serviços públicos e pessoal da administração dos Territórios;\nc) servidores públicos da União e Territórios, seu regime jurídico, provimento de cargos, estabilidade e aposentadoria;"
+          }
+        ],
+        "explain": [
+          "Pense em um ministério. Criar um cargo é instituir uma posição no quadro de pessoal. **Prover** é preencher essa posição com alguém. **Remunerar** é pagar pelo trabalho. Uma questão pode trocar essas expressões para testar se você reconhece o objeto do projeto.",
+          "Um ministério integra a **administração direta** da União. Uma autarquia federal, como o INSS, tem personalidade jurídica própria. A alínea a alcança a criação de cargos, funções ou empregos e o aumento de sua remuneração no âmbito indicado. Em prova, identifique se o exemplo pertence ao Executivo federal.",
+          "A alínea c trata das regras aplicáveis aos servidores da União e dos Territórios. Esse conjunto de direitos, deveres e condições da vida funcional recebe o nome de **regime jurídico**.",
+          "Na alínea b, leia até a última palavra. A referência aos **Territórios** é decisiva. Não extraia dela uma reserva presidencial para toda e qualquer lei tributária. Também não troque Território federal por Estado."
+        ],
+        "blocks": [],
+        "cases": [
+          {
+            "title": "Na prática",
+            "text": "Um senador propõe criar cargos em uma autarquia do Executivo federal. O projeto só prevê preencher as vagas no próximo ano. Isso resolve o problema de autoria?",
+            "answer": "Não. O ato de criar os cargos já é matéria reservada ao Presidente. A data do preenchimento não altera a iniciativa."
+          }
+        ],
+        "traps": [
+          "Dizer que autarquias ficam de fora.",
+          "Confundir criar o cargo com nomear alguém para ocupá-lo."
+        ],
+        "tips": [
+          "Marque o verbo da questão e circule o órgão ou a entidade atingida."
+        ],
+        "sources": [
+          "op16_cf"
+        ],
+        "quiz": [
+          "OP16-A04"
+        ]
+      },
+      {
+        "key": "OP16-U5",
+        "title": "Ministérios, Ministério Público e Defensoria",
+        "refs": [],
+        "lawParts": {},
+        "supportLaw": [
+          {
+            "title": "Lei seca | Art. 61, § 1º, II, d e e",
+            "text": "d) organização do Ministério Público e da Defensoria Pública da União, bem como normas gerais para a organização do Ministério Público e da Defensoria Pública dos Estados, do Distrito Federal e dos Territórios;\ne) criação e extinção de Ministérios e órgãos da administração pública, observado o disposto no art. 84, VI;"
+          }
+        ],
+        "explain": [
+          "**Ministério** é um órgão do Executivo, como o Ministério da Saúde. **Ministério Público** é uma instituição com funções próprias, entre elas a defesa da ordem jurídica. A semelhança dos nomes não os coloca na mesma alínea.",
+          "A alínea e reserva ao Presidente a iniciativa de lei para criar ou extinguir Ministérios e órgãos do Executivo federal. O art. 84, VI, a, permite organizar o funcionamento da administração federal por decreto quando não houver aumento de despesa nem criação ou extinção de órgãos. Criar um ministério sem gasto novo ainda é criar um órgão.",
+          "Na alínea d, compare a organização das instituições da **União** com as **normas gerais** para os Estados, o Distrito Federal e os Territórios. Norma geral estabelece diretrizes comuns. Não significa administrar cada instituição estadual.",
+          "Há uma conexão importante com o art. 128, § 5º. Os respectivos Procuradores-Gerais também podem iniciar leis complementares sobre organização, atribuições e estatuto de cada Ministério Público. Por isso, desconfie de frases que excluam essa possibilidade em qualquer hipótese."
+        ],
+        "blocks": [],
+        "cases": [
+          {
+            "title": "Na prática",
+            "text": "O Presidente decide criar um novo ministério por decreto, usando apenas a estrutura existente e sem aumentar as despesas. Pode?",
+            "answer": "Não. A criação do órgão é um impedimento independente do custo. O caminho é um projeto de lei de iniciativa presidencial."
+          }
+        ],
+        "traps": [
+          "Confundir Ministério da Justiça com Ministério Público.",
+          "Verificar só o impacto financeiro do decreto."
+        ],
+        "tips": [
+          "Para o decreto de organização, faça duas verificações. A despesa aumenta? Algum órgão nasce ou desaparece?"
+        ],
+        "sources": [
+          "op16_cf"
+        ],
+        "quiz": [
+          "OP16-A05"
+        ]
+      },
+      {
+        "key": "OP16-U6",
+        "title": "Iniciativa popular na prática",
+        "refs": [],
+        "lawParts": {},
+        "supportLaw": [
+          {
+            "title": "Lei seca | Art. 61, § 2º",
+            "text": "§ 2º A iniciativa popular pode ser exercida pela apresentação à Câmara dos Deputados de projeto de lei subscrito por, no mínimo, um por cento do eleitorado nacional, distribuído pelo menos por cinco Estados, com não menos de três décimos por cento dos eleitores de cada um deles."
+          }
+        ],
+        "explain": [
+          "**Subscrever** significa assinar em apoio ao projeto. No plano federal, os cidadãos apresentam o projeto à **Câmara dos Deputados**. A coleta de assinaturas permite iniciar o processo. O projeto ainda será discutido e votado.",
+          "Faça três verificações cumulativas. **1%** do eleitorado nacional é o mínimo total. As assinaturas devem alcançar **pelo menos cinco Estados**. Para cada Estado contado nesse mínimo, confira **0,3%** do eleitorado daquele próprio Estado.",
+          "Em um exemplo fictício com 10 milhões de eleitores no país, a meta nacional é 100 mil. Num Estado com 800 mil eleitores, o piso local é 800.000 × 0,003 = 2.400. Se houver 2.399 apoios ali, esse Estado não completa o mínimo de cinco.",
+          "Na questão 48 da PMPE de 2024, o enunciado tratava de **emenda à Constituição**. O art. 60 não inclui os cidadãos diretamente em seu rol federal. O procedimento que você acaba de aprender está no art. 61 e vale para projeto de lei. Também não afasta as matérias de iniciativa reservada."
+        ],
+        "blocks": [],
+        "cases": [
+          {
+            "title": "Na prática",
+            "text": "Um grupo alcança 1,2% do eleitorado nacional. Há apoios em cinco Estados, mas só quatro atingem o piso local. Basta?",
+            "answer": "Não. O total nacional foi superado, mas falta um quinto Estado que alcance 0,3% do seu eleitorado."
+          }
+        ],
+        "traps": [
+          "Usar a população inteira no cálculo.",
+          "Confundir 0,3% com 3% ou começar o processo no Senado."
+        ],
+        "tips": [
+          "Guarde 1 – 5 – 0,3 na ordem país, Estados e piso local. A porta de entrada é a Câmara."
+        ],
+        "sources": [
+          "op16_cf"
+        ],
+        "quiz": [
+          "OP16-A06"
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "id": "OP16-F1",
+        "q": "O que significa iniciativa legislativa?",
+        "a": "Competência para apresentar formalmente o projeto que inicia o processo legislativo.",
+        "lesson": "OP16"
+      },
+      {
+        "id": "OP16-F2",
+        "q": "Um deputado precisa de um terço da Câmara para propor uma lei?",
+        "a": "Não. Em matéria sem reserva, pode iniciar sozinho. Um terço é a fração da via parlamentar de PEC.",
+        "lesson": "OP16"
+      },
+      {
+        "id": "OP16-F3",
+        "q": "Quando há vício de iniciativa?",
+        "a": "Quando o projeto é apresentado por quem não tem competência para iniciar aquela matéria.",
+        "lesson": "OP16"
+      },
+      {
+        "id": "OP16-F4",
+        "q": "Quem inicia lei sobre efetivo e promoções das Forças Armadas?",
+        "a": "O Presidente da República. Efetivo é quantidade. Promoção diz respeito à carreira.",
+        "lesson": "OP16"
+      },
+      {
+        "id": "OP16-F5",
+        "q": "Criar um cargo é o mesmo que provê-lo?",
+        "a": "Não. Criar institui a posição. Prover é preenchê-la.",
+        "lesson": "OP16"
+      },
+      {
+        "id": "OP16-F6",
+        "q": "É possível criar ministério por decreto sem nova despesa?",
+        "a": "Não. A criação de órgão já impede esse uso do decreto.",
+        "lesson": "OP16"
+      },
+      {
+        "id": "OP16-F7",
+        "q": "Que ressalva envolve o Ministério Público?",
+        "a": "O art. 128, § 5º, permite aos respectivos Procuradores-Gerais iniciar as leis complementares ali previstas.",
+        "lesson": "OP16"
+      },
+      {
+        "id": "OP16-F8",
+        "q": "Onde e com quantas assinaturas começa a iniciativa popular federal?",
+        "a": "Na Câmara. Ao menos 1% do eleitorado nacional, em pelo menos cinco Estados, com no mínimo 0,3% do eleitorado de cada um deles.",
+        "lesson": "OP16"
+      }
+    ],
+    "sessions": [
+      {
+        "title": "Sessão 1 · iniciativa e Forças Armadas",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "title": "Sessão 2 · administração e iniciativa popular",
+        "start": 3,
+        "end": 5
+      }
+    ],
+    "practiceMeta": {
+      "questions": 12,
+      "inline": 6,
+      "final": 6,
+      "authoral": 12,
+      "adapted": 0,
+      "cards": 8
+    },
+    "reviewRows": [
+      [
+        "O que significa iniciativa legislativa?",
+        "Competência para apresentar formalmente o projeto que inicia o processo legislativo."
+      ],
+      [
+        "Um deputado precisa de um terço da Câmara para propor uma lei?",
+        "Não. Em matéria sem reserva, pode iniciar sozinho. Um terço é a fração da via parlamentar de PEC."
+      ],
+      [
+        "Quando há vício de iniciativa?",
+        "Quando o projeto é apresentado por quem não tem competência para iniciar aquela matéria."
+      ],
+      [
+        "Quem inicia lei sobre efetivo e promoções das Forças Armadas?",
+        "O Presidente da República. Efetivo é quantidade. Promoção diz respeito à carreira."
+      ],
+      [
+        "Criar um cargo é o mesmo que provê-lo?",
+        "Não. Criar institui a posição. Prover é preenchê-la."
+      ],
+      [
+        "É possível criar ministério por decreto sem nova despesa?",
+        "Não. A criação de órgão já impede esse uso do decreto."
+      ],
+      [
+        "Que ressalva envolve o Ministério Público?",
+        "O art. 128, § 5º, permite aos respectivos Procuradores-Gerais iniciar as leis complementares ali previstas."
+      ],
+      [
+        "Onde e com quantas assinaturas começa a iniciativa popular federal?",
+        "Na Câmara. Ao menos 1% do eleitorado nacional, em pelo menos cinco Estados, com no mínimo 0,3% do eleitorado de cada um deles."
+      ]
+    ]
+  },
+  "questions": [
+    {
+      "id": "OP16-A01",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP16",
+      "unit": 0,
+      "q": "Sem reserva de iniciativa, uma deputada federal pretende apresentar projeto de lei ordinária. Qual providência é suficiente para iniciar a tramitação?",
+      "o": [
+        "Reunir um terço da Câmara obrigatoriamente.",
+        "Apresentar o projeto individualmente.",
+        "Obter a autorização do Senado.",
+        "Aguardar a sanção presidencial.",
+        "Recolher o apoio de 1% do eleitorado nacional."
+      ],
+      "a": 1,
+      "w": [
+        "O terço se refere à via parlamentar da PEC.",
+        "Correta. O caput admite qualquer membro da Câmara, respeitadas as reservas.",
+        "A outra Casa não autoriza a iniciativa individual.",
+        "Sanção não antecede a apresentação.",
+        "A coleta de assinaturas é da via popular."
+      ],
+      "e": "Fundamento • CF, arts. 60, I, e 61. O caput admite qualquer membro da Câmara, respeitadas as reservas.",
+      "i": "CF, arts. 60, I, e 61",
+      "p": "Identifique a via escolhida.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 16 · fixação",
+      "source": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP16-A02",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP16",
+      "unit": 1,
+      "q": "Qual opção identifica um legitimado expressamente mencionado no caput do art. 61, nos casos previstos na Constituição?",
+      "o": [
+        "Governador de Estado.",
+        "Prefeito da capital federal.",
+        "Presidente de partido político, por esse título.",
+        "Comissão do Senado Federal.",
+        "Comandante do Exército."
+      ],
+      "a": 3,
+      "w": [
+        "O cargo de governador não figura nessa lista federal.",
+        "O texto não atribui essa função a prefeitos.",
+        "A direção partidária não é fundamento autônomo de iniciativa.",
+        "Correta. Comissões do Senado estão no rol ao lado das da Câmara e do Congresso.",
+        "O comando militar não confere essa prerrogativa."
+      ],
+      "e": "Fundamento • CF, art. 61, caput. Comissões do Senado estão no rol ao lado das da Câmara e do Congresso.",
+      "i": "CF, art. 61, caput",
+      "p": "A lista inclui órgãos colegiados.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 16 · fixação",
+      "source": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP16-A03",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP16",
+      "unit": 2,
+      "q": "Um projeto reduz o efetivo da Aeronáutica. Outro modifica as regras de promoção da Marinha. Quem tem a iniciativa dessas leis?",
+      "o": [
+        "O Presidente da República em ambos os casos.",
+        "O Presidente apenas no primeiro caso.",
+        "O Presidente apenas no segundo caso.",
+        "Os respectivos comandantes militares.",
+        "Qualquer senador nos dois casos."
+      ],
+      "a": 0,
+      "w": [
+        "Correta. A redução modifica o efetivo e a promoção integra a carreira militar. Ambas são reservadas.",
+        "A alínea f também contempla promoções.",
+        "A redução está incluída na modificação de efetivos.",
+        "Os comandantes não substituem o Presidente.",
+        "A reserva afasta a iniciativa parlamentar nesses casos."
+      ],
+      "e": "Fundamento • CF, art. 61, § 1º, I e II, f. A redução modifica o efetivo e a promoção integra a carreira militar. Ambas são reservadas.",
+      "i": "CF, art. 61, § 1º, I e II, f",
+      "p": "Modificar também pode significar reduzir.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 16 · fixação",
+      "source": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP16-A04",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP16",
+      "unit": 3,
+      "q": "Um senador apresenta projeto para criar cargos em uma autarquia vinculada a um ministério federal. O preenchimento ocorreria só no ano seguinte. Assinale a correta.",
+      "o": [
+        "A data futura torna a iniciativa livre.",
+        "O Senado pode iniciar porque se trata de autarquia.",
+        "Somente a nomeação exige projeto de iniciativa presidencial.",
+        "O projeto depende de assinaturas populares.",
+        "O projeto apresenta vício de iniciativa."
+      ],
+      "a": 4,
+      "w": [
+        "A data do provimento não muda a autoria exigida.",
+        "A administração autárquica está expressamente incluída.",
+        "Criar o cargo já atrai a reserva. Nomeação é outro ato.",
+        "Apoio popular não substitui o autor competente.",
+        "Correta. A criação desses cargos exige iniciativa presidencial, e o projeto partiu de senador."
+      ],
+      "e": "Fundamento • CF, art. 61, § 1º, II, a. A criação desses cargos exige iniciativa presidencial, e o projeto partiu de senador.",
+      "i": "CF, art. 61, § 1º, II, a",
+      "p": "Separe criação de preenchimento.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 16 · fixação",
+      "source": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP16-A05",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP16",
+      "unit": 4,
+      "q": "O Executivo federal pretende criar um novo ministério sem aumento de despesa. Qual caminho respeita a Constituição?",
+      "o": [
+        "Decreto presidencial, pois não há aumento de despesa.",
+        "Projeto de iniciativa exclusiva do Senado.",
+        "Projeto de lei de iniciativa presidencial.",
+        "Ato conjunto dos ministros de Estado.",
+        "Projeto de lei de iniciativa popular."
+      ],
+      "a": 2,
+      "w": [
+        "A criação de órgão impede o uso desse decreto, mesmo sem novos custos.",
+        "Não cabe ao Senado iniciar essa criação.",
+        "Correta. A iniciativa é presidencial e a criação exige lei.",
+        "Os ministros não podem criar o ministério por ato próprio.",
+        "A via popular não afasta a reserva."
+      ],
+      "e": "Fundamento • CF, arts. 61, § 1º, II, e, e 84, VI, a. A iniciativa é presidencial e a criação exige lei.",
+      "i": "CF, arts. 61, § 1º, II, e, e 84, VI, a",
+      "p": "Confira as duas condições do decreto.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 16 · fixação",
+      "source": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP16-A06",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP16",
+      "unit": 5,
+      "q": "Qual combinação reproduz os requisitos mínimos de iniciativa popular federal?",
+      "o": [
+        "Senado, 1% nacional, cinco Estados e 0,3% em cada um.",
+        "Câmara, 1% nacional, cinco Estados e 0,3% em cada um.",
+        "Câmara, 1% nacional, três Estados e 0,3% em cada um.",
+        "Câmara, 0,3% nacional e 1% em cada um de cinco Estados.",
+        "Congresso em sessão conjunta e 1% nacional."
+      ],
+      "a": 1,
+      "w": [
+        "A Casa de apresentação é a Câmara.",
+        "Correta. As três exigências se somam e os percentuais incidem sobre os respectivos eleitorados.",
+        "Três Estados não atingem o mínimo de cinco.",
+        "Os percentuais nacional e local foram invertidos.",
+        "A apresentação é à Câmara e há exigências territoriais."
+      ],
+      "e": "Fundamento • CF, art. 61, § 2º. As três exigências se somam e os percentuais incidem sobre os respectivos eleitorados.",
+      "i": "CF, art. 61, § 2º",
+      "p": "País, Estados e piso local.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 16 · fixação",
+      "source": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP16-A07",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP16",
+      "unit": 0,
+      "q": "Julgue as afirmações sobre iniciativa federal. I. Um senador pode propor sozinho lei ordinária sem reserva. II. O PGR integra o rol do art. 61. III. O procedimento popular do art. 61 permite apresentar diretamente PEC federal. IV. Comissões da Câmara podem iniciar projetos nos casos previstos. Assinale a sequência.",
+      "o": [
+        "V – F – V – F.",
+        "F – V – F – V.",
+        "V – V – V – F.",
+        "V – V – F – V.",
+        "F – F – V – V."
+      ],
+      "a": 3,
+      "w": [
+        "II e IV estão no caput. III mistura lei e emenda.",
+        "I é verdadeira porque o caput aceita qualquer membro.",
+        "III é falsa e IV é verdadeira.",
+        "Correta. I, II e IV decorrem do caput. A via popular do § 2º não aparece no art. 60.",
+        "I e II são verdadeiras. III é falsa."
+      ],
+      "e": "Fundamento • CF, arts. 60 e 61. I, II e IV decorrem do caput. A via popular do § 2º não aparece no art. 60.",
+      "i": "CF, arts. 60 e 61",
+      "p": "Compare os dois artigos antes de julgar a iniciativa popular.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 16 · treino final",
+      "source": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP16-A08",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP16",
+      "unit": 1,
+      "q": "Sobre os limites da iniciativa legislativa federal, assinale a alternativa INCORRETA.",
+      "o": [
+        "O caput menciona leis ordinárias e complementares.",
+        "O STF está entre os legitimados nos casos constitucionais.",
+        "Todo legitimado do caput pode propor lei sobre qualquer assunto.",
+        "Há matérias reservadas à iniciativa presidencial.",
+        "O Congresso Nacional pode ter comissão com iniciativa legislativa."
+      ],
+      "a": 2,
+      "w": [
+        "Afirmativa verdadeira. As duas espécies aparecem na abertura.",
+        "Afirmativa verdadeira. O STF é mencionado expressamente.",
+        "Correta. É a falsa pedida. A autorização depende da forma e dos casos constitucionais.",
+        "Afirmativa verdadeira. O § 1º enumera reservas.",
+        "Afirmativa verdadeira. O caput inclui comissões do Congresso."
+      ],
+      "e": "Fundamento • CF, art. 61, caput e § 1º. É a falsa pedida. A autorização depende da forma e dos casos constitucionais.",
+      "i": "CF, art. 61, caput e § 1º",
+      "p": "Desconfie da generalização “qualquer assunto”.",
+      "c": "INCORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 16 · treino final",
+      "source": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP16-A09",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP16",
+      "unit": 2,
+      "q": "Um aluno conclui que o art. 61, § 1º, II, f, reserva ao Presidente a iniciativa de lei estadual sobre promoções na PMPE. Qual análise é adequada?",
+      "o": [
+        "A alínea trata das Forças Armadas e não resolve, por si, a iniciativa estadual.",
+        "A conclusão vale porque toda corporação militar integra o Exército.",
+        "A alínea vale apenas para as polícias estaduais.",
+        "A alínea não menciona promoções.",
+        "A conclusão depende apenas de a promoção aumentar despesa."
+      ],
+      "a": 0,
+      "w": [
+        "Correta. A PMPE é estadual. Marinha, Exército e Aeronáutica compõem as Forças Armadas.",
+        "A natureza militar não transforma a PMPE em parte do Exército.",
+        "O dispositivo identifica as Forças Armadas.",
+        "Promoções estão expressamente listadas.",
+        "O problema é o âmbito da norma, não o impacto financeiro."
+      ],
+      "e": "Fundamento • CF, arts. 61, § 1º, II, f, 142 e 144. A PMPE é estadual. Marinha, Exército e Aeronáutica compõem as Forças Armadas.",
+      "i": "CF, arts. 61, § 1º, II, f, 142 e 144",
+      "p": "Identifique a instituição antes de aplicar a regra.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 16 · treino final",
+      "source": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP16-A10",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP16",
+      "unit": 3,
+      "q": "Assinale a matéria expressamente incluída na alínea c do art. 61, § 1º, II.",
+      "o": [
+        "Regulamento interno de clube privado.",
+        "Estabilidade de servidores municipais em geral.",
+        "Qualquer tributo estadual.",
+        "Promoções de oficiais do Exército.",
+        "Regime jurídico dos servidores públicos da União e dos Territórios."
+      ],
+      "a": 4,
+      "w": [
+        "A alínea trata de servidores públicos.",
+        "O texto especifica União e Territórios.",
+        "Não se atribui ao Presidente a iniciativa geral dos tributos estaduais.",
+        "Promoções das Forças Armadas aparecem na alínea f.",
+        "Correta. A alínea c inclui regime jurídico, provimento, estabilidade e aposentadoria desses servidores."
+      ],
+      "e": "Fundamento • CF, art. 61, § 1º, II, b e c. A alínea c inclui regime jurídico, provimento, estabilidade e aposentadoria desses servidores.",
+      "i": "CF, art. 61, § 1º, II, b e c",
+      "p": "Não troque Territórios por Estados ou Municípios.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 16 · treino final",
+      "source": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP16-A11",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP16",
+      "unit": 4,
+      "q": "Ao estudar a organização do Ministério Público, um candidato afirma que os Procuradores-Gerais jamais podem iniciar a lei complementar que organiza o respectivo Ministério Público. Assinale a correta.",
+      "o": [
+        "A afirmação procede porque o Ministério Público é um ministério federal.",
+        "O art. 128, § 5º, faculta essa iniciativa aos respectivos Procuradores-Gerais.",
+        "Somente a Câmara pode iniciar a lei.",
+        "A iniciativa é exclusiva de associações de promotores.",
+        "A organização deve ser feita apenas por decreto."
+      ],
+      "a": 1,
+      "w": [
+        "O Ministério Público não é uma pasta ministerial.",
+        "Correta. A previsão específica impede excluir de modo absoluto os Procuradores-Gerais.",
+        "O art. 128 afasta essa exclusividade.",
+        "A Constituição não atribui essa exclusividade às associações.",
+        "O dispositivo prevê leis complementares."
+      ],
+      "e": "Fundamento • CF, arts. 61, § 1º, II, d, e 128, § 5º. A previsão específica impede excluir de modo absoluto os Procuradores-Gerais.",
+      "i": "CF, arts. 61, § 1º, II, d, e 128, § 5º",
+      "p": "Leia a regra específica junto com o art. 61.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 16 · treino final",
+      "source": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP16-A12",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP16",
+      "unit": 5,
+      "q": "Num país hipotético com 20 milhões de eleitores, um projeto popular reúne 210 mil assinaturas em cinco Estados. Quatro superam o piso local. No quinto, há 500 mil eleitores e 1.499 assinaturas. Pela regra federal brasileira, o que falta?",
+      "o": [
+        "Nada, pois o total supera 200 mil.",
+        "Mais 90 mil assinaturas em qualquer Estado.",
+        "Aprovação prévia do Senado.",
+        "Uma assinatura válida de eleitor do quinto Estado para completar seu piso.",
+        "Uma assinatura de qualquer um dos quatro primeiros Estados."
+      ],
+      "a": 3,
+      "w": [
+        "O piso nacional foi atingido, mas a distribuição ainda falha.",
+        "O mínimo nacional é 200 mil, já superado.",
+        "A apresentação ocorre na Câmara, sem essa autorização.",
+        "Correta. 500.000 × 0,003 = 1.500. Com mais uma assinatura local, o quinto Estado se qualifica.",
+        "Uma assinatura fora do quinto Estado não corrige seu déficit."
+      ],
+      "e": "Fundamento • CF, art. 61, § 2º. 500.000 × 0,003 = 1.500. Com mais uma assinatura local, o quinto Estado se qualifica.",
+      "i": "CF, art. 61, § 2º",
+      "p": "Confira cada mínimo separadamente.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 16 · treino final",
+      "source": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "format": "mc",
+      "stage": "final"
+    }
+  ],
+  "sources": [
+    {
+      "id": "op16_cf",
+      "title": "Câmara dos Deputados • Constituição Federal",
+      "url": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "note": "Art. 61 e conexões com os arts. 60, 84, VI, 128, § 5º, 142 e 144. Corte do projeto em 29/09/2026."
+    }
+  ]
+}

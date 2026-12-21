@@ -1,0 +1,769 @@
+{
+  "lesson": {
+    "id": "OP15",
+    "topic": "DC4",
+    "number": 15,
+    "title": "Emendas à Constituição — art. 60",
+    "goal": "Identificar quem pode propor uma PEC, calcular os votos para aprovação e reconhecer o que impede uma reforma constitucional.",
+    "minutes": 100,
+    "units": [
+      {
+        "key": "OP15-U1",
+        "title": "Da proposta à emenda",
+        "refs": [],
+        "lawParts": {},
+        "supportLaw": [
+          {
+            "title": "Lei seca | Art. 60, caput",
+            "text": "Art. 60. A Constituição poderá ser emendada mediante proposta:"
+          }
+        ],
+        "explain": [
+          "Na Aula 14, você conheceu as espécies normativas. Agora imagine que uma regra esteja escrita na própria Constituição. Se o Congresso quiser mudar essa regra, por onde começa?",
+          "**PEC** significa Proposta de Emenda à Constituição. É o texto que alguém autorizado apresenta para alterar, acrescentar ou retirar uma regra constitucional. Enquanto tramita, é uma proposta. Você ainda estuda pela Constituição em vigor.",
+          "Chamamos de **poder de reforma** a competência para fazer essa mudança. Ela é limitada. A Constituição indica quem pode iniciar o procedimento, em que circunstâncias ele pode chegar ao fim e quais escolhas fundamentais devem ser preservadas.",
+          "Ao ler uma questão, procure primeiro o verbo. **Propor** é dar início. **Aprovar** é obter os votos exigidos. **Promulgar** é declarar formalmente que a emenda foi produzida. Cada etapa tem seus responsáveis."
+        ],
+        "blocks": [],
+        "cases": [
+          {
+            "title": "Na prática",
+            "text": "Uma notícia diz que o Presidente apresentou uma PEC sobre servidores públicos. Um candidato já deve riscar do material a regra constitucional anterior?",
+            "answer": "Não. O anúncio informa apenas que o processo começou. Mesmo uma proposta do Presidente precisa passar pelas duas Casas do Congresso."
+          }
+        ],
+        "traps": [
+          "Tratar uma PEC apresentada como emenda em vigor.",
+          "Imaginar que uma lei complementar pode reescrever a Constituição por exigir mais votos que uma lei ordinária."
+        ],
+        "tips": [
+          "Leia o enunciado em três passos. Quem iniciou? Quem votou? Quem promulgou?"
+        ],
+        "sources": [
+          "op15_cf"
+        ],
+        "quiz": [
+          "OP15-A01"
+        ]
+      },
+      {
+        "key": "OP15-U2",
+        "title": "Quem pode apresentar uma PEC?",
+        "refs": [],
+        "lawParts": {},
+        "supportLaw": [
+          {
+            "title": "Lei seca | Art. 60, I a III",
+            "text": "I - de um terço, no mínimo, dos membros da Câmara dos Deputados ou do Senado Federal;\nII - do Presidente da República;\nIII - de mais da metade das Assembléias Legislativas das unidades da Federação, manifestando-se, cada uma delas, pela maioria relativa de seus membros."
+          }
+        ],
+        "explain": [
+          "**Iniciativa** é a autorização para apresentar a proposta. O art. 60 abre três caminhos independentes. Basta preencher um deles.",
+          "**Parlamentares.** Pelo menos um terço dos integrantes de uma mesma Casa. Pode ser a Câmara ou o Senado. Não some frações de Casas diferentes. Em um Senado de 81 membros, 81 ÷ 3 = 27. Com 26 assinaturas, falta uma.",
+          "**Presidente da República.** Pode propor sozinho. A Mesa da Câmara, o Procurador-Geral da República e o governador de um Estado não figuram como autores autônomos nessa lista.",
+          "**Assembleias Legislativas.** Faça duas contas. Primeiro, mais da metade das Assembleias deve se manifestar a favor. Dentro de cada uma, exige-se maioria relativa. Aqui contam os votos favoráveis em confronto com os contrários, observado o quórum para deliberar.",
+          "**PMPE 2024 • questão 48.** A banca misturou autoridades e frações. Na leitura literal do art. 60 federal, a iniciativa popular direta não está listada. O art. 61, § 2º, trata de projeto de lei."
+        ],
+        "blocks": [],
+        "cases": [
+          {
+            "title": "Na prática",
+            "text": "Uma PEC recebeu assinaturas de 27 senadores e de nenhum deputado. Pode começar a tramitar?",
+            "answer": "Sim. Um terço do Senado basta para iniciar. A Câmara entrará obrigatoriamente na votação."
+          }
+        ],
+        "traps": [
+          "Trocar um terço por um quinto.",
+          "Exigir assinatura das duas Casas ou aceitar exatamente metade das Assembleias."
+        ],
+        "tips": [
+          "Para começar, procure um dos três caminhos. Para aprovar, serão necessárias as duas Casas."
+        ],
+        "sources": [
+          "op15_cf"
+        ],
+        "quiz": [
+          "OP15-A02"
+        ]
+      },
+      {
+        "key": "OP15-U3",
+        "title": "Quando a reforma fica impedida?",
+        "refs": [],
+        "lawParts": {},
+        "supportLaw": [
+          {
+            "title": "Lei seca | Art. 60, § 1º",
+            "text": "§ 1º A Constituição não poderá ser emendada na vigência de intervenção federal, de estado de defesa ou de estado de sítio."
+          }
+        ],
+        "explain": [
+          "Um país em situação excepcional pode ter sua liberdade de decisão comprometida. Por isso, a Constituição impede a reforma enquanto estiver em vigor uma das três situações do § 1º. São os **limites circunstanciais**.",
+          "Na **intervenção federal**, a União interfere excepcionalmente na autonomia de outro ente federativo. Mesmo que a medida alcance apenas um Estado, o impedimento de emendar a Constituição Federal vale no país inteiro.",
+          "**Estado de defesa** e **estado de sítio** são regimes constitucionais de crise. Para esta aula, o essencial é reconhecê-los pelo nome e observar se estão em vigor. Os requisitos de cada regime pertencem ao estudo de Defesa do Estado.",
+          "A expressão decisiva é **na vigência**. Uma crise política, uma calamidade pública ou uma intervenção estadual em município, por si sós, não integram a lista. O texto do parágrafo veda emendar a Constituição. Evite ampliar a frase para uma proibição de qualquer debate."
+        ],
+        "blocks": [],
+        "cases": [
+          {
+            "title": "Na prática",
+            "text": "Durante intervenção federal em um Estado, o Congresso pretende concluir uma reforma sobre educação em todo o país. O tema é alheio à crise. Isso resolve?",
+            "answer": "Não. Enquanto durar a intervenção federal, o impedimento existe independentemente do assunto da reforma."
+          }
+        ],
+        "traps": [
+          "Confundir intervenção federal com intervenção estadual.",
+          "Tratar a mera notícia de uma crise como decretação de estado de defesa."
+        ],
+        "tips": [
+          "Pergunte qual medida está em vigor. A palavra “emergência” sozinha não resolve a questão."
+        ],
+        "sources": [
+          "op15_cf"
+        ],
+        "quiz": [
+          "OP15-A03"
+        ]
+      },
+      {
+        "key": "OP15-U4",
+        "title": "Duas Casas, quatro votações",
+        "refs": [],
+        "lawParts": {},
+        "supportLaw": [
+          {
+            "title": "Lei seca | Art. 60, § 2º",
+            "text": "§ 2º A proposta será discutida e votada em cada Casa do Congresso Nacional, em dois turnos, considerando-se aprovada se obtiver, em ambos, três quintos dos votos dos respectivos membros."
+          }
+        ],
+        "explain": [
+          "**Casa** é o nome dado a cada órgão que compõe o Congresso. A Câmara dos Deputados é uma Casa e o Senado Federal é a outra. **Turno** é cada rodada de discussão e votação. **Quórum de aprovação** é o mínimo de votos favoráveis exigido.",
+          "Para aprovar o mesmo texto, são dois turnos na Câmara e dois no Senado. Em cada um, calcule três quintos do total de membros daquela Casa. Multiplique por três, divida por cinco e, se sobrar uma fração, passe ao inteiro seguinte.",
+          "Em um Senado de 81 membros, 81 × 3 ÷ 5 = 48,6. Portanto, são necessários **49 votos favoráveis em cada turno**. A ausência de parlamentares não reduz esse mínimo. Nenhum voto excedente passa para a rodada seguinte.",
+          "**Conexão com o CBMES 2018, soldado, questão 79.** Pelo art. 5º, § 3º, um tratado de direitos humanos aprovado com esse mesmo rito de votação equivale a emenda constitucional. Continua sendo um tratado. O que se equipara é sua força jurídica."
+        ],
+        "blocks": [],
+        "cases": [
+          {
+            "title": "Na prática",
+            "text": "Em dois turnos no Senado, uma PEC recebeu 55 e 48 votos favoráveis. A média passa de 49. A proposta foi aprovada nessa Casa?",
+            "answer": "Não. No segundo turno faltou um voto. Não se calcula média entre turnos."
+          }
+        ],
+        "traps": [
+          "Calcular três quintos dos presentes.",
+          "Somar os votos das duas Casas ou dispensar o segundo turno por unanimidade no primeiro."
+        ],
+        "tips": [
+          "Memorize 2 × 2 × 3/5. Duas Casas, dois turnos por Casa e três quintos dos membros em cada votação."
+        ],
+        "sources": [
+          "op15_cf"
+        ],
+        "quiz": [
+          "OP15-A04"
+        ]
+      },
+      {
+        "key": "OP15-U5",
+        "title": "Quem promulga a emenda?",
+        "refs": [],
+        "lawParts": {},
+        "supportLaw": [
+          {
+            "title": "Lei seca | Art. 60, § 3º",
+            "text": "§ 3º A emenda à Constituição será promulgada pelas Mesas da Câmara dos Deputados e do Senado Federal, com o respectivo número de ordem."
+          }
+        ],
+        "explain": [
+          "Após a aprovação do mesmo texto pelas duas Casas, chega a hora de **promulgar**. É o ato formal que declara a existência da emenda aprovada. A emenda recebe um número de ordem para ser identificada.",
+          "Cada Casa tem uma **Mesa**, o órgão que dirige seus trabalhos. O § 3º atribui a promulgação às Mesas da Câmara dos Deputados e do Senado Federal. Na prova, procure as duas Mesas por extenso.",
+          "**Sanção** é a concordância do chefe do Executivo com um projeto de lei. **Veto** é sua oposição total ou parcial. A PEC não é enviada ao Presidente para essa decisão. Isso vale mesmo se ele tiver apresentado a proposta.",
+          "Volte à diferença entre as etapas. Uma autoridade pode iniciar a proposta sem ter a competência de finalizar o procedimento. As Mesas fazem o caminho inverso neste exemplo. Elas promulgam, mas não constam do art. 60 como proponentes autônomas."
+        ],
+        "blocks": [],
+        "cases": [
+          {
+            "title": "Na prática",
+            "text": "O Presidente apresentou uma PEC, mudou de opinião e resolveu vetá-la depois da aprovação. Esse veto faz parte do procedimento?",
+            "answer": "Não. O Presidente pode propor a PEC, mas a aprovação segue para promulgação pelas duas Mesas, sem sanção nem veto presidencial."
+          }
+        ],
+        "traps": [
+          "Trocar as Mesas pela Mesa do Congresso Nacional.",
+          "Atribuir a promulgação exclusivamente ao Presidente do Senado."
+        ],
+        "tips": [
+          "Presidente pode propor. Parlamentares votam. As duas Mesas promulgam."
+        ],
+        "sources": [
+          "op15_cf"
+        ],
+        "quiz": [
+          "OP15-A05"
+        ]
+      },
+      {
+        "key": "OP15-U6",
+        "title": "O que fica protegido e quando tentar de novo",
+        "refs": [],
+        "lawParts": {},
+        "supportLaw": [
+          {
+            "title": "Lei seca | Art. 60, §§ 4º e 5º",
+            "text": "§ 4º Não será objeto de deliberação a proposta de emenda tendente a abolir:\nI - a forma federativa de Estado;\nII - o voto direto, secreto, universal e periódico;\nIII - a separação dos Poderes;\nIV - os direitos e garantias individuais.\n§ 5º A matéria constante de proposta de emenda rejeitada ou havida por prejudicada não pode ser objeto de nova proposta na mesma sessão legislativa."
+          }
+        ],
+        "explain": [
+          "As **cláusulas pétreas** protegem escolhas essenciais contra propostas que tendam a eliminá-las. A barreira já aparece antes da votação do mérito. Mesmo unanimidade não autoriza abolir esse núcleo. Uma alteração que amplie uma garantia não é proibida só por tocar no tema.",
+          "A federação preserva a autonomia dos entes. A separação dos Poderes impede concentrar todas as funções em um único órgão. Os direitos e garantias individuais protegem a pessoa. Sobre o voto, guarde as quatro palavras do inciso II. A obrigatoriedade não aparece nessa lista.",
+          "O § 5º trata de outro problema. Se a PEC foi rejeitada ou considerada **prejudicada** (perdeu seu objeto, por exemplo), a mesma matéria não pode voltar em nova PEC na mesma sessão legislativa. Mudar o título não muda a matéria.",
+          "A **sessão legislativa ordinária** corresponde ao ciclo anual de trabalhos. O recesso de julho separa dois períodos desse ciclo. A **legislatura** abrange quatro anos. Para uma matéria admissível, a trava do § 5º não exige esperar quatro anos."
+        ],
+        "blocks": [],
+        "cases": [
+          {
+            "title": "Na prática",
+            "text": "Uma PEC foi rejeitada em junho. Em agosto do mesmo ano, outro grupo apresenta o mesmo conteúdo com um novo título. Pode?",
+            "answer": "Não. Continua sendo a mesma matéria na mesma sessão legislativa. Já uma proposta que elimine o voto secreto continua vedada mesmo no ano seguinte."
+          }
+        ],
+        "traps": [
+          "Confundir assunto protegido com proibição de qualquer mudança.",
+          "Confundir sessão legislativa, reunião diária e legislatura."
+        ],
+        "tips": [
+          "Pergunte se o obstáculo está no conteúdo da PEC ou no momento em que ela foi reapresentada."
+        ],
+        "sources": [
+          "op15_cf"
+        ],
+        "quiz": [
+          "OP15-A06"
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "id": "OP15-F1",
+        "q": "PEC apresentada já muda a Constituição?",
+        "a": "Não. Ainda depende de discussão, aprovação e promulgação.",
+        "lesson": "OP15"
+      },
+      {
+        "id": "OP15-F2",
+        "q": "Quem pode propor, pelo art. 60?",
+        "a": "Um terço ou mais de uma das Casas, o Presidente da República ou mais da metade das Assembleias, cada qual por maioria relativa.",
+        "lesson": "OP15"
+      },
+      {
+        "id": "OP15-F3",
+        "q": "Que situações impedem a reforma?",
+        "a": "Intervenção federal, estado de defesa e estado de sítio, enquanto vigentes.",
+        "lesson": "OP15"
+      },
+      {
+        "id": "OP15-F4",
+        "q": "Como se aprova uma PEC?",
+        "a": "Dois turnos em cada Casa. Três quintos dos membros em cada votação.",
+        "lesson": "OP15"
+      },
+      {
+        "id": "OP15-F5",
+        "q": "Quem promulga?",
+        "a": "As Mesas da Câmara e do Senado, sem sanção ou veto presidencial.",
+        "lesson": "OP15"
+      },
+      {
+        "id": "OP15-F6",
+        "q": "Quais são os quatro núcleos protegidos?",
+        "a": "Federação, voto direto, secreto, universal e periódico, separação dos Poderes e direitos e garantias individuais.",
+        "lesson": "OP15"
+      },
+      {
+        "id": "OP15-F7",
+        "q": "Toda alteração em tema protegido é vedada?",
+        "a": "Não. A barreira atinge proposta tendente a abolir a proteção.",
+        "lesson": "OP15"
+      },
+      {
+        "id": "OP15-F8",
+        "q": "Quando a matéria rejeitada ou prejudicada não pode voltar?",
+        "a": "Na mesma sessão legislativa. O recesso de julho não reinicia a contagem.",
+        "lesson": "OP15"
+      }
+    ],
+    "sessions": [
+      {
+        "title": "Sessão 1 · proposta, iniciativa e circunstâncias",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "title": "Sessão 2 · votação, promulgação e limites",
+        "start": 3,
+        "end": 5
+      }
+    ],
+    "practiceMeta": {
+      "questions": 12,
+      "inline": 6,
+      "final": 6,
+      "authoral": 12,
+      "adapted": 0,
+      "cards": 8
+    },
+    "reviewRows": [
+      [
+        "PEC apresentada já muda a Constituição?",
+        "Não. Ainda depende de discussão, aprovação e promulgação."
+      ],
+      [
+        "Quem pode propor, pelo art. 60?",
+        "Um terço ou mais de uma das Casas, o Presidente da República ou mais da metade das Assembleias, cada qual por maioria relativa."
+      ],
+      [
+        "Que situações impedem a reforma?",
+        "Intervenção federal, estado de defesa e estado de sítio, enquanto vigentes."
+      ],
+      [
+        "Como se aprova uma PEC?",
+        "Dois turnos em cada Casa. Três quintos dos membros em cada votação."
+      ],
+      [
+        "Quem promulga?",
+        "As Mesas da Câmara e do Senado, sem sanção ou veto presidencial."
+      ],
+      [
+        "Quais são os quatro núcleos protegidos?",
+        "Federação, voto direto, secreto, universal e periódico, separação dos Poderes e direitos e garantias individuais."
+      ],
+      [
+        "Toda alteração em tema protegido é vedada?",
+        "Não. A barreira atinge proposta tendente a abolir a proteção."
+      ],
+      [
+        "Quando a matéria rejeitada ou prejudicada não pode voltar?",
+        "Na mesma sessão legislativa. O recesso de julho não reinicia a contagem."
+      ]
+    ]
+  },
+  "questions": [
+    {
+      "id": "OP15-A01",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP15",
+      "unit": 0,
+      "q": "Um jornal noticia que uma PEC foi protocolada. O que se pode concluir apenas dessa informação?",
+      "o": [
+        "Foi promulgada uma emenda.",
+        "O texto anterior perdeu a validade.",
+        "Foi apresentada uma proposta de mudança constitucional.",
+        "O Senado já aprovou a matéria.",
+        "A sanção presidencial é a próxima etapa."
+      ],
+      "a": 2,
+      "w": [
+        "O protocolo não é promulgação.",
+        "A apresentação não altera a regra vigente.",
+        "Correta. A PEC inicia uma tentativa de reforma, ainda sujeita ao procedimento constitucional.",
+        "Protocolo não demonstra votação.",
+        "Não há sanção presidencial de PEC."
+      ],
+      "e": "Fundamento • CF, arts. 59, I, e 60. A PEC inicia uma tentativa de reforma, ainda sujeita ao procedimento constitucional.",
+      "i": "CF, arts. 59, I, e 60",
+      "p": "Procure o verbo que indica a fase.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 15 · fixação",
+      "source": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP15-A02",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP15",
+      "unit": 1,
+      "q": "Em um Senado com 81 membros, qual iniciativa atende, por si só, ao texto do art. 60 da Constituição Federal?",
+      "o": [
+        "Proposta de 27 senadores.",
+        "Pedido de 26 senadores com apoio de um governador.",
+        "Proposta da Mesa do Senado, como órgão.",
+        "Pedido de um quinto dos deputados.",
+        "Proposta isolada do Procurador-Geral da República."
+      ],
+      "a": 0,
+      "w": [
+        "Correta. Vinte e sete correspondem exatamente a um terço de 81.",
+        "O governador não completa a assinatura parlamentar que falta.",
+        "A Mesa promulga com a outra Mesa, mas não tem iniciativa autônoma.",
+        "Um quinto é inferior ao terço mínimo.",
+        "O cargo não aparece no rol do art. 60."
+      ],
+      "e": "Fundamento • CF, art. 60, I a III. Vinte e sete correspondem exatamente a um terço de 81.",
+      "i": "CF, art. 60, I a III",
+      "p": "Não misture cargos para completar a fração.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 15 · fixação",
+      "source": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP15-A03",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP15",
+      "unit": 2,
+      "q": "Qual circunstância, por si só e enquanto vigente, impede que a Constituição Federal seja emendada?",
+      "o": [
+        "Calamidade pública municipal.",
+        "Intervenção estadual em município.",
+        "Crise econômica nacional.",
+        "Intervenção federal em um único Estado.",
+        "Realização de eleições municipais."
+      ],
+      "a": 3,
+      "w": [
+        "Calamidade municipal não aparece no § 1º.",
+        "A intervenção prevista é a federal.",
+        "A gravidade econômica não substitui uma hipótese do § 1º.",
+        "Correta. A intervenção federal ativa a vedação mesmo com alcance territorial limitado.",
+        "O calendário eleitoral não figura entre as três hipóteses."
+      ],
+      "e": "Fundamento • CF, art. 60, § 1º. A intervenção federal ativa a vedação mesmo com alcance territorial limitado.",
+      "i": "CF, art. 60, § 1º",
+      "p": "Identifique quem intervém.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 15 · fixação",
+      "source": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP15-A04",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP15",
+      "unit": 3,
+      "q": "No Senado de 81 membros, 70 comparecem ao segundo turno de uma PEC. Quantos votos favoráveis são necessários nessa votação?",
+      "o": [
+        "42.",
+        "49.",
+        "41.",
+        "48.",
+        "54."
+      ],
+      "a": 1,
+      "w": [
+        "42 são três quintos dos presentes, base inadequada.",
+        "Correta. Três quintos de 81 resultam em 48,6. O primeiro inteiro suficiente é 49.",
+        "41 correspondem à maioria absoluta, insuficiente aqui.",
+        "48 ficam abaixo do mínimo de 48,6.",
+        "54 são dois terços de 81, acima do exigido."
+      ],
+      "e": "Fundamento • CF, art. 60, § 2º. Três quintos de 81 resultam em 48,6. O primeiro inteiro suficiente é 49.",
+      "i": "CF, art. 60, § 2º",
+      "p": "Calcule sobre os membros e arredonde para cima.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 15 · fixação",
+      "source": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP15-A05",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP15",
+      "unit": 4,
+      "q": "Uma PEC de iniciativa presidencial foi aprovada regularmente. A quem cabe promulgar a emenda?",
+      "o": [
+        "Ao Presidente da República.",
+        "Ao presidente da Casa em que a PEC começou.",
+        "À Mesa do Congresso Nacional.",
+        "Ao Supremo Tribunal Federal.",
+        "Às Mesas da Câmara dos Deputados e do Senado Federal."
+      ],
+      "a": 4,
+      "w": [
+        "A iniciativa presidencial não transfere a promulgação.",
+        "O presidente de uma só Casa não basta.",
+        "O texto identifica as duas Mesas, não uma Mesa única.",
+        "O STF não integra essa etapa do processo.",
+        "Correta. As duas Mesas promulgam a emenda com seu número de ordem."
+      ],
+      "e": "Fundamento • CF, art. 60, § 3º. As duas Mesas promulgam a emenda com seu número de ordem.",
+      "i": "CF, art. 60, § 3º",
+      "p": "Quem propôs não determina quem promulga.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 15 · fixação",
+      "source": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP15-A06",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP15",
+      "unit": 5,
+      "q": "Assinale a proposta que encontra impedimento material expresso no art. 60, § 4º.",
+      "o": [
+        "Ampliar garantias de defesa.",
+        "Reforçar a autonomia dos Estados.",
+        "Tornar público o voto de cada eleitor, eliminando o sigilo.",
+        "Ampliar a proteção à intimidade.",
+        "Reforçar a independência dos Poderes."
+      ],
+      "a": 2,
+      "w": [
+        "Ampliar a defesa não indica eliminação da garantia.",
+        "Reforçar a autonomia não abole a federação.",
+        "Correta. Identificar publicamente a escolha de cada eleitor elimina o voto secreto.",
+        "A proteção é ampliada, não abolida.",
+        "O enunciado preserva a separação."
+      ],
+      "e": "Fundamento • CF, art. 60, § 4º, II. Identificar publicamente a escolha de cada eleitor elimina o voto secreto.",
+      "i": "CF, art. 60, § 4º, II",
+      "p": "Procure a medida que esvazia o núcleo protegido.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 15 · fixação",
+      "source": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "format": "mc",
+      "stage": "inline"
+    },
+    {
+      "id": "OP15-A07",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP15",
+      "unit": 1,
+      "q": "Julgue a possibilidade de propor PEC federal pela literalidade do art. 60. I. O Presidente da República. II. Um quarto dos senadores, sem outros apoios. III. Cidadãos diretamente, pelo rito popular de projeto de lei. IV. Um terço dos deputados federais. Marque a sequência.",
+      "o": [
+        "V – V – F – F.",
+        "F – F – V – V.",
+        "V – F – V – F.",
+        "V – F – F – V.",
+        "F – V – F – V."
+      ],
+      "a": 3,
+      "w": [
+        "II não alcança um terço e IV alcança.",
+        "I está no inciso II. III confunde PEC com projeto de lei.",
+        "III é falsa e IV atende ao mínimo.",
+        "Correta. I e IV têm autorização expressa. II fica abaixo do mínimo e III usa outro procedimento.",
+        "I é verdadeira e um quarto em II é insuficiente."
+      ],
+      "e": "Fundamento • CF, art. 60, I a III, e art. 61, § 2º. I e IV têm autorização expressa. II fica abaixo do mínimo e III usa outro procedimento.",
+      "i": "CF, art. 60, I a III, e art. 61, § 2º",
+      "p": "Julgue cada item antes de olhar as sequências.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 15 · treino final",
+      "source": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP15-A08",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP15",
+      "unit": 1,
+      "q": "Pela via das Assembleias Legislativas, qual combinação corresponde às duas exigências expressas para iniciar uma PEC?",
+      "o": [
+        "Metade das Assembleias e unanimidade interna.",
+        "Mais da metade das Assembleias e maioria relativa em cada uma.",
+        "Um terço das Assembleias e maioria absoluta em cada uma.",
+        "Maioria dos governadores e ratificação pelo Senado.",
+        "Todas as Assembleias e três quintos em cada uma, obrigatoriamente."
+      ],
+      "a": 1,
+      "w": [
+        "Unanimidade interna não corrige a falta de mais da metade das Casas.",
+        "Correta. Há um requisito para o conjunto e outro para a manifestação interna.",
+        "O terço é de parlamentares de uma Casa federal, não de Assembleias.",
+        "O inciso trata de Assembleias, não de governadores.",
+        "Essas exigências excedem o mínimo constitucional."
+      ],
+      "e": "Fundamento • CF, art. 60, III. Há um requisito para o conjunto e outro para a manifestação interna.",
+      "i": "CF, art. 60, III",
+      "p": "Separe o número de Assembleias da votação dentro delas.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 15 · treino final",
+      "source": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP15-A09",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP15",
+      "unit": 2,
+      "q": "Encerrado o estado de sítio, uma PEC pretende extinguir a autonomia dos Estados e transformar a Federação em Estado unitário. Assinale a correta.",
+      "o": [
+        "Cessou o obstáculo circunstancial, mas permanece o material.",
+        "Basta obter unanimidade nas duas Casas.",
+        "O fim do estado de sítio libera qualquer reforma.",
+        "A sanção presidencial pode afastar o impedimento.",
+        "Basta aguardar a sessão legislativa seguinte."
+      ],
+      "a": 0,
+      "w": [
+        "Correta. O término da crise não permite abolir a forma federativa.",
+        "Nenhum quórum afasta o § 4º.",
+        "Cessou apenas a circunstância excepcional.",
+        "PEC não passa por sanção e o limite material permanece.",
+        "A passagem do ano não elimina a cláusula pétrea."
+      ],
+      "e": "Fundamento • CF, art. 60, §§ 1º e 4º. O término da crise não permite abolir a forma federativa.",
+      "i": "CF, art. 60, §§ 1º e 4º",
+      "p": "Mais de um limite pode incidir sobre a mesma proposta.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 15 · treino final",
+      "source": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP15-A10",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP15",
+      "unit": 3,
+      "q": "Um tratado internacional sobre direitos humanos foi aprovado em dois turnos em cada Casa, com três quintos dos respectivos membros em cada votação. Qual é o efeito previsto na Constituição?",
+      "o": [
+        "Converte-se em lei delegada.",
+        "Precisa de terceira votação conjunta para obter equivalência.",
+        "Recebe apenas força de lei ordinária.",
+        "Equivale a emenda apenas se aprovado por unanimidade.",
+        "É equivalente às emendas constitucionais."
+      ],
+      "a": 4,
+      "w": [
+        "Lei delegada é outra espécie normativa.",
+        "Não se exige uma rodada conjunta extra.",
+        "O rito especial produz equivalência constitucional.",
+        "Unanimidade não é requisito.",
+        "Correta. O tema e o rito satisfazem o art. 5º, § 3º. O instrumento continua sendo tratado."
+      ],
+      "e": "Fundamento • CF, art. 5º, § 3º, e art. 60, § 2º. O tema e o rito satisfazem o art. 5º, § 3º. O instrumento continua sendo tratado.",
+      "i": "CF, art. 5º, § 3º, e art. 60, § 2º",
+      "p": "Confira o objeto do tratado e o rito de aprovação.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 15 · treino final",
+      "source": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP15-A11",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP15",
+      "unit": 4,
+      "q": "Sobre o procedimento de emenda, assinale a alternativa INCORRETA.",
+      "o": [
+        "O Presidente da República pode apresentar PEC.",
+        "A discussão e a votação ocorrem em cada Casa.",
+        "A emenda é promulgada com número de ordem.",
+        "A PEC apresentada pelo Presidente depende de sua sanção após aprovada.",
+        "O mínimo de três quintos deve ser alcançado em ambos os turnos."
+      ],
+      "a": 3,
+      "w": [
+        "Afirmativa verdadeira. O inciso II prevê essa iniciativa.",
+        "Afirmativa verdadeira. A votação é separada por Casa.",
+        "Afirmativa verdadeira. É o que determina o § 3º.",
+        "Correta. É a afirmação falsa pedida. A autoria presidencial não cria uma fase de sanção.",
+        "Afirmativa verdadeira. Não se admite compensação entre turnos."
+      ],
+      "e": "Fundamento • CF, art. 60, I e II, §§ 2º e 3º. É a afirmação falsa pedida. A autoria presidencial não cria uma fase de sanção.",
+      "i": "CF, art. 60, I e II, §§ 2º e 3º",
+      "p": "Marque a exceção quando o comando pedir a incorreta.",
+      "c": "INCORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 15 · treino final",
+      "source": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "format": "mc",
+      "stage": "final"
+    },
+    {
+      "id": "OP15-A12",
+      "d": "DC",
+      "t": "DC4",
+      "lesson": "OP15",
+      "unit": 5,
+      "q": "Em abril, uma PEC foi considerada prejudicada. Em setembro da mesma sessão legislativa ordinária, a mesma matéria retorna em outra PEC, agora de iniciativa presidencial. É possível?",
+      "o": [
+        "Sim, pois mudou o autor.",
+        "Não, pois a vedação alcança a matéria prejudicada na mesma sessão legislativa.",
+        "Sim, pois houve recesso em julho.",
+        "Não, pois é preciso aguardar outra legislatura.",
+        "Sim, pois só a rejeição expressa impede a volta."
+      ],
+      "a": 1,
+      "w": [
+        "A restrição acompanha a matéria, não o autor.",
+        "Correta. O § 5º inclui propostas prejudicadas e rejeitadas na mesma sessão legislativa.",
+        "O recesso separa períodos da mesma sessão ordinária.",
+        "A vedação não se estende automaticamente aos quatro anos.",
+        "O texto também menciona a proposta prejudicada."
+      ],
+      "e": "Fundamento • CF, arts. 57 e 60, § 5º. O § 5º inclui propostas prejudicadas e rejeitadas na mesma sessão legislativa.",
+      "i": "CF, arts. 57 e 60, § 5º",
+      "p": "Compare o assunto e a sessão legislativa.",
+      "c": "CORRETA",
+      "x": null,
+      "ref": null,
+      "natureza": "autoral",
+      "origin": "Autoral no estilo AOCP · Organização dos Poderes · Aula 15 · treino final",
+      "source": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "format": "mc",
+      "stage": "final"
+    }
+  ],
+  "sources": [
+    {
+      "id": "op15_cf",
+      "title": "Câmara dos Deputados • Constituição Federal",
+      "url": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "note": "Art. 60 e conexões com os arts. 5º, § 3º, 57, 59 e 61, § 2º. Corte do projeto em 29/09/2026."
+    }
+  ]
+}
